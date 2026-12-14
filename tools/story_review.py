@@ -1,6 +1,6 @@
 """Story-pass reviews of chapter parts through the review agent (docs/decisions.md D8: codex), in parallel.
 
-    python -X utf8 tools/story_review.py [PART ..] [--jobs 3] [--agent codex] [--redo]
+    python -X utf8 tools/story_review.py [PART ..] [--jobs 3] [--agent codex] [--redo] [--no-polish]
 
 Parts come from tools/story_split.py (work/qa/story/parts/*.txt; no PART = all). Prompt = docs/story-reviewer-brief.md
 + the part + glossary + style reference + synopsis. Report -> work/qa/story/reports/<part>.md, then
@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PARTS = ROOT / "work/qa/story/parts"
 REPORTS = ROOT / "work/qa/story/reports"
 VERDICTS = ROOT / "work/qa/story/verdicts"
+NO_POLISH = False  # --no-polish: re-reviews after a fix don't file their Minors again
 
 
 def review(part, agent, redo):
@@ -41,14 +42,17 @@ def review(part, agent, redo):
                 break
         else:
             return part.stem, "FAILED (review agent)"
+    polish = [] if NO_POLISH else ["--polish", str(ROOT / "docs/polish.md")]
     r = subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/qa_gate.py"), "verdict", str(report),
-                        str(VERDICTS / f"{part.stem}.tsv"), "--polish", str(ROOT / "docs/polish.md")],
+                        str(VERDICTS / f"{part.stem}.tsv")] + polish,
                        cwd=ROOT, capture_output=True, text=True, encoding="utf8")
     out = (r.stdout + r.stderr).strip().splitlines()
     return part.stem, (out[-1] if out else "") + ("" if r.returncode == 0 else f" (verdict exit {r.returncode})")
 
 
 def main(argv):
+    global NO_POLISH
+    NO_POLISH = "--no-polish" in argv
     jobs, agent, redo = 3, "codex", "--redo" in argv
     if "--jobs" in argv:
         jobs = int(argv[argv.index("--jobs") + 1])
