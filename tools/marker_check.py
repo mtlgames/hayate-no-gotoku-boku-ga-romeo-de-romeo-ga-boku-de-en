@@ -12,7 +12,7 @@ from skill import SCRIPTS
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "work/qa/marker"
-ROM = ROOT / "build/hayate_en.nds"
+ROM = ROOT / "build/hayate_marker.nds"
 TOUR = [
     "PROLOGUE:680", "AYUM0050:680", "history:800", "monologue:900",
     "choices:900:700 -;5 a;195 -", "retro:710", "dance_input:990",
@@ -150,7 +150,7 @@ if __name__ == "__main__":
     if sys.argv[1:]:
         tour(sys.argv[1:])
     else:
-        run("build.py")
+        run("build.py", "--marker")
         tour(TOUR)
         verify()
         run(Path(SCRIPTS)/"boxes.py", OUT/"text.tsv", "docs/boxes.tsv")
