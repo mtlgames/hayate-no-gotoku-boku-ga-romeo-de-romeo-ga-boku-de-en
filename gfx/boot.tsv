@@ -1,0 +1,8 @@
+# Boot notices: copyright line, card errors, wait notice
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	owidth
+NFP2D.KPC	TIT_BG01		18,73,230,16	15	Kenjiro Hata/Shogakukan, Sanzenin Butlers, TV Tokyo	caption	11	1			lm	0.78
+NFP2D.KPC	CARDERROR		0,2,212,20	14	Could not read the data.	button	14	1			lm	0.85
+NFP2D.KPC	CARDERROR		0,24,152,44	14	Turn the power off and\nreinsert the card.	button	14	1			lm	0.85
+NFP2D.KPC	CARDERROR2		0,2,212,20	14	Could not write the data.	button	14	1			lm	0.85
+NFP2D.KPC	CARDERROR2		0,24,152,44	14	Turn the power off and\nreinsert the card.	button	14	1			lm	0.85
+NFP2D.KPC	EFWIP_BG01		91,171,164,19	col:89	Please Wait a Moment	button		#ffffff	#282828		cm	0.85	2

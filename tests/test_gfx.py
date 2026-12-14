@@ -126,9 +126,9 @@ def test_msel2_proof_rows_reimport(cart):
     assert pngs
     result = gfx.apply(cart, pngs)
     assert not result.warnings, result.warnings
-    d = result['NFP3D.NFP']['MSEL_3D301.3DG']
     for png in pngs:
         _, _, stem, idx = gfx.parse_name(png)
+        d = result['NFP3D.NFP'][stem + '.3DG']
         got = [i for i in gfx.decode('3DG', d, cart, stem) if i.index == idx][0]
         assert np.array_equal(got.arr, np.array(Image.open(png)))
 

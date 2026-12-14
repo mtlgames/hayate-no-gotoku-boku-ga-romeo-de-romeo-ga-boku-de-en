@@ -1,4 +1,26 @@
-# Live menu labels (bilingual 3D3xx/3D4xx), proof rows for MSEL_3D301 only; the rest is group msel2
+# Live menu labels (bilingual 3D3xx/3D4xx): texture 2 = label, texture 3 = blurred shadow. Orange keeps its English caption line.
 group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	soft	dx	blur	alpha
-NFP3D.3DG	MSEL_3D301	2	0,1,78,19	transparent	New Game	button	15	#ffffff	#ff5a00		lm	0.8	1			
-NFP3D.3DG	MSEL_3D301	3	0,1,78,19	transparent	New Game	button	15	#000000			lm	0.8		-1	1	0.48
+NFP3D.3DG	MSEL_3D301	2	0,0,78,20	transparent	New Game	button	14	#ffffff	#ff5a00		lm	0.8	1			
+NFP3D.3DG	MSEL_3D301	3	0,0,78,20	transparent	New Game	button	14	#000000			lm	0.8		-1	1	0.48
+NFP3D.3DG	MSEL_3D302	2	0,0,78,20	transparent	Continue	button	14	#ffffff	#ff5a00		lm	0.8	1			
+NFP3D.3DG	MSEL_3D302	3	0,0,78,20	transparent	Continue	button	14	#000000			lm	0.8		-1	1	0.48
+NFP3D.3DG	MSEL_3D303	2	0,0,78,20	transparent	Gallery	button	14	#ffffff	#ff5a00		lm	0.8	1			
+NFP3D.3DG	MSEL_3D303	3	0,0,78,20	transparent	Gallery	button	14	#000000			lm	0.8		-1	1	0.48
+NFP3D.3DG	MSEL_3D304	2	0,0,78,20	transparent	Options	button	14	#ffffff	#ff5a00		lm	0.8	1			
+NFP3D.3DG	MSEL_3D304	3	0,0,78,20	transparent	Options	button	14	#000000			lm	0.8		-1	1	0.48
+NFP3D.3DG	MSEL_3D305	2	0,0,92,20	transparent	Bonus Scenario	button	14	#ffffff	#ff5a00		lm	0.8	1			
+NFP3D.3DG	MSEL_3D305	3	0,0,92,20	transparent	Bonus Scenario	button	14	#000000			lm	0.8		-1	1	0.48
+NFP3D.3DG	MSEL_3D306	2	0,0,160,20	transparent	Resume Last Save	button	14	#ffffff	#ff5a00		lm	0.8	1			
+NFP3D.3DG	MSEL_3D306	3	0,0,160,20	transparent	Resume Last Save	button	14	#000000			lm	0.8		-1	1	0.48
+NFP3D.3DG	MSEL_3D401	2	0,0,62,19	transparent	New Game	button	12	#ffffff	#1018ff		lm	0.8	1			
+NFP3D.3DG	MSEL_3D401	3	0,0,62,19	transparent	New Game	button	12	#000000			lm	0.8		0	1	0.48
+NFP3D.3DG	MSEL_3D402	2	0,0,62,19	transparent	Continue	button	12	#ffffff	#1018ff		lm	0.8	1			
+NFP3D.3DG	MSEL_3D402	3	0,0,62,19	transparent	Continue	button	12	#000000			lm	0.8		0	1	0.48
+NFP3D.3DG	MSEL_3D403	2	0,0,62,19	transparent	Gallery	button	12	#ffffff	#1018ff		lm	0.8	1			
+NFP3D.3DG	MSEL_3D403	3	0,0,62,19	transparent	Gallery	button	12	#000000			lm	0.8		0	1	0.48
+NFP3D.3DG	MSEL_3D404	2	0,0,62,19	transparent	Options	button	12	#ffffff	#1018ff		lm	0.8	1			
+NFP3D.3DG	MSEL_3D404	3	0,0,62,19	transparent	Options	button	12	#000000			lm	0.8		0	1	0.48
+NFP3D.3DG	MSEL_3D405	2	0,0,74,19	transparent	Bonus Scenario	button	12	#ffffff	#1018ff		lm	0.72	1			
+NFP3D.3DG	MSEL_3D405	3	0,0,74,19	transparent	Bonus Scenario	button	12	#000000			lm	0.72		0	1	0.48
+NFP3D.3DG	MSEL_3D406	2	0,0,130,19	transparent	Resume Last Save	button	12	#ffffff	#1018ff		lm	0.8	1			
+NFP3D.3DG	MSEL_3D406	3	0,0,130,19	transparent	Resume Last Save	button	12	#000000			lm	0.8		0	1	0.48
