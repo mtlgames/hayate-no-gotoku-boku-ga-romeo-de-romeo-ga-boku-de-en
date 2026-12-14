@@ -1,0 +1,18 @@
+# Japanese runs tools/phase7_check.py (jp_left.py over the built ARM9 + SPC, Latin glyphs masked) may find, each
+# with why it stays. key<TAB>reason. ARM9:HEX = ARM9 offset (these strings are not relocated); BANK:HEX = the SPC
+# operand's original id; BANK@HEX = built SPC offset outside any operand. The check fails on any run not listed
+# here and on any row here that is no longer found: keep it exact.
+ARM9:8A931	not text: the raw scan reading full-width "Ｐｔｓ．" of the toll suffix ARM9:8A92C out of step (94 82 93 81); the suffix stays full-width (no kana, drawn as Latin)
+ARM9:93228	password comparison sequence (direction kanji 上下左右, data range 92F64-934F4 in marker.resident_group; docs/re/text.md: comparison data, not prose)
+ARM9:9322E	password comparison sequence (as ARM9:93228)
+ARM9:9323E	password comparison sequence (as ARM9:93228)
+ARM9:93262	password comparison sequence (as ARM9:93228)
+ARM9:93274	password comparison sequence (as ARM9:93228)
+ARM9:9327A	password comparison sequence (as ARM9:93228)
+ARM9:93288	password comparison sequence (as ARM9:93228)
+ARM9:93290	password comparison sequence (as ARM9:93228)
+ARM9:932A0	password comparison sequence (as ARM9:93228)
+ARM9:932AA	password comparison sequence (as ARM9:93228)
+ARM9:932B4	password comparison sequence (as ARM9:93228)
+ARM9:934F4	password comparison sequence 上上下下左右左右 (as ARM9:93228)
+BUTLER:A25	developer-only status line 工程終了 ("process finished"), docs/status.md: left native

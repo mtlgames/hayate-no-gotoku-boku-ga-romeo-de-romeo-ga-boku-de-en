@@ -4,7 +4,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 build.py` -> build/hayate_en.nds (checks the dump against `rom.sha1` first)
-- Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this; `git config core.hooksPath tools/hooks` once per clone)
+- Check:    `python -X utf8 tools/check.py` (tests + `tools/phase7_check.py --no-shots`: strict lint and box gate on a clean extraction, fresh build and its ROM checks, ~2 min, needs the ROM; the pre-commit hook runs this; `git config core.hooksPath tools/hooks` once per clone)
 - Smoke:    `python -X utf8 build.py && python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayate_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - States:   `python -X utf8 tools/debug_check.py` (scene_states.py regen, game save, viewer on original). Add `--rom build/hayate_en.nds` after changes. See [debug notes](docs/re/debug.md).
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayate_en.nds --out work/qa/warp --sav work/saves/cold.dsv --script tools/debug/warp.lua --var "SCENE='HINA0013'" --frames 680 --sheet` (use the frames from `tools/debug/scenes.tsv`, never ask the user to play to a scene)

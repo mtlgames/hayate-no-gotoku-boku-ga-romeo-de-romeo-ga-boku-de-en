@@ -293,4 +293,4 @@ def build(source, output, writes=None, text_map=None):
     sizes = {n: len(d) for n, d in changes.items()}
     big = max(sizes, key=sizes.get)
     return dict(strings=len(mapped), pairs=len(pairs.table), scripts=len(changes), largest=(big, sizes[big]),
-                images=len(pngs), archives=sorted(archives), arm9=arm_new)
+                images=len(pngs), pngs=pngs, archives=sorted(archives), arm9=arm_new)

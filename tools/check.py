@@ -1,6 +1,9 @@
 """check.py: the one-command check (pre-commit hook, release chain). Exit 1 on any failure.
 
-Runs every test under tests/ and, once script/ exists, batches.py check (translation lint)."""
+Runs every test under tests/, then tools/phase7_check.py --no-shots: the ROM hash guard, strict lint and the box gate
+over a clean extraction with the tracked English (text/en, not the ignored script/ JSON), a fresh build and its
+read-back, write-log and range checks, graphics coverage and the leftover-Japanese scan. Needs rom/hayate.nds
+(see README); box shots (work/qa) are only required by the phase 7 check itself."""
 import subprocess
 import sys
 from pathlib import Path
@@ -19,9 +22,8 @@ def main():
         rc = run(["-m", "pytest", "-q", "tests"])
         if rc not in (0, 5):  # 5: no tests collected
             failed.append("pytest")
-    if (ROOT / "tools/batches.py").exists() and (ROOT / "script").is_dir():
-        if run(["tools/batches.py", "check"]):
-            failed.append("batches.py check")
+    if run(["tools/phase7_check.py", "--no-shots"]):
+        failed.append("phase7_check.py --no-shots")
     if failed:
         sys.exit("check failed: " + ", ".join(failed))
     print("check ok")

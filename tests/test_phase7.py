@@ -32,3 +32,113 @@ def test_pair_bitmaps_invert_tile():
     maps = p.pair_bitmaps()
     assert maps[latin.tile("A…")] == "A…"
     assert maps[latin.tile(" z")] == " z"
+
+
+# ---- review fault injections (phase 7 review, 2026-12-14) ----
+import json  # noqa: E402
+import struct  # noqa: E402
+
+import pytest  # noqa: E402
+from ndspy import rom  # noqa: E402
+
+import boxes  # noqa: E402
+import insert  # noqa: E402
+import nfp  # noqa: E402
+import spc  # noqa: E402
+import textcheck  # noqa: E402
+
+ROM = p.SRC
+needs_rom = pytest.mark.skipif(not ROM.exists(), reason="original ROM not present")
+
+
+@pytest.fixture(scope="module")
+def original():
+    data = ROM.read_bytes()
+    return data, rom.NintendoDSRom(data)
+
+
+@needs_rom
+def test_stray_write_fails_the_range_check_even_when_logged(original):
+    data, cart = original
+    img = insert.Image(data)
+    img.put(0x09DC00, bytes([data[0x09DC00] ^ 0xFF]), "stray ARM7 write")    # ARM7 starts here
+    log = [(0x09DC00, data[0x09DC00:0x09DC01], bytes(img.data[0x09DC00:0x09DC01]), "log")]
+    assert p.romdiff.check(data, bytes(img.data), [], log)[0] == []            # the log alone accepts it
+    errs = p.range_problems(data, bytes(img.data), p.allowed_ranges(data, cart))
+    assert errs and "0x09DC00" in errs[0]
+    assert p.range_problems(data, data, p.allowed_ranges(data, cart)) == []
+
+
+@needs_rom
+def test_graphics_gate_fails_with_no_images(original, tmp_path, monkeypatch):
+    _, cart = original
+    monkeypatch.setattr(insert, "GFX", tmp_path)
+    bad = []
+    p.check_graphics(cart, cart, [], bad)
+    assert "graphics: the build imported no images" in bad
+    assert any(b.startswith("coverage:") and "no output" in b for b in bad)
+
+
+def _calls(name, pos):
+    cart = rom.NintendoDSRom.fromFile(str(ROM))
+    data = next(m.unpack() for m in nfp.members(cart.getFileByName("SPC.NFP")) if m.name == name)
+    a = spc.parse(data)
+    new = bytearray(spc.rewrite(data, {pos: (b"AB", b"CD")}))
+    b = spc.parse(bytes(new))
+    i = list(a.strings).index(pos)
+    at = list(b.strings)
+    return data, a, new, at[i], at[i + 1]
+
+
+@needs_rom
+@pytest.mark.parametrize("pos", [0xBE, 0x1301])         # ADD0000:BE MesHit, ADD0000:1301 MesMon
+def test_two_line_call_read_back(pos):
+    data, a, new, p1, p2 = _calls("ADD0000.SPC", pos)
+    b = spc.parse(bytes(new))
+    assert p.two_line_problem(data, a, pos, bytes(new), b, p1, p2) is None
+    tail = p2 + len(b.strings[p2]) + 12
+    new[tail + 1], new[tail + 14] = 2, 8                 # back to two arguments and an 8-byte drop, both lines kept
+    bad = spc.parse(bytes(new))
+    assert bad.strings == b.strings                       # the flat operand list cannot see it
+    assert p.two_line_problem(data, a, pos, bytes(new), bad, p1, p2)
+
+
+def _script(tmp_path, unlock):
+    rows = [{"id": "ARM9:8BAC4", "group": "category", "jp": "追加シナリオ", "en": "Bonus Scenarios"},
+            {"id": "ARM9:8BB2C", "group": "bonus", "jp": "白皇雀士伝説ユキジ", "en": "Yukiji, Hakuo Mahjong Legend"},
+            {"id": "ARM9:8BD10", "group": "unlock", "jp": "%s{lf}%s{lf}を追加しました！", "en": unlock}]
+    (tmp_path / "ARM9.json").write_text(json.dumps({"entries": rows}), encoding="utf8")
+    return tmp_path
+
+
+def test_box_gate_counts_the_widest_substitution(tmp_path):
+    box_rows = boxes.read_tsv(textcheck.BOXES, 3)
+    good = textcheck.box_rows(_script(tmp_path, "%s{lf}%s{lf}added!"))
+    assert dict((r[0], r[3]) for r in good)["ARM9:8BD10"] == r"Bonus Scenarios \nYukiji, Hakuo Mahjong Legend\nadded!"
+    assert not [b for b in boxes.problems(good, box_rows) if "no shot" not in b]
+    bad = textcheck.box_rows(_script(tmp_path, "%s{lf}%s unlocked!{lf}added!"))
+    assert any(b.startswith("unlock:") and "ARM9:8BD10 (38)" in b for b in boxes.problems(bad, box_rows))
+
+
+def test_box_rows_pad_runs_and_count_the_note():
+    assert textcheck.shown("Hi!") == "Hi! "
+    assert textcheck.shown("c0004Yes") == "Yes "
+    assert textcheck.shown("La♪") == "La♪ "
+    assert textcheck.shown("[blank]") == ""
+
+
+def test_mask_hides_latin_codes_in_step_only():
+    font = FakeFont({b"\x88\x9f": "Hi"})
+    data = b"\x00\x88\x9f\x82\xa0\x00\x88\x9f\x00"
+    assert p.mask(data, [1], font) == b"\x00  \x82\xa0\x00\x88\x9f\x00"
+
+
+@needs_rom
+def test_vacated_reader_is_caught(original):
+    _, cart = original
+    arm = bytearray(cart.arm9)
+    assert p.vacated_readers(bytes(arm)) == []
+    _, texts = p.arm9_texts(bytes(arm))
+    pos = min(texts)
+    struct.pack_into("<I", arm, 0x100, 0x2000000 + pos + 2)      # a reader two bytes into a translated string
+    assert any(f"points to {pos + 2:X}" in b for b in p.vacated_readers(bytes(arm)))

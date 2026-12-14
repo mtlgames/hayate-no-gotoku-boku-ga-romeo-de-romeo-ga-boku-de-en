@@ -80,32 +80,14 @@ def tracked_text(text=TEXT, manifest=STORY / "manifest.tsv"):
     """The tracked English over a clean extraction, in scratch space: every row lands on a real entry, `batches.py lint`
     passes (every entry that needs English has it, every rule holds), and the chapter parts made from it are exactly
     the parts the story manifest recorded (same names, same bytes). Returns the problems."""
-    import annotate
     import batches
-    import extract
     import story_split
-    from ndspy import rom
-    bad = []
+    import textcheck
+    textcheck.TEXT = text
     with tempfile.TemporaryDirectory() as d:
         tmp = Path(d)
-        script = tmp / "script"
-        cart = rom.NintendoDSRom.fromFile(str(ROOT / "rom/hayate.nds"))
-        with contextlib.redirect_stdout(io.StringIO()):
-            extract.dump(cart, script, "en")
-        annotate.SCRIPT, annotate.TEXT = script, text
-        with contextlib.redirect_stdout(io.StringIO()):
-            annotate.annotate()
-        ids = {p.stem: {e["id"] for e in json.loads(p.read_text(encoding="utf8"))["entries"]} for p in script.glob("*.json")}
-        for tsv in sorted(text.glob("*.tsv")):
-            stray = [k for k in annotate.tracked(tsv.stem) if k not in ids.get(tsv.stem, ())]
-            bad += [f"{tsv.name}: {k}: no such entry in a clean extraction" for k in stray]
-        batches.SCRIPT = script
-        batches._KEY.clear(), batches._BOX.clear(), batches._EN.clear()
-        out = io.StringIO()
-        with contextlib.redirect_stdout(out):
-            rc = batches.check_all(batches.index(), batches.glossary(), True)
-        if rc:
-            bad += ["lint: " + line for line in out.getvalue().splitlines()[:20]]
+        script = textcheck.clean_script(tmp)
+        bad = textcheck.lint(script)
         with contextlib.redirect_stdout(io.StringIO()):
             batches.chapters(ROOT / "docs/synopsis.md", tmp / "chapters")
         err = io.StringIO()

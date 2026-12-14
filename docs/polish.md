@@ -1213,3 +1213,6 @@
 - [ ] `ARM9:9261C`, `ARM9:9267C` - Never honest, but that's precisely the appeal - The shortened prologue callback loses some of the narrator's teasing emphasis. - `Never honest. That's the best.`
 - [ ] `ARM9:9235C` - Move now and you'll melt apart - “ya'll” suggests a Southern plural address inconsistent with Saku's established voice. - `Move now and you'll melt!`
 - [ ] `ZMINIGAME:12B7`, `ZMINIGAME:12CD` - Raoh needs no man's help returning to the heavens - The plain “go to heaven” weakens the grandiose parody and its callback to `ZMINIGAME:1167`. - `I, Raoh, shall return` / `to the heavens unaided!`
+- [ ] `AYUM0010:60ED–6107` - Hayate recalls Risa's earlier nickname - “Didn't you say” seems to address Miki, though Risa made the boast. - `Wasn't it "Demon"` / `a moment ago…?`
+- [ ] `AYUM0020:4C5–4E3` - Nagi twists Hayate's いよいよ into 嫌々 - The reluctance survives but the sound play is lost. - `"This is it"? More like` / `"This is the pits."`
+- [ ] `AYUM0020:46DD–472E` - The narrator recaps the casting - The inverted sentence is stiff before the narrator's teasing. - `Hayate's been cast as Romeo…` / `opposite Segawa` / `as Juliet.`
