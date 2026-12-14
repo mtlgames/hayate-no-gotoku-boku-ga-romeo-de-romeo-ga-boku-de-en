@@ -248,8 +248,11 @@ def problems(entry, en, terms):
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. [var]")')
-    jp_plain = TOKEN.sub("", jp)
-    en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
+    jp_plain, en_box = TOKEN.sub("", jp), en
+    if entry.get("dup"):  # a two-line box: a name may sit on either line, so glossary and honorifics judge the box
+        jp_box, en_box = box_text(entry, en)
+        jp_plain = TOKEN.sub("", jp_box)
+    en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en_box).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:
         hit = any(has_term(jp_plain, j) for j in jps)
         if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
@@ -260,12 +263,28 @@ def problems(entry, en, terms):
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
     names = [j for jps, _, _ in terms for j in jps]
     for jp_form, en_form in HONORIFICS.items():
-        if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
+        if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en_terms:
             out.append(f"honorific {jp_form} needs {en_form}")
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
         return out + width_problems(entry, en)
     return out + width_problems(entry, en) + stub(en, jp)
+
+
+_BOX = {}  # dup id -> the entries of that two-line box
+_EN = {}  # batch key -> English under check (a batch's .out.tsv), before it is merged
+
+
+def box_text(entry, en):
+    """(JP, English) of entry's whole box, its own line replaced by en."""
+    if not _BOX:
+        for e in index().values():
+            if e.get("dup"):
+                _BOX.setdefault(e["dup"], []).append(e)
+    parts = _BOX.get(entry["dup"], [entry])
+    jp = " / ".join(e["jp"] for e in parts)  # has_term ignores " / "
+    ens = [en if e["id"] == entry["id"] else _EN.get(entry_key(e), e.get("en", "")) for e in parts]
+    return jp, " ".join(ens)
 
 
 def free(token):
@@ -372,6 +391,7 @@ def check_batch(batch, entries, terms):
         dup = sorted(i for i, c in Counter(got).items() if c > 1)
         bad.append(f"ids differ: missing {sorted(set(want) - set(got))[:8]} extra {sorted(set(got) - set(want))[:8]} "
                    f"duplicate {dup[:8]} (order must match too)")
+    _EN.update(rows)
     for eid, en in rows:
         if eid in entries:
             bad += [f"{eid}: {p}: {en!r}" for p in problems(entries[eid], en, terms)]

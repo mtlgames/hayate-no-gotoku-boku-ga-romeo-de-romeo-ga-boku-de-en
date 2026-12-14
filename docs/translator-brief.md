@@ -35,6 +35,9 @@ Dry-run a line with `python -X utf8 tools/batches.py fit "text{lf}more" --id <id
 - Bad-ending cards: "<Punny Title> End".
 - When a line can't fit without losing meaning, keep the meaning as best you can within the limit and report `LONG: id`.
 
+- In a two-line box the glossary and honorific checks look at the whole box: a name may sit on either row, wherever the English reads best.
+- Lessons from reviews: ellipsis-only and cut-off lines still carry the speaker's voice; Japanese wordplay must be swapped for an English joke that lands, not explained; keep politeness shifts (Hayate polite, Nagi blunt) visible.
+
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and report it.
 
