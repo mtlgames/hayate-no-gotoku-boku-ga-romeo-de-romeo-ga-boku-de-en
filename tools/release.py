@@ -147,8 +147,9 @@ def reapply(scripts, orig, built, patch):
 
 
 def audit(scripts, orig, built, patch):
-    """patchaudit.py: no original data in the patch, verbatim or moved and re-encrypted; no plain PSP EBOOT."""
-    cmd = PY + [f"{scripts}/patchaudit.py", str(ROOT / orig), str(patch), "--built", str(ROOT / built),
+    """patchaudit.py: no original data in the patch, verbatim or moved and re-encrypted; no plain PSP EBOOT.
+    tools/patchaudit.py is the skill's, not counting blank 0xFF cartridge padding."""
+    cmd = PY + ["tools/patchaudit.py",str(ROOT / orig), str(patch), "--built", str(ROOT / built),
                 "--max-carry", str(MAX_CARRY_MB)] + (["--xdelta", xdelta()] if patch.suffix == ".xdelta" else [])
     return subprocess.run(cmd, cwd=ROOT).returncode and "the patch carries original data (patchaudit.py above)"
 

@@ -51,66 +51,7 @@ class GfxError(ValueError):
 
 # --------------------------------------------------------------------------- LZ10
 
-def lz10_compress(data):
-    """Optimal-parse LZ10 (displacement >= 2, so it is also safe for VRAM-direct decompression)."""
-    data = bytes(data)
-    n = len(data)
-    head, prev = {}, [-1] * n
-    best = [(0, 0)] * n
-    for i in range(n):
-        if i + 3 <= n:
-            key = data[i:i + 3]
-            j = head.get(key, -1)
-            limit = min(18, n - i)
-            tries, bl, bd = 0, 0, 0
-            while j >= 0 and i - j <= 4096 and tries < 200:
-                if i - j >= 2:
-                    k = 3
-                    while k < limit and data[j + k] == data[i + k]:
-                        k += 1
-                    if k > bl:
-                        bl, bd = k, i - j
-                        if k == limit:
-                            break
-                tries += 1
-                j = prev[j]
-            best[i] = (bl, bd)
-            prev[i] = head.get(key, -1)
-            head[key] = i
-    inf = 1 << 60
-    cost = [inf] * (n + 1)
-    step = [None] * (n + 1)
-    cost[0] = 0
-    for i in range(n):
-        c = cost[i]
-        if c + 9 < cost[i + 1]:
-            cost[i + 1], step[i + 1] = c + 9, (1, 0)
-        bl, bd = best[i]
-        for ln in range(3, bl + 1):
-            if c + 17 < cost[i + ln]:
-                cost[i + ln], step[i + ln] = c + 17, (ln, bd)
-    ops, i = [], n
-    while i > 0:
-        ln, bd = step[i]
-        ops.append((ln, bd))
-        i -= ln
-    ops.reverse()
-    out = bytearray(struct.pack("<I", n << 8 | 0x10))
-    pos = 0
-    for g in range(0, len(ops), 8):
-        group = ops[g:g + 8]
-        flags = 0
-        body = bytearray()
-        for b, (ln, bd) in enumerate(group):
-            if ln == 1:
-                body.append(data[pos])
-            else:
-                flags |= 0x80 >> b
-                body += bytes((((ln - 3) << 4) | ((bd - 1) >> 8), (bd - 1) & 255))
-            pos += ln
-        out.append(flags)
-        out += body
-    return bytes(out)
+lz10_compress = nfp.lz10_compress
 
 
 def pack_part(raw, compressed):
@@ -142,6 +83,9 @@ class Cart:
 
     def get(self, archive, name):
         return self.members(archive)[name].unpack()
+
+    def stored_compressed(self, archive, name):
+        return bool(self.members(archive)[name].flags & 1)
 
     def match(self, spec):
         """'NFP2D.KPC:MSEL_B0*' -> [(archive, ext, stem)] in archive order."""
@@ -262,8 +206,8 @@ class Kpc:
         px = self.tiles().transpose(0, 2, 1, 3).reshape(self.h * 8, self.w * 8)
         return px
 
-    def layout(self, stored):
-        out = bytearray(self.d[:0xC0])
+    def layout(self, stored, start=0xC0):
+        out = bytearray(self.d[:start])
         order = sorted(range(3), key=lambda i: struct.unpack_from("<I", self.d, self.PARTS[i][0] + 4)[0])
         for i in order:
             out += bytes(-len(out) % 32)
@@ -341,7 +285,13 @@ def kpc_encode(d, edits, cart, stem):
         stored[0] = pack_part(raw_screen, k.flags[0])
     if raw_chars != k.raw[1]:
         stored[1] = pack_part(raw_chars, k.flags[1])
-    return k.layout(stored), []
+    out = k.layout(stored)
+    if len(out) > len(d) and not any(d[0xA0:0xC0]):
+        # start the parts 32 bytes earlier, in the header's unused zeros (they are found by offset), to stay in the
+        # member's slot: an uncompressed member that grows moves, and so re-encrypts, everything after it
+        early = k.layout(stored, 0xA0)
+        out = early if len(early) <= len(d) else out
+    return out, []
 
 
 # --------------------------------------------------------------------------- sprite cells (YCE, NCE)
@@ -658,6 +608,8 @@ def apply(cart, edited_pngs):
         d = cart.get(arch + ".NFP", f"{stem}.{ext}")
         new, warn = encode(ext, d, edits, cart, stem)
         warnings += warn
+        if len(new) < len(d) and not cart.stored_compressed(arch + ".NFP", f"{stem}.{ext}"):
+            new += bytes(len(d) - len(new))      # an uncompressed member's size is its slot: keep what follows in place
         if new != d:
             result.setdefault(arch + ".NFP", {})[f"{stem}.{ext}"] = new
     result.warnings = warnings
