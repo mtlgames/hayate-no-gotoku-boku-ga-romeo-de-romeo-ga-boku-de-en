@@ -1,0 +1,4 @@
+# Live menu labels (bilingual 3D3xx/3D4xx), proof rows for MSEL_3D301 only; the rest is group msel2
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	soft	dx	blur	alpha
+NFP3D.3DG	MSEL_3D301	2	0,1,78,19	transparent	New Game	button	15	#ffffff	#ff5a00		lm	0.8	1			
+NFP3D.3DG	MSEL_3D301	3	0,1,78,19	transparent	New Game	button	15	#000000			lm	0.8		-1	1	0.48
