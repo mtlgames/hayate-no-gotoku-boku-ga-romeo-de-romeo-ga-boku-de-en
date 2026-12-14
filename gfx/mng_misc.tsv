@@ -1,0 +1,10 @@
+# mng_misc: cleaning prompt, tap and shout bursts, logo banners. MNG8_CE01 (cups, circle/cross) and QUARTH01 (robots): no text.
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	thr	box
+NFP2D.YCE	MNG0_CE02	0	12,9,184,15	15	Rub the dirt off!	button	12	5			cm	0.9	0.5	
+NFP3D.3DG	MNG2_3D01	0	6,21,111,71	3	Smack!	button		2	1		cm	0.85	0.4	8,24,108,64
+NFP3D.3DG	MNG4_3D01	0	0,16,128,107	3	Shout!	button		2	1		cm	0.65	0.4	4,20,118,96
+NFP2D.YCE	PAROOBJ08	0	17,4,79,23	15	-	caption		1			cm			
+NFP2D.YCE	PAROOBJ08	1	0,0,112,48	0	-	caption		1			cm			
+NFP2D.YCE	PAROOBJ08	2	0,0,112,64	0	-	caption		1			cm			
+NFP2D.YCE	PAROOBJ08	3	0,0,112,64	0	-	caption		1			cm			
+NFP2D.YCE	PAROOBJ08	4	0,0,112,64	0	-	caption		1			cm			

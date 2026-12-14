@@ -1,0 +1,11 @@
+# bg_signs: placeholder name cards (B_CHUR_01, B_FAMI_00), rental price board (B_TACH_00).
+# Not done (no legible Japanese, or painted calligraphy only a few px high): B_COMM_00 (Big Sale banner is 10 px wide on a shaded gradient; awnings are calligraphy), B_COMM_01, B_COMM_01A, B_COMM_06, B_NISH_00, B_SCHO_04, B_SCHO_05.
+# The cards are lettered inside two tile rows (box y 64 / 88, 16 px) so the lettering reuses few unique tiles (these images have only 60-65 tiles).
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	thr	box
+BG.KPC	B_CHUR_01		56,64,160,24	254	Church	button	12	5			cm	0.8	0.5	56,64,160,16
+BG.KPC	B_CHUR_01		56,88,160,24	254	Dungeon Interior	button	12	5			cm	0.8	0.5	56,88,160,16
+BG.KPC	B_FAMI_00		56,64,160,24	254	Family Restaurant	button	12	5			cm	0.8	0.5	56,64,160,16
+BG.KPC	B_FAMI_00		56,88,160,24	254	Interior	button	12	5			cm	0.8	0.5	56,88,160,16
+BG.KPC	B_TACH_00		183,57,26,7	255	1 Day	button	8	179			cm	0.9	0.5
+BG.KPC	B_TACH_00		211,57,26,7	255	3 Days	button	8	179			cm	0.85	0.5
+BG.KPC	B_TACH_00		154,80,26,8	255	Video	button	8	179			cm	0.9	0.5

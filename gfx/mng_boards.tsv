@@ -1,0 +1,11 @@
+# mng_boards: Whack-a-Hamster marquee + sequel poster title (MNG7_BG01/02), selection board (MNGS_BG01).
+# MNGS tags 1 and 4 (tilted handwriting) are lettered by tools/gfx_mng_boards.py after render (rows with text "-").
+# Not done: poster tagline (3 tiny glyphs), tags 2 and 5 (handwriting not legible), tag 3 (tiger picture, no text).
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	thr	box
+NFP2D.KPC	MNG7_BG01		96,17,64,22	4	Whack a\nHamster	caption	10	14		3	cm	0.9	0.5
+NFP2D.KPC	MNG7_BG01		218,27,26,12	4	Whack	caption	8	10	3		cm	0.8	0.5
+NFP2D.KPC	MNG7_BG02		96,17,64,22	4	Whack a\nHamster	caption	10	14		3	cm	0.9	0.5
+NFP2D.KPC	MNG7_BG02		218,27,26,12	4	Whack	caption	8	10	3		cm	0.8	0.5
+NFP2D.KPC	MNGS_BG01		191,165,31,16	13	Back	button	12	2	15		cm	0.9	0.5
+NFP2D.KPC	MNGS_BG01		10,15,68,51	13	-	button		2			cm			
+NFP2D.KPC	MNGS_BG01		52,83,68,52	13	-	button		2			cm			

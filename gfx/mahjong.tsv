@@ -1,0 +1,83 @@
+# mahjong: scroll status lines + vertical label (MNG9_BG01-06: tools/gfx_mahjong.py after render: bank-aware paper/ink, rotated label), tile faces (MNG9_CE02: numerals -> digits, winds E/S/W/N, dragons R/G; red 萬 kept), Draw/Dora labels
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	thr
+NFP2D.KPC	MNG9_BG01		24,28,228,16	15	East 2   South Seat   24000 pts   Turn 8	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG01		60,58,136,18	15	Which tile to discard?	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG01		3,28,12,48	15	-	button		1			cm		
+NFP2D.KPC	MNG9_BG02		24,28,228,16	15	South 4   North Seat   1300 pts   Turn 11	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG02		60,58,136,18	15	Which tile to discard?	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG02		3,28,12,48	15	-	button		1			cm		
+NFP2D.KPC	MNG9_BG03		24,28,228,16	15	East 4   East Seat   28000 pts   Turn 15	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG03		60,58,136,18	15	Which tile to discard?	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG03		3,28,12,48	15	-	button		1			cm		
+NFP2D.KPC	MNG9_BG04		24,28,228,16	15	East 1   West Seat   25000 pts   Turn 5	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG04		60,58,136,18	15	Which tile to discard?	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG04		3,28,12,48	15	-	button		1			cm		
+NFP2D.KPC	MNG9_BG05		24,28,228,16	15	South 1   South Seat   18000 pts   Turn 10	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG05		60,58,136,18	15	Which tile to discard?	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG05		3,28,12,48	15	-	button		1			cm		
+NFP2D.KPC	MNG9_BG06		24,28,228,16	15	East 3   North Seat   23000 pts   Turn 8	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG06		60,58,136,18	15	Which tile to discard?	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG06		3,28,12,48	15	-	button		1			cm		
+NFP2D.YCE	MNG9_CE02	0	2,14,13,7	12	1	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	3	2,14,13,7	12	1	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	3	18,14,13,7	12	1	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	4	216,14,13,7	12	1	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	0	18,14,13,7	12	3	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	5	2,14,13,7	12	3	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	5	18,14,13,7	12	3	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	0	34,14,13,7	12	4	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	4	18,14,13,7	12	4	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	4	34,14,13,7	12	4	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	4	50,14,13,7	12	4	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	5	34,14,13,7	12	4	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	0	50,14,13,7	12	5	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	0	66,14,13,7	12	5	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	5	50,14,13,7	12	5	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	5	66,14,13,7	12	5	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	5	237,14,13,7	12	5	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	5	56,59,13,7	12	5	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	0	82,14,13,7	12	6	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	4	66,14,13,7	12	6	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	4	184,59,13,7	12	6	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	0	98,14,13,7	12	8	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	3	66,14,13,7	12	8	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	0	114,14,13,7	12	9	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	0	56,59,13,7	12	9	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	3	82,14,13,7	12	9	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	0	178,14,13,17	12	W	button		1			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	0	194,14,13,17	12	W	button		1			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	0	184,59,13,17	12	W	button		1			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	1	237,14,13,17	12	W	button		1			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	2	114,14,13,17	12	R	button		3			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	2	130,14,13,17	12	R	button		3			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	2	146,14,13,17	12	R	button		3			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	2	162,14,13,17	12	N	button		1			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	2	178,14,13,17	12	N	button		1			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	2	194,14,13,17	12	N	button		1			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	2	56,59,13,17	12	N	button		1			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	3	34,14,13,7	12	2	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	3	56,59,13,7	12	2	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	4	2,14,13,7	12	2	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	4	56,59,13,7	12	2	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	3	50,14,13,7	12	7	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	3	184,59,13,7	12	7	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	5	82,14,13,7	12	7	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	5	184,59,13,7	12	7	caption		1			cm	1	0.5
+NFP2D.YCE	MNG9_CE02	4	162,14,13,17	12	E	button		1			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	4	178,14,13,17	12	E	button		1			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	4	194,14,13,17	12	E	button		1			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	5	178,14,13,17	12	G	button		5			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	5	194,14,13,17	12	G	button		5			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	5	216,14,13,17	12	G	button		5			cm	0.85	0.5
+NFP2D.YCE	MNG9_CE02	0	214,0,16,8	transparent	Draw	caption	8	15			cm	0.9	0.5
+NFP2D.YCE	MNG9_CE02	0	235,0,16,8	transparent	Dora	caption	8	15			cm	0.9	0.5
+NFP2D.YCE	MNG9_CE02	1	214,0,16,8	transparent	Draw	caption	8	15			cm	0.9	0.5
+NFP2D.YCE	MNG9_CE02	1	235,0,16,8	transparent	Dora	caption	8	15			cm	0.9	0.5
+NFP2D.YCE	MNG9_CE02	2	214,0,16,8	transparent	Draw	caption	8	15			cm	0.9	0.5
+NFP2D.YCE	MNG9_CE02	2	235,0,16,8	transparent	Dora	caption	8	15			cm	0.9	0.5
+NFP2D.YCE	MNG9_CE02	3	214,0,16,8	transparent	Draw	caption	8	15			cm	0.9	0.5
+NFP2D.YCE	MNG9_CE02	3	235,0,16,8	transparent	Dora	caption	8	15			cm	0.9	0.5
+NFP2D.YCE	MNG9_CE02	4	214,0,16,8	transparent	Draw	caption	8	15			cm	0.9	0.5
+NFP2D.YCE	MNG9_CE02	4	235,0,16,8	transparent	Dora	caption	8	15			cm	0.9	0.5
+NFP2D.YCE	MNG9_CE02	5	214,0,16,8	transparent	Draw	caption	8	15			cm	0.9	0.5
+NFP2D.YCE	MNG9_CE02	5	235,0,16,8	transparent	Dora	caption	8	15			cm	0.9	0.5

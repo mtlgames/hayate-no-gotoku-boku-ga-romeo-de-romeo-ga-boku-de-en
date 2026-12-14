@@ -1,0 +1,17 @@
+# tutorial: LOAD_B02-06 headers, centre prompts, footers (white on black 1). Banks 5/6 keep white at nibble 14: tools/gfx_tutorial.py fixes after render. LOAD_C02 / BTR_CURS: no text.
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	thr
+NFP2D.KPC	LOAD_B02		0,0,240,24	1	Controls Are Super Easy!	header	20	15			lm	0.85	0.35
+NFP2D.KPC	LOAD_B02		65,79,127,20	1	"Touch the enemy!"	button	15	15			cm	0.85	0.35
+NFP2D.KPC	LOAD_B02		136,154,120,19	1	Now you try!	button	15	15			rm	0.85	0.35
+NFP2D.KPC	LOAD_B03		0,0,240,24	1	Controls Are Super Easy!	header	20	15			lm	0.85	0.35
+NFP2D.KPC	LOAD_B03		65,79,127,20	1	"Touch the enemy!"	button	15	15			cm	0.85	0.35
+NFP2D.KPC	LOAD_B03		136,154,120,19	1	Now you try!	button	15	15			rm	0.85	0.35
+NFP2D.KPC	LOAD_B04		0,0,240,24	1	Controls Are Super Easy!	header	20	15			lm	0.85	0.35
+NFP2D.KPC	LOAD_B04		25,79,207,20	1	"Touch the falling things!"	button	15	15			cm	0.85	0.35
+NFP2D.KPC	LOAD_B04		136,154,120,19	1	Now you try!	button	15	15			rm	0.85	0.35
+NFP2D.KPC	LOAD_B05		0,0,240,24	1	Controls Are Super Easy!	header	20	15			lm	0.85	0.35
+NFP2D.KPC	LOAD_B05		40,79,176,20	1	"Touch to make a square!"	button	15	15			cm	0.85	0.35
+NFP2D.KPC	LOAD_B05		136,154,120,19	1	Now you try!	button	15	15			rm	0.85	0.35
+NFP2D.KPC	LOAD_B06		0,0,240,24	1	Controls Are Super Easy!	header	20	15			lm	0.85	0.35
+NFP2D.KPC	LOAD_B06		31,79,201,38	1	1. Touch the clouds\n2. Touch what appears, too	button	15	15			lm	0.85	0.35
+NFP2D.KPC	LOAD_B06		136,154,120,19	1	Got it yet?	button	15	15			rm	0.85	0.35
