@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon (phase 0 setup passed). Last build: build.py stub copy of the dump (2026-12-14).
-- **Done:** Phase 0: repo wired (`tools/check.py`, pre-commit hook, `rom.sha1` for `rom/hayate.nds`, sha1 4289f15565fd5d28a016773ff9e29c610f666412), DeSmuME QA fork qa-3 + armips + xdelta3 in `tools/`, `emu.py --selfcheck --mash-key a` ok on the original, doctor all PASS (phase 0 check is `python -X utf8 tools/doctor_check.py`, a shell-independent wrapper), guard canary blocked in session. `build.py` is a stub that copies the dump (phase 3 makes it unpack/repack). Decisions D1-D8 recorded.
-- **Next:** Phase 1 recon: NitroFS file list (ndspy), text containers and encoding (Shift-JIS?), pointer formats, compression, font, graphics-text survey into `docs/re/`.
+- **Phase:** 2. Debug tool. Phases 0 and 1 passed. Last build is the phase 0 stub copy of the original (2026-12-14).
+- **Done:** `python -X utf8 tools/recon.py --check` passed. See [RE index](re/README.md). All 11 NFP archives unpack, 104 SPCs parse, and the survey flags 197 graphics files including uncertain marks and variants. Codex reviewed the reconstructed sheets. Original DeSmuME proof runs are in `work/qa/{recon,glyph,literal,tour,later}`. The table is in `tbl/jp.tbl`. D1–D8 stand.
+- **Next:** Build cold-boot warps and the string viewer. Start with the DEMO load at 0202F108 and the function table in [text.md](re/text.md). Include non-script screens, games, endings and credits. `work/states/{narrator,tour,later}.dst` are local observations only. Generate fresh states and shots with the phase 2 check. Revisit the static survey at marker time. Phase 3 still needs a byte-identical repack.
 - **Open bugs:** none.
 - **Waiting on the user:** GUI keyboard input in `tools/desmume/` not checked by hand (unattended run; headless input works). Not blocking.

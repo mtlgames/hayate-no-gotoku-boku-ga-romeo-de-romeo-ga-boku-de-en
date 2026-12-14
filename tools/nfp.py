@@ -1,0 +1,58 @@
+"""Read Hayate's NFP2 archives. Offsets and packed lengths include alignment."""
+from dataclasses import dataclass
+import struct
+from zlib import crc32
+
+from ndspy import lz10
+
+ENTRY = struct.Struct("<16sII")
+
+
+def transform(data, seed):
+    """Symmetric stream transform, ARM9 0205B37C, starting on a word boundary."""
+    out = bytearray()
+    for (word,) in struct.iter_unpack("<I", data + bytes(-len(data) % 4)):
+        seed = (seed * 0x5D588B656C078965 + 0x269EC3) & 0xFFFFFFFFFFFFFFFF
+        out.extend((word ^ (seed >> 32)).to_bytes(4, "little"))
+    return bytes(out[:len(data)])
+
+
+@dataclass(frozen=True)
+class Member:
+    name: str
+    offset: int
+    flags: int
+    size: int
+    raw: bytes
+
+    def record(self):
+        return ENTRY.pack(self.name.encode("ascii"), self.offset, self.size << 2 | self.flags)
+
+    def crypt(self, data):
+        return transform(data, crc32(self.record())) if self.flags & 2 else data
+
+    def unpack(self):
+        data = self.crypt(self.raw)
+        if self.flags & 1:
+            if data[:4] != struct.pack("<I", self.size << 8 | 0x10):
+                raise ValueError(f"{self.name}: bad LZ10 header")
+            data = lz10.decompress(data)
+        if len(data) != self.size:
+            raise ValueError(f"{self.name}: bad length")
+        return data
+
+
+def members(archive):
+    if not archive.startswith(b"NFP2.0"):
+        raise ValueError("expected NFP2.0")
+    count, table, start, seed = struct.unpack_from("<IIIQ", archive, 0x34)
+    directory = transform(archive[table:table + count * ENTRY.size], seed)
+    records = list(ENTRY.iter_unpack(directory))
+    if records[0][1] != start:
+        raise ValueError("bad first member")
+    for i, (label, offset, value) in enumerate(records):
+        end = records[i + 1][1] if i + 1 < count else len(archive)
+        name = label.rstrip(b"\0").decode("ascii")
+        if not offset < end <= len(archive) or offset % 16 or end % 16:
+            raise ValueError(f"bad extent for {name}")
+        yield Member(name, offset, value & 3, value >> 2, bytes(archive[offset:end]))

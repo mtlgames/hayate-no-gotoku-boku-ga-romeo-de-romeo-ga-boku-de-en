@@ -12,4 +12,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [rom.md](rom.md) | Prior work, header, FAT, space, NFP transform and LZ10 | Verified on original, expansion untested |
+| [text.md](text.md) | SPC instructions, relocation, ARM9 pools, font trace and scene entry points | Verified structure, provisional runtime roles |
+| [graphics.md](graphics.md) | Mapped backgrounds, sprite cells, 3D textures and original tour | Static survey complete, runtime variants need warps |
+
+Run `python -X utf8 tools/recon.py --check` from the repository root. Use `--dump` to write the unpacked assets under `work/`, then `python -X utf8 tools/survey.py` to recreate the contact sheets. The checks cover the original dump. They do not prove repacking, translation coverage or in-game fit.
