@@ -8,3 +8,5 @@
 - `references/emulator-qa.md` — DeSmuME uses a shared Battery directory without --sav. Supply a zero-byte .dsv to get a private fresh cart per run, especially for parallel save and load tests.
 - `references/emulator-qa.md` — KEYS is the DeSmuME driver's key map. A --var named KEYS breaks input. L.press queues behind any existing route and L.shot needs the .png extension.
 - `references/emulator-qa.md` — Concurrent DeSmuME QA runs can exit 4294967295 without final.png, including before the Lua log opens. Retry that process exit with a fresh boot and keep both the state and smoke checks.
+- `references/platform-nds.md` — Hayate adds spacing to NFTR advance. An advance of 11 gives a 12-pixel pitch in dialogue and 14 in GameOver. At 12 the last pair clips beside a portrait.
+- `references/pipeline.md` — A 105,616-byte SPC in Hayate silently falls back to intermission. A nonblank smoke frame alone passes this failure. Check the first ID on the largest bank.

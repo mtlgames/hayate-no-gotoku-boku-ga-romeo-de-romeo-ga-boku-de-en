@@ -1,0 +1,23 @@
+#group	wrap	line_max	shot	note
+dialogue	none	30	work/qa/marker/PROLOGUE/final.png	Portrait at left, x61. One line per operand, up to two per call.
+narrator	none	30	work/qa/marker/smoke/f000900.png	Faceless x33. Two lines at y328 and 344. Cursor below frame.
+monologue	none	30	work/qa/marker/monologue/final.png	Right portrait at x197, text starts x13.
+quiz	none	30	work/qa/marker/quiz/final.png	Five answer rows at x34 before scrollbar.
+choice	none	34	work/qa/marker/choices/final.png	Standard free and paid option, x28 to 231.
+retro	none	24	work/qa/marker/retro/final.png	White at x58, clear of cursor. Keep c0004.
+ending	none	28	work/qa/marker/bad/final.png	14 pixels per pair at x18. One to three lines.
+voice	none	32	work/qa/marker/voice_entry/final.png	Gallery row at x31, 200 px field.
+costume	none	24	work/qa/marker/dress/final.png	Shop and wardrobe x60 in the narrower 166 px row. Gallery also tested.
+hint	none	24	work/qa/marker/outfit_price/final.png	Locked outfit in the last row at x60.
+name	none	18	work/qa/marker/ZDEBUG/final.png	Character selector x73.
+warning	none	24	work/qa/marker/paid/f001250.png	Insufficient points over option, x58.
+purchase	none	24	work/qa/marker/outfit_warn/f001050.png	Insufficient points in shop, x60.
+toll	none	18	work/qa/marker/paid/f001200.png	Five full-width digits reserved plus eight suffix letters in choice row.
+price	none	20	work/qa/marker/outfit_price/final.png	Five full-width digits plus ten suffix letters in shop row.
+locked	none	10	work/qa/marker/locked/final.png	Unknown voice at x97.
+help	stored	28	work/qa/marker/intermission/final.png	Top screen x40, two lines and trailing LF.
+outfit	none	24	work/qa/marker/dress/final.png	Skip outfit row x60.
+bonus	none	32	work/qa/marker/extras/final.png	Bonus titles x36. Also shown on unlock line two.
+category	none	32	work/qa/marker/unlock/final.png	Unlock line one x34.
+unlock	stored	32	work/qa/marker/unlock_voice/final.png	Two or three lines at x34, keep both substitutions.
+turn	stored	10	work/qa/marker/dance_input/final.png	Three centred dance rows at x100.

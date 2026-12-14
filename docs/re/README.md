@@ -12,7 +12,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| [rom.md](rom.md) | Prior work, header, FAT, space, NFP transform and LZ10 | Verified on original, expansion untested |
+| [rom.md](rom.md) | Prior work, header, FAT, space, NFP transform and LZ10 | Original layout verified, ETC and SPC relocated in marker build |
+| [marker.md](marker.md) | Latin renderer, insertion, width gate and translation inventory | Verified on marker cold boots |
 | [text.md](text.md) | SPC instructions, relocation, ARM9 pools, font trace and scene entry points | Verified structure, provisional runtime roles |
 | [graphics.md](graphics.md) | Mapped backgrounds, sprite cells, 3D textures and original tour | Static survey complete, runtime variants need warps |
 | [debug.md](debug.md) | Cold boots, linked script jumps, game-written save and message viewer | Original DeSmuME tests, retest after insertion |

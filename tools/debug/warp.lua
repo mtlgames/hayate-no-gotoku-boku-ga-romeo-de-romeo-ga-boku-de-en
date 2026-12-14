@@ -20,6 +20,8 @@ local menus = {
   wardrobe={25}, password={26}, communication={27}, minigames={29},
   card_error={30}, reset={14,"up a"}, system_voice={14,"up up right"},
   outfit_price={7,"right a"}, extra_entry={12,"a"},
+  outfit_warn={7,"down a"}, locked={6,"down a 100 t80,146"},
+  unlock={26}, unlock_voice={26},
   cg_list={6,"a"}, cg_entry={6,"a 120 t39,105"},
   voice_list={6,"down a"}, voice_entry={6,"down a 100 t80,146"},
   costume_list={6,"down down a"}, costume_entry={6,"down down a 100 t80,146"},
@@ -41,6 +43,9 @@ local handlers={
 -- count bytes back from 80 to the start of the call's argument sequence.
 -- retro instead starts just after MesHit's stack cleanup, before a literal.
 local jumps={
+  quiz={0x7420,2,-13,"TOEND"},
+  monologue={0x7420,9,-13,"PROLOGUE"},
+  paid={0x7420,154,-13,"HINA0001"},
   clean={0x8428,1,10}, retro={0x7420,3,-13}, meter={0x86a8,1,5},
   dance={0x860c,1,57}, elevator={0x88d8,1,15}, pudding={0x88d8,2,15},
   sumo={0x7e4c,1,20}, mahjong={0x88d8,3,59}, hamster={0x88d8,4,15},
@@ -97,7 +102,7 @@ local warped,last,from,dest=not SCENE
 local cardFailure=false
 local function trigger()
   if menu then
-    if menu[1]==6 then
+    if menu[1]==6 and SCENE~="locked" then
       -- Outfits, sound clips and event CGs, in RAM only.
       put(0x209b841,string.rep(string.char(255),0x55))
       put(0x209b897,string.rep(string.char(255),7))
@@ -138,6 +143,17 @@ local function reached()
   return matches(word(active+0x28)+p,call(handlers[SCENE] or 0x7420))
 end
 L.on_frame(function(n)
+  if SCENE=="quiz" and dest and n%12==0 then
+    local game=word(0x20a4c00)
+    if game>0x2000000 and game<0x2400000 and word(game+0x4f4c)==0 then
+      L.press("a",3)
+    end
+  end
+  if (SCENE=="unlock" or SCENE=="unlock_voice") and n==600 then
+    assert(word(0x238d120)==0x206a250)
+    memory.writedword(0x209cacc,SCENE=="unlock" and 0 or 10)
+    memory.writeword(0x238d114,0x950)
+  end
   if not warped and peek(mode)==3 and peek(task)==1 and word(task+12)==0x202ecdc then
     trigger()
     warped=true

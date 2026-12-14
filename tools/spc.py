@@ -1,5 +1,6 @@
 """Read-only map of Hayate SPC code. Offsets returned here are FILE offsets."""
 from dataclasses import dataclass
+from bisect import bisect_right
 import struct
 
 
@@ -83,3 +84,50 @@ def parse(d):
     if pos != term - 1 or d[pos]:
         raise ValueError("missing FUNC sentinel")
     return Script(strings, calls, branches)
+
+
+def rewrite(data, changes):
+    """Replace by original opcode offset, keeping three different pointer bases."""
+    script = parse(data)
+    if not changes.keys() <= script.strings.keys():
+        raise ValueError("not a literal")
+    out = bytearray()
+    stops, shifts = [], [0]
+    cursor = 0
+    for pos, old in script.strings.items():
+        payload = changes.get(pos, old)
+        if b"\0" in payload:
+            raise ValueError("embedded NUL")
+        out.extend(data[cursor:pos])
+        start = len(out)
+        out.extend(struct.pack("<BH", 16, len(payload)+1))
+        out.extend(payload + b"\0")
+        end = pos + len(old) + 4
+        stops.append(end)
+        shifts.append(len(out) - end)
+        out.extend(data[end:end+2])
+        out.extend(struct.pack("<I", start-19))
+        cursor = end+6
+
+    def move(pos):
+        return pos + shifts[bisect_right(stops, pos)]
+
+    func = 16 + u32(data, 12)
+    end = data.rindex(b"\x8f", 22, func)+1
+    out.extend(data[cursor:end])
+    out.extend(bytes((22-len(out)) % 4))
+    delta = len(out)-func
+    out.extend(data[func:u32(data, 4)+8])
+    struct.pack_into("<I", out, 4, len(out)-8)
+    struct.pack_into("<I", out, 12, func+delta-16)
+    for field, dest in script.branches.items():
+        struct.pack_into("<I", out, move(field), move(dest)-22)
+    pos = func+8
+    while pos < u32(data, 4)+3:
+        pos = data.index(0, pos)+1
+        while (ref := u32(data, pos)):
+            struct.pack_into("<I", out, pos+delta, move(ref+16)-16)
+            pos += 4
+        pos += 4
+    out.extend(bytes(-len(out) % 16))
+    return bytes(out)

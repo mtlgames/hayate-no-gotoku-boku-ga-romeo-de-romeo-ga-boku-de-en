@@ -59,3 +59,30 @@ def members(archive):
         if isinstance(raw, bytearray):
             raw = bytes(raw)
         yield Member(name, offset, value & 3, value >> 2, raw)
+
+
+def rebuild(archive, changes):
+    """Preserve existing streams where possible. Re-key after final allocation."""
+    count, table, start, seed = struct.unpack_from("<IIIQ", archive, 0x34)
+    out = bytearray(archive[:start])
+    directory = bytearray()
+    seen = set()
+    for item in members(archive):
+        size = item.size
+        if item.name in changes:
+            seen.add(item.name)
+            payload = changes[item.name]
+            size = len(payload)
+            if size % 16 and not item.flags & 1:
+                raise ValueError("unaligned raw member")
+            stream = lz10.compress(payload) if item.flags & 1 else payload
+            stream += bytes(-len(stream) % 16)
+        else:
+            stream = item.crypt(bytes(item.raw))
+        new = Member(item.name, len(out), item.flags, size, b"")
+        directory.extend(new.record())
+        out.extend(new.crypt(stream))
+    if seen != changes.keys():
+        raise ValueError("unknown member")
+    out[table:table + count*ENTRY.size] = transform(directory, seed)
+    return bytes(out)
