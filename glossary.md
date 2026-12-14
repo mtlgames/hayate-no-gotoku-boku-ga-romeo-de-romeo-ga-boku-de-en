@@ -117,3 +117,11 @@ Binding as prose (not yet enforced by check):
 - Mahjong: Ron, Tsumo, tenpai, noten, yakuman, 四暗刻 Four Concealed Triplets, ハコ busted ("hako").
 - いいんちょさんレッド -> Class Rep Red. お嬢 (Tama about Nagi) -> the young miss.
 - タマ meaning a ball (bowling) is not Tama: the check flags it; keep the meaning and note it.
+- ヒナ祭り祭り -> Hina Festival Festival (keep the doubled joke); ヒナ人形 Hina doll.
+- マリぽん (Shiori for Maria) -> Mari-pon. 若 (Saki for Wataru) -> Young Master. 咲夜さん (Hayate) Sakuya-san; 咲 (Nagi) Saku.
+- お嬢さん spoken in a play role (prince to heroine) -> young lady / fair maiden, not Milady.
+- Comedy terms: 突っ込み / ツッコミ -> comeback (a born straight man for 突っ込み人間); ボケ -> gag; 漫才 comedy act; 芸人 comedian. Saku's SAKU0090 mini-game: 突っ込む / 突っ込まない Retort / Don't Retort, 突っ込みゲーム Retort Game.
+- Ghost story terms: 悪霊 evil spirit (悪霊ボス Evil Spirit Boss); 霊力 spiritual power; 謎の声 mysterious voice; ゴーストスイーパーハヤテ Ghost Sweeper Hayate; 大おばあさま (Isumi's) Great-grandmother.
+- テロリストリーダー / テロリストA-D -> Terrorist Leader / Terrorist Grunt A-D (as in ARM9); リーダー (thugs' boss) Boss.
+- 十二単 -> twelve-layer robes; 玉手箱 jeweled box; 火ネズミの皮衣 fire-rat robe; 草薙の剣 Kusanagi Sword; 鯉の滝登り carp waterfall climb; トントン相撲 paper sumo; 三千院奥義 Sanzenin Secret Art; モヤシ (the statue's name for Hayate) beansprout.
+- Ending cards: "<Title> End" in title case (e.g. "Don't Drink and Drive End").
