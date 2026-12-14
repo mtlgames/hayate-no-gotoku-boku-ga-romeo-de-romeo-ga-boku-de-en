@@ -1,0 +1,46 @@
+# Gallery screens: headers, tiling label, mode buttons, category plates, chips, character names
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	soft	dx	blur	alpha	box
+NFP2D.KPC	GALM_BG001		8,0,64,16	15	Gallery	header	15	1			lm						
+NFP2D.KPC	GALM_BG002		8,0,64,16	15	Gallery	header	15	1			lm						
+NFP2D.KPC	GALV_BG001		3,36,60,20	0	Gallery	button	13	15	3		cm	0.85					
+NFP2D.KPC	GALV_BG001		131,36,60,20	0	Gallery	button	13	15	3		cm	0.85					
+NFP2D.KPC	GALV_BG001		67,100,60,20	0	Gallery	button	13	15	3		cm	0.85					
+NFP2D.KPC	GALV_BG001		195,100,60,20	0	Gallery	button	13	15	3		cm	0.85					
+NFP2D.KPC	GALV_BG001		3,164,60,20	0	Gallery	button	13	15	3		cm	0.85					
+NFP2D.KPC	GALV_BG001		131,164,60,20	0	Gallery	button	13	15	3		cm	0.85					
+NFP2D.KPC	GALV_BG001		67,228,60,20	0	Gallery	button	13	15	3		cm	0.85					
+NFP2D.KPC	GALV_BG001		195,228,60,20	0	Gallery	button	13	15	3		cm	0.85					
+NFP2D.KPC	GALV_BG002		99,0,60,11	15	Gallery Mode	header	9	1			lm	0.9					
+NFP2D.KPC	GALV_BG002		28,18,69,12	7	Event CG	button	10	4		3	cm	0.85					
+NFP2D.KPC	GALV_BG002		110,18,33,12	7	Voice	button	10	4		3	cm	0.85					
+NFP2D.KPC	GALV_BG002		158,18,68,12	7	Costumes	button	10	4		3	cm	0.85					
+NFP2D.YCE	GALM_CE001	0	11,7,98,16	transparent	Event CG	button	13	15	11	9	lm	0.85					
+NFP2D.YCE	GALM_CE001	1	11,7,98,17	transparent	Voice	button	13	15	11	9	lm	0.85					
+NFP2D.YCE	GALM_CE001	2	11,7,98,16	transparent	Costumes	button	13	15	11	9	lm	0.85					
+NFP2D.YCE	GALM_CE001	3	11,7,98,16	transparent	Mini-Games	button	13	15	11	9	lm	0.85					
+NFP2D.YCE	GALM_CE001	4	11,7,98,16	transparent	Event CG	button	13	12	5	4	lm	0.85					
+NFP2D.YCE	GALM_CE001	5	11,7,98,17	transparent	Voice	button	13	12	5	4	lm	0.85					
+NFP2D.YCE	GALM_CE001	6	11,7,98,16	transparent	Costumes	button	13	12	5	4	lm	0.85					
+NFP2D.YCE	GALM_CE001	7	11,7,98,16	transparent	Mini-Games	button	13	12	5	4	lm	0.85					
+NFP2D.YCE	GALV_CE001	0	6,2,69,12	12	Event CG	button	12	6		5	cm	0.85					
+NFP2D.YCE	GALV_CE001	1	6,2,37,12	12	Voice	button	12	6		5	cm	0.85					
+NFP2D.YCE	GALV_CE001	2	6,2,69,12	12	Costumes	button	12	6		5	cm	0.85					
+NFP2D.YCE	GALV_CE001	3	6,2,69,12	15	Event CG	button	12	8		11	cm	0.85					
+NFP2D.YCE	GALV_CE001	4	6,2,37,12	15	Voice	button	12	8		11	cm	0.85					
+NFP2D.YCE	GALV_CE001	5	6,2,69,12	15	Costumes	button	12	8		11	cm	0.85					
+NFP2D.YCE	GALV_CE001	6	0,0,64,16	transparent	Hinagiku	button	12	15	6	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	7	0,0,32,16	transparent	Nagi	button	12	15	6	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	8	0,0,48,16	transparent	Isumi	button	12	15	6	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	9	0,0,48,16	transparent	Sakuya	button	12	15	6	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	10	0,0,48,16	transparent	Ayumu	button	12	15	6	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	11	0,0,48,16	transparent	Maria	button	12	15	6	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	12	0,0,64,16	transparent	Hinagiku	button	12	15	10	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	13	0,0,32,16	transparent	Nagi	button	12	15	10	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	14	0,0,48,16	transparent	Isumi	button	12	15	10	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	15	0,0,48,16	transparent	Sakuya	button	12	15	10	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	16	0,0,48,16	transparent	Ayumu	button	12	15	10	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	17	0,0,48,16	transparent	Maria	button	12	15	10	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	21	0,0,48,16	transparent	Hayate	button	12	15	6	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	22	0,0,48,16	transparent	Hayate	button	12	15	10	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	23	0,0,48,16	transparent	Other	button	12	15	6	1	lm	0.85					
+NFP2D.YCE	GALV_CE001	24	0,0,48,16	transparent	Other	button	12	15	10	1	lm	0.85					

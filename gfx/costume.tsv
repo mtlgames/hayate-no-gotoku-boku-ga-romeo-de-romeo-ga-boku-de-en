@@ -1,0 +1,15 @@
+# Costume change and voice unlock screens
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	soft	dx	blur	alpha	box
+NFP2D.KPC	COS_BG001		8,0,54,16	15	Costumes	header	15	1			lm	0.75					
+NFP2D.KPC	COS_BG001		58,18,76,14	9	Delusion Target:	button	11	11	7	6	lm	0.75					
+NFP2D.KPC	VOICE_BG001		56,77,32,13	col:58	Cost	button	12	11	2	1	lm	0.85					58,77,29,13
+NFP2D.KPC	VOICE_BG001		56,95,32,14	col:58	Balance	button	12	11	2	1	lm	0.6					58,95,29,14
+NFP2D.KPC	VOICE_BG001		67,122,48,14	15	Unlock	button	12	1		5	cm	0.8					
+NFP2D.KPC	VOICE_BG001		139,122,50,14	15	Cancel	button	12	1		5	cm	0.8					
+NFP2D.YCE	COS_CE004	0	0,1,32,15	transparent	Nagi	button	11	14	2	1	lm	0.85					
+NFP2D.YCE	COS_CE004	1	0,1,56,15	transparent	Hinagiku	button	11	14	2	1	lm	0.85					
+NFP2D.YCE	COS_CE004	2	0,1,40,15	transparent	Isumi	button	11	14	2	1	lm	0.85					
+NFP2D.YCE	COS_CE004	3	0,1,40,15	transparent	Sakuya	button	11	14	2	1	lm	0.85					
+NFP2D.YCE	COS_CE004	4	0,1,40,15	transparent	Ayumu	button	11	14	2	1	lm	0.85					
+NFP2D.YCE	COS_CE004	5	0,1,40,15	transparent	Maria	button	11	14	2	1	lm	0.85					
+NFP2D.YCE	COS_CE004	16	0,1,40,15	transparent	Hayate	button	11	14	2	1	lm	0.85					

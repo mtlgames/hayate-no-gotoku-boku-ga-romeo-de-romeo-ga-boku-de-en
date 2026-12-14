@@ -1,0 +1,41 @@
+# Intermission screen: header, unlock label, plates, buttons, 3D textures (shadows = texture 3)
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	soft	dx	blur	alpha	box
+NFP2D.KPC	SCE_BG01		8,0,114,16	15	Intermission	header	15	1			lm						
+NFP2D.KPC	SCE_BG01		148,151,100,15	8	Choices Unlocked	button	12	12	7	6	lm	0.7					148,152,100,14
+NFP2D.YCE	SCE_CE01	0	12,4,72,18	row:3	Next	button	15	15	2		lm	0.8					
+NFP2D.YCE	SCE_CE01	1	12,4,106,18	row:3	Game Corner	button	15	15	2		lm	0.8					
+NFP2D.YCE	SCE_CE01	2	12,4,72,18	row:3	Costumes	button	15	15	2		lm	0.8					
+NFP2D.YCE	SCE_CE01	3	12,3,72,19	row:21	Save	button	15	15	2		lm	0.8					
+NFP2D.YCE	SCE_CE01	4	12,3,72,19	row:21	Load	button	15	15	2		lm	0.8					
+NFP2D.YCE	SCE_CEL	0	14,8,204,16	15	Next	button	15	5			cm	0.9					
+NFP2D.YCE	SCE_CEL	1	14,8,204,16	15	Butler Tiger's Den	button	15	5			cm	0.9					
+NFP2D.YCE	SCE_CEL	2	14,8,204,16	15	Costumes	button	15	5			cm	0.9					
+NFP2D.YCE	SCE_CEL	3	14,8,204,16	15	Save	button	15	5			cm	0.9					
+NFP2D.YCE	SCE_CEL	4	14,8,204,16	15	Load	button	15	5			cm	0.9					
+NFP2D.YCE	SCE_CEL	5	14,8,204,16	13	Next	button	15	7			cm	0.9					
+NFP2D.YCE	SCE_CEL	6	14,8,204,16	13	Butler Tiger's Den	button	15	7			cm	0.9					
+NFP2D.YCE	SCE_CEL	7	14,8,204,16	13	Costumes	button	15	7			cm	0.9					
+NFP2D.YCE	SCE_CEL	8	14,8,204,16	13	Save	button	15	7			cm	0.9					
+NFP2D.YCE	SCE_CEL	9	14,8,204,16	13	Load	button	15	7			cm	0.9					
+NFP3D.3DG	SCE_3D001	2	0,0,104,19	transparent	Next	button	15	#ffffff	#ff7b39		lm	0.8	1				
+NFP3D.3DG	SCE_3D001	3	0,0,104,19	transparent	Next	button	15	#000000			lm	0.8		-1	1	0.48	
+NFP3D.3DG	SCE_3D002	2	0,0,104,19	transparent	Game Corner	button	15	#ffffff	#ff7b39		lm	0.8	1				
+NFP3D.3DG	SCE_3D002	3	0,0,104,19	transparent	Game Corner	button	15	#000000			lm	0.8		-1	1	0.48	
+NFP3D.3DG	SCE_3D003	2	0,0,104,19	transparent	Costumes	button	15	#ffffff	#ff7b39		lm	0.8	1				
+NFP3D.3DG	SCE_3D003	3	0,0,104,19	transparent	Costumes	button	15	#000000			lm	0.8		-1	1	0.48	
+NFP3D.3DG	SCE_3D004	2	0,0,104,19	transparent	Save	button	15	#ffffff	#ff7b39		lm	0.8	1				
+NFP3D.3DG	SCE_3D004	3	0,0,104,19	transparent	Save	button	15	#000000			lm	0.8		-1	1	0.48	
+NFP3D.3DG	SCE_3D005	2	0,0,104,19	transparent	Load	button	15	#ffffff	#ff7b39		lm	0.8	1				
+NFP3D.3DG	SCE_3D005	3	0,0,104,19	transparent	Load	button	15	#000000			lm	0.8		-1	1	0.48	
+NFP3D.3DG	SCE_3D101	2	0,0,104,19	transparent	Next	button	15	#ffffff	#0083e6		lm	0.8	1				
+NFP3D.3DG	SCE_3D101	3	0,0,104,19	transparent	Next	button	15	#000000			lm	0.8		-1	1	0.48	
+NFP3D.3DG	SCE_3D102	2	0,0,104,19	transparent	Game Corner	button	15	#ffffff	#0083e6		lm	0.8	1				
+NFP3D.3DG	SCE_3D102	3	0,0,104,19	transparent	Game Corner	button	15	#000000			lm	0.8		-1	1	0.48	
+NFP3D.3DG	SCE_3D103	2	0,0,104,19	transparent	Costumes	button	15	#ffffff	#0083e6		lm	0.8	1				
+NFP3D.3DG	SCE_3D103	3	0,0,104,19	transparent	Costumes	button	15	#000000			lm	0.8		-1	1	0.48	
+NFP3D.3DG	SCE_3D104	2	0,0,104,19	transparent	Save	button	15	#ffffff	#0083e6		lm	0.8	1				
+NFP3D.3DG	SCE_3D104	3	0,0,104,19	transparent	Save	button	15	#000000			lm	0.8		-1	1	0.48	
+NFP3D.3DG	SCE_3D105	2	0,0,104,19	transparent	Load	button	15	#ffffff	#0083e6		lm	0.8	1				
+NFP3D.3DG	SCE_3D105	3	0,0,104,19	transparent	Load	button	15	#000000			lm	0.8		-1	1	0.48	
+NFP3D.3DG	SCE_3D202	2	0,0,104,19	transparent	Game Corner	button	15	#ffffff	#8c8c8c		lm	0.8	1				
+NFP3D.3DG	SCE_3D202	3	0,0,104,19	transparent	Game Corner	button	15	#000000			lm	0.8		-1	1	0.48	
