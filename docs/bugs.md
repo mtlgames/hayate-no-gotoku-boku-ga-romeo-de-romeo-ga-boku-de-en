@@ -35,3 +35,7 @@ Ruled, no change:
   checked in game with `tools/force_card.py`.
 - [x] Speaker plate あくりょう read "Giant Ghost"; now "Evil Spirit" (glossary).
 - [x] Credits "Production Support" heading sat 16 px left of the lines under it.
+- [x] Story re-review: the maid's slip in `ADD0000` now reads "a guy like me to…?" (the tell is the male pronoun 僕;
+  "your butler" gave the job away), and Hayate no longer says why Hinagiku called before she does (`BUTLERQS1`).
+- [x] Story re-review, no change: `PROLOGUE1:6D15` (１００％) and the Mecha-Fish cries in `MARI0080` look empty to the
+  reviewer but show their original full-width text in game (`script/keep_jp.txt`).
