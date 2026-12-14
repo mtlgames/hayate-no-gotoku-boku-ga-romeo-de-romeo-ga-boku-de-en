@@ -458,18 +458,25 @@ def sprite_encode(ext, d, edits, cart, stem):
             continue
         if (diff & (owner < 0)).any():
             raise GfxError(f"{stem}.{idx}: edited pixels lie outside every sprite part")
-        for n, p in enumerate(cell.parts):
-            mine = diff & (owner == n)
-            if not mine.any():
-                continue
-            sl = (slice(p.y - cell.top, p.y - cell.top + p.h), slice(p.x - cell.left, p.x - cell.left + p.w))
-            px = cell.part_pixels(data, p).copy()
-            sel = mine[sl]
-            px[sel] = new[sl][sel]
-            tiles = px.reshape(p.h // 8, 8, p.w // 8, 8).transpose(0, 2, 1, 3).reshape(-1, 8, 8)
-            flat = tiles.reshape(-1, 2)
-            at = cell.chars_at + p.start * 32
-            data[at:at + p.w * p.h // 2] = (flat[:, 0] | flat[:, 1] << 4).astype(np.uint8).tobytes()
+        # Write each differing pixel into the part that shows it; a pixel made transparent can uncover a lower
+        # part, so repeat until the cell renders as edited (at most once per layer).
+        for _ in range(len(cell.parts) + 1):
+            for n, p in enumerate(cell.parts):
+                mine = diff & (owner == n)
+                if not mine.any():
+                    continue
+                sl = (slice(p.y - cell.top, p.y - cell.top + p.h), slice(p.x - cell.left, p.x - cell.left + p.w))
+                px = cell.part_pixels(data, p).copy()
+                sel = mine[sl]
+                px[sel] = new[sl][sel]
+                tiles = px.reshape(p.h // 8, 8, p.w // 8, 8).transpose(0, 2, 1, 3).reshape(-1, 8, 8)
+                flat = tiles.reshape(-1, 2)
+                at = cell.chars_at + p.start * 32
+                data[at:at + p.w * p.h // 2] = (flat[:, 0] | flat[:, 1] << 4).astype(np.uint8).tobytes()
+            canvas, owner = cell.render(data)
+            diff = (new != canvas) & (owner >= 0)
+            if not diff.any():
+                break
     data = bytes(data)
     for i, (c, old) in enumerate(before):
         if i in edits:
