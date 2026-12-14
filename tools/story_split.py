@@ -6,15 +6,24 @@ Each chapter file from `batches.py chapters` is a list of `>> ID | speaker | JP`
 scripts (the ID before ':') and at most --max entries unless one script alone is longer. Parts are named
 `<chapter>_pNN.txt`; a chapter that fits stays one part (`_p01`). Only changed parts are rewritten; stale ones are
 removed.
-Exits 1 if any entry with kana or kanji has an empty English line (a batch not merged yet).
+Exits 1 if any entry that needs English (batches.py's rule, by id: not group data, Japanese in the JP) has an empty
+English line (a batch not merged yet). --script names the script folder those ids are read from.
 """
 import argparse
-import re
 import sys
 from pathlib import Path
 
+import batches
+
 ROOT = Path(__file__).resolve().parent.parent
-KANA = re.compile('[ぁ-ヿ一-鿿]')  # rows without these (e.g. "………") stay native, no English
+
+
+def eligible(script):
+    """Ids whose JP needs English: the batch tool's rule, so data operands and centring copies are not counted."""
+    batches.SCRIPT = script
+    batches._KEY.clear()
+    return {k for k, e in batches.index().items()
+            if e.get('group') != 'data' and batches.JAPANESE.search(batches.TOKEN.sub('', e.get('jp') or ''))}
 
 
 def entries(text):
@@ -35,22 +44,24 @@ def entries(text):
             i += 1
 
 
-def main():
+def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument('--src', default='work/qa/story/chapters')
     ap.add_argument('--out', default='work/qa/story/parts')
     ap.add_argument('--max', type=int, default=1300)
-    a = ap.parse_args()
+    ap.add_argument('--script', default='script')
+    a = ap.parse_args(argv)
     src, out = ROOT / a.src, ROOT / a.out
     out.mkdir(parents=True, exist_ok=True)
+    need = eligible(ROOT / a.script)
     keep = set()
-    empty = 0
+    empty = []
     for chap in sorted(src.glob('*.txt')):
         scripts = []
         for script, block in entries(chap.read_text(encoding='utf-8')):
-            jp = block[0].rsplit('|', 1)[-1]
-            if (len(block) < 2 or not block[1].strip()) and KANA.search(jp):
-                empty += 1
+            key = block[0][3:].split('|', 1)[0].strip()
+            if (len(block) < 2 or not block[1].strip()) and key in need:
+                empty.append(key)
             if not scripts or scripts[-1][0] != script:
                 scripts.append((script, []))
             scripts[-1][1].append(block)
@@ -78,7 +89,7 @@ def main():
         if old.name not in keep:
             old.unlink()
     if empty:
-        print(f'{empty} entries without English', file=sys.stderr)
+        print(f'{len(empty)} entries without English: {empty[:8]}', file=sys.stderr)
         return 1
     return 0
 

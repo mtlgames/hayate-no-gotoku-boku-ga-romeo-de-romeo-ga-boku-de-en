@@ -204,21 +204,62 @@ def stickers(cart, out):
 
 
 FONT3x5 = {
-    "T": ("111", "010", "010", "010", "010"), "I": ("111", "010", "010", "010", "111"),
+    "B": ("110", "101", "110", "101", "110"), "U": ("101", "101", "101", "101", "111"),
+    "L": ("100", "100", "100", "100", "111"),
+    "T": ("111", "010", "010", "010", "010"), "I": ("1", "1", "1", "1", "1"),
     "G": ("111", "100", "101", "101", "111"), "E": ("111", "100", "110", "100", "111"),
-    "R": ("110", "101", "110", "101", "101"), "'": ("010", "010", "000", "000", "000"),
+    "R": ("110", "101", "110", "101", "101"), "'": ("1", "1", "0", "0", "0"),
     "S": ("111", "100", "111", "001", "111"), "D": ("110", "101", "101", "101", "110"),
-    "N": ("10001", "11001", "10101", "10011", "10001"), " ": ("000",) * 5,
+    "N": ("10001", "11001", "10101", "10011", "10001"),
 }
 # The banner tiles run left to right at these cell x positions; the game reveals them from the left, one per frame.
-# Two 3x5 letters fit one 8 px tile, so the red line reads TIGER'S DEN (the Japanese tiles hold 執事とらのあな).
+# The red line reads BUTLER TIGER'S DEN (the Japanese tiles hold 執事とらのあな, glossary "Butler Tiger's Den"): it is
+# laid out once across the whole banner, letters kept off the columns no tile covers, and each tile takes its slice.
 TITLE_X = [-34, -30, -21, -13, -4, 4, 12, 21, 31]
-TITLE_CHUNKS = ["", "", "TI", "GE", "R'", "S", "DE", "N", ""]
+TITLE = "BUTLER TIGER'S DEN"
+# start column and word spaces searched so the uncovered columns fall between letters (none splits a letter, DEN's
+# letters stay closer than the word gap): 1 and (4, 2) leave two one-column slides, before L and before N
+TITLE_START, TITLE_SPACES = 1, (4, 2)
 RED, SHADOW = 14, 5
+
+
+def title_strip():
+    """(x0, strip): the lettered banner as tile values, one column per cell x from x0; and which tile owns each column."""
+    x0, x1 = TITLE_X[0], TITLE_X[-1] + 8
+    owner = np.full(x1 - x0, -1)
+    for t in reversed(range(len(TITLE_X))):          # an overlap goes to the left tile
+        owner[TITLE_X[t] - x0:TITLE_X[t] - x0 + 8] = t
+    ink = np.zeros((8, x1 - x0), bool)
+    cur = TITLE_START
+    spaces = iter(TITLE_SPACES)
+    for ch in TITLE:
+        if ch == " ":
+            cur += next(spaces)
+            continue
+        rows = FONT3x5[ch]
+        rows = rows[:3] + (rows[2],) + rows[3:]      # 3x6: a little taller
+        cols = [c for c in range(len(rows[0])) if any(r[c] == "1" for r in rows)]
+        while any(owner[cur + c] < 0 for c in cols):  # no tile there: slide right
+            cur += 1
+        for r, row in enumerate(rows):
+            for c, bit in enumerate(row):
+                if bit == "1":
+                    ink[r, cur + c] = True
+        cur += len(rows[0]) + 1
+    if cur - 1 > x1 - x0:
+        raise ValueError(f"title {TITLE!r} needs {cur - 1} px, the banner has {x1 - x0}")
+    sh = np.zeros_like(ink)
+    sh[1:, 1:] = ink[:-1, :-1]
+    strip = np.zeros(ink.shape, np.uint8)
+    strip[sh & ~ink] = SHADOW
+    strip[ink] = RED
+    strip[:, owner < 0] = 0
+    return x0, strip, owner
 
 
 def title_cells(cart, out):
     n = 0
+    x0, strip, owner = title_strip()
     for idx in range(10, 41):
         img = load(cart, "NFP2D", "YCE", "TG_WCE_A01", idx)
         ox, oy = img.meta["origin"]
@@ -227,21 +268,9 @@ def title_cells(cart, out):
             if y != 0 or w != 8 or h != 8 or x not in TITLE_X:
                 continue
             ix, iy = x - ox, y - oy
-            arr[iy:iy + 8, ix:ix + 8] = 0
-            sh = np.zeros((8, 8), bool)
-            ink = np.zeros((8, 8), bool)
-            for k, ch in enumerate(TITLE_CHUNKS[TITLE_X.index(x)]):
-                rows = FONT3x5[ch]
-                rows = rows[:3] + (rows[2],) + rows[3:] if len(rows) == 5 else rows     # 3x6: a little taller
-                for r, row in enumerate(rows):
-                    for c, bit in enumerate(row):
-                        if bit == "1":
-                            ink[r, 4 * k + c] = True
-            sh[1:, 1:] = ink[:-1, :-1]
-            sh[:, :1] = False
-            tile = np.zeros((8, 8), np.uint8)
-            tile[sh & ~ink] = SHADOW
-            tile[ink] = RED
+            cols = slice(x - x0, x - x0 + 8)
+            tile = strip[:, cols].copy()
+            tile[:, owner[cols] != TITLE_X.index(x)] = 0
             arr[iy:iy + 8, ix:ix + 8] = tile
         img.arr = arr
         save(img, out, "NFP2D", "YCE", "TG_WCE_A01", idx)
