@@ -23,7 +23,7 @@ class Member:
     offset: int
     flags: int
     size: int
-    raw: bytes
+    raw: bytes | memoryview
 
     def record(self):
         return ENTRY.pack(self.name.encode("ascii"), self.offset, self.size << 2 | self.flags)
@@ -32,7 +32,7 @@ class Member:
         return transform(data, crc32(self.record())) if self.flags & 2 else data
 
     def unpack(self):
-        data = self.crypt(self.raw)
+        data = self.crypt(bytes(self.raw))
         if self.flags & 1:
             if data[:4] != struct.pack("<I", self.size << 8 | 0x10):
                 raise ValueError(f"{self.name}: bad LZ10 header")
@@ -43,10 +43,10 @@ class Member:
 
 
 def members(archive):
-    if not archive.startswith(b"NFP2.0"):
+    if archive[:6] != b"NFP2.0":
         raise ValueError("expected NFP2.0")
     count, table, start, seed = struct.unpack_from("<IIIQ", archive, 0x34)
-    directory = transform(archive[table:table + count * ENTRY.size], seed)
+    directory = transform(bytes(archive[table:table + count * ENTRY.size]), seed)
     records = list(ENTRY.iter_unpack(directory))
     if records[0][1] != start:
         raise ValueError("bad first member")
@@ -55,4 +55,7 @@ def members(archive):
         name = label.rstrip(b"\0").decode("ascii")
         if not offset < end <= len(archive) or offset % 16 or end % 16:
             raise ValueError(f"bad extent for {name}")
-        yield Member(name, offset, value & 3, value >> 2, bytes(archive[offset:end]))
+        raw = archive[offset:end]
+        if isinstance(raw, bytearray):
+            raw = bytes(raw)
+        yield Member(name, offset, value & 3, value >> 2, raw)
