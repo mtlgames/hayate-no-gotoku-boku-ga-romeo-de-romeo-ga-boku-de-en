@@ -4,7 +4,8 @@
 
 Each chapter file from `batches.py chapters` is a list of `>> ID | speaker | JP` + `   EN` pairs. A part holds whole
 scripts (the ID before ':') and at most --max entries unless one script alone is longer. Parts are named
-`<chapter>_pNN.txt`; a chapter that fits stays one part (`_p01`). The output folder is rewritten each run.
+`<chapter>_pNN.txt`; a chapter that fits stays one part (`_p01`). Only changed parts are rewritten; stale ones are
+removed.
 Exits 1 if any entry with kana or kanji has an empty English line (a batch not merged yet).
 """
 import argparse
@@ -42,8 +43,7 @@ def main():
     a = ap.parse_args()
     src, out = ROOT / a.src, ROOT / a.out
     out.mkdir(parents=True, exist_ok=True)
-    for old in out.glob('*.txt'):
-        old.unlink()
+    keep = set()
     empty = 0
     for chap in sorted(src.glob('*.txt')):
         scripts = []
@@ -68,9 +68,15 @@ def main():
             head = (f'## {chap.stem} part {n}/{len(parts)}: scripts {names[0]}..{names[-1]}, {count} entries\n'
                     f'## Story order within the chapter; branches and choices may follow each other.\n')
             body = '\n'.join('\n'.join(blk) for _, bl in part for blk in bl)
-            (out / f'{chap.stem}_p{n:02d}.txt').write_text(head + body + f'\n## END - {count} entries\n',
-                                                            encoding='utf-8')
+            text = head + body + f'\n## END - {count} entries\n'
+            path = out / f'{chap.stem}_p{n:02d}.txt'
+            keep.add(path.name)
+            if not path.exists() or path.read_text(encoding='utf-8') != text:
+                path.write_text(text, encoding='utf-8')  # unchanged parts keep their mtime (story_review.py)
         print(f'{chap.stem}: {len(parts)} parts')
+    for old in out.glob('*.txt'):
+        if old.name not in keep:
+            old.unlink()
     if empty:
         print(f'{empty} entries without English', file=sys.stderr)
         return 1
