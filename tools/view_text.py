@@ -20,14 +20,31 @@ def scripts(cart):
             if m.name.endswith(".SPC")}
 
 
+def by_call(script):
+    """The literals grouped by the call that follows them, [(pos, bytes)] per call, plus the trailing ones."""
+    groups, cur = [], []
+    for pos in sorted(script.calls | script.strings):
+        if pos in script.strings:
+            cur.append((pos, script.strings[pos]))
+        else:
+            groups.append(cur)
+            cur = []
+    return groups + [cur]
+
+
 def catalog(path):
     source = rom.NintendoDSRom.fromFile(str(ORIGINAL))
     current = source if path.resolve() == ORIGINAL else rom.NintendoDSRom.fromFile(str(path))
     original = scripts(source)
     actual = original if current is source else scripts(current)
     for name, script in original.items():
-        for pos, data in zip(script.strings, actual[name].strings.values(), strict=True):
-            yield f"{name}:{pos:X}", data
+        for olds, news in zip(by_call(script), by_call(actual[name]), strict=True):
+            if len(news) == len(olds) + 1 == 2:     # the build gave a one-line box a second line: show both
+                news = [news[0][0], news[0][1] + b"\n" + news[1][1]]
+                yield f"{name}:{olds[0][0]:X}", news[1]
+                continue
+            for (pos, _), (_, data) in zip(olds, news, strict=True):
+                yield f"{name}:{pos:X}", data
     for field, pos, _ in recon.arm_strings(bytes(source.arm9)):
         off = spc.u32(current.arm9, field) - 0x02000000
         if not 0 <= off < len(current.arm9):

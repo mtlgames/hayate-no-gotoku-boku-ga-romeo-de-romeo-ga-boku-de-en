@@ -29,6 +29,7 @@ ROWS = """
 """
 GLYPHS = {chr(i): bytes.fromhex(rows).ljust(9, b'\0')
           for i, rows in enumerate(ROWS.split(), 32)}
+GLYPHS['…'] = bytes.fromhex('00000000001515').ljust(9, b'\0')  # one letter: three 1x2 dots at columns 0, 2, 4
 
 
 def tile(pair):

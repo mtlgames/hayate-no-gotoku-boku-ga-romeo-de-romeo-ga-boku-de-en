@@ -10,7 +10,7 @@ import spc
 
 
 def test_letters():
-    assert set(latin.GLYPHS) == set(map(chr, range(32, 127)))
+    assert set(latin.GLYPHS) == set(map(chr, range(32, 127))) | {'…'}
     for c, glyph in latin.GLYPHS.items():
         assert len(glyph) == 9 and max(glyph) < 32
         assert any(glyph) == (c != ' ')

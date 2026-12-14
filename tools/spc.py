@@ -86,17 +86,39 @@ def parse(d):
     return Script(strings, calls, branches)
 
 
+def second_line_call(data, script, pos):
+    """Offset of the MesHit/MesMon call taking the literal at pos as its only text, checked against the one layout
+    the scripts use: literal, `28 00`, `29 argc`, `80 ref`, `2a 00`, `31 0f argc*4` (the stack drop)."""
+    tail = pos + len(script.strings[pos]) + 4 + 8
+    argc = data[tail+1]
+    if (data[tail-2:tail] != b"\x28\x00" or script.calls.get(tail) not in ("MesHit", "MesMon")
+            or data[tail+2:tail+5] != bytes(3) or data[tail+5] != 0x80 or data[tail+10:tail+12] != b"\x2a\x00"
+            or data[tail+12:tail+18] != bytes((0x31, 0x0F, argc * 4, 0, 0, 0))):
+        raise ValueError(f"literal at {pos:#x}: not the only text of a MesHit/MesMon call")
+    return tail
+
+
 def rewrite(data, changes):
-    """Replace by original opcode offset, keeping three different pointer bases."""
+    """Replace by original opcode offset, keeping three different pointer bases.
+
+    A change may be (first line, second line): the second line becomes a new literal pushed right after the first,
+    and its MesHit/MesMon call takes one more argument (argc and the stack drop after the call grow by one)."""
     script = parse(data)
     if not changes.keys() <= script.strings.keys():
         raise ValueError("not a literal")
+    data = bytearray(data)
+    for pos, payload in changes.items():
+        if isinstance(payload, tuple):
+            tail = second_line_call(data, script, pos)
+            data[tail+1] += 1
+            data[tail+14] += 4
     out = bytearray()
     stops, shifts = [], [0]
     cursor = 0
     for pos, old in script.strings.items():
         payload = changes.get(pos, old)
-        if b"\0" in payload:
+        payload, extra = payload if isinstance(payload, tuple) else (payload, None)
+        if b"\0" in payload or extra and b"\0" in extra:
             raise ValueError("embedded NUL")
         out.extend(data[cursor:pos])
         start = len(out)
@@ -108,6 +130,15 @@ def rewrite(data, changes):
         out.extend(data[end:end+2])
         out.extend(struct.pack("<I", start-19))
         cursor = end+6
+        if extra is not None:
+            tail = cursor + 2
+            out.extend(data[cursor:tail])                       # 28 00 after the first line
+            cursor = tail
+            second = len(out)
+            out.extend(struct.pack("<BH", 16, len(extra)+1) + extra + b"\0")
+            out.extend(data[end:end+2] + struct.pack("<I", second-19) + b"\x28\x00")
+            stops.append(tail)                                  # the call and all after it move past the new line
+            shifts.append(len(out) - tail)
 
     def move(pos):
         return pos + shifts[bisect_right(stops, pos)]
