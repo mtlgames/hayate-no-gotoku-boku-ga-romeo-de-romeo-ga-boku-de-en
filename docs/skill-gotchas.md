@@ -15,3 +15,7 @@
 - assets/batches.py merge: refuses to replace existing English without --overwrite; review and story fixes need it.
 - Claude Code Edit/Write strip a trailing space in a TSV cell; batches.py check demands the JP row's trailing space in the English, so translators needed a scratch script for those rows.
 - scripts/review_agent.py (codex): ~1 in 10 batch reports used "##"/"###" level headings, so a fixed "#### Critical" parser counted nothing; parse heading level loosely.
+- scripts/jp_left.py: raw `--sjis` scan consumes both bytes of a 1-char false match before continuing, masking valid runs starting at the opposite byte parity (e.g. `89 93 FA 96 7B` misses `93 FA 96 7B` 日本); scan even and odd byte parities independently in `tools/jp_left.py`.
+- scripts/jp_left.py --log --tbl: a custom English font `.tbl` must also map native 2-byte CP932 punctuation/digits/full-width Latin (`0x8140..0x879F`), or `jp_left.py` steps 1 byte over retained symbols (`Ｐｔｓ．`) and misreads out of phase as kanji.
+- scripts/vqa.py: full-resolution 2×2 dual-screen NDS sheets (256×384 per tile, 512×768 paired to 1024×768) came back "unreadable at sheet scale" on dense menus; use `--zoom 2` with 2 tiles per sheet (1028×772) for all UI/menu/graphics sheets as well as dialogue crops.
+- scripts/qa_gate.py: `qa_gate.py init` snapshots `git ls-files`; re-run `qa_gate.py init` after `git add`ing new QA helper scripts so `qa_gate.py check` does not treat newly tracked scripts as post-tour code edits.

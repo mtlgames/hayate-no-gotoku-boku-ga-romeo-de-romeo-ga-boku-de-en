@@ -297,11 +297,11 @@ def kpc_encode(d, edits, cart, stem):
     chars = k.chars.copy()
     count = len(chars)
     if k.four:
-        banks = screen >> 12
-        bad = changed & ((new_t >> 4) != banks[:, :, None, None]).any(axis=(2, 3))
+        new_banks = new_t[:, :, 0, 0] >> 4
+        bad = changed & ((new_t >> 4) != new_banks[:, :, None, None]).any(axis=(2, 3))
         if bad.any():
             where = [(int(x) * 8, int(y) * 8) for y, x in np.argwhere(bad)[:8]]
-            raise GfxError(f"pixels outside the tile's palette bank at tile origins (x,y) {where}"
+            raise GfxError(f"pixels mix palette banks inside a tile at origins (x,y) {where}"
                            f" ({int(bad.sum())} tiles)")
         new_t = new_t & 15
     used = set(np.unique(screen[~changed] & 1023).tolist())
@@ -330,7 +330,7 @@ def kpc_encode(d, edits, cart, stem):
             hit = (c, 0)
             placed += 1
         c, bits = hit
-        e = int(screen[y, x]) & 0xF000
+        e = (int(new_banks[y, x]) << 12) if k.four else (int(screen[y, x]) & 0xF000)
         screen[y, x] = e | (bits << 10) | c
     for c in was_used - used:
         chars[c] = 0

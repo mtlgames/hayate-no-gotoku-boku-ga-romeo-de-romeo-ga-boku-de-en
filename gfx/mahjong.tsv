@@ -1,21 +1,21 @@
 # mahjong: scroll status lines + vertical label (MNG9_BG01-06: tools/gfx_mahjong.py after render: bank-aware paper/ink, rotated label), tile faces (MNG9_CE02: numerals -> digits, winds E/S/W/N, dragons R/G; red 萬 kept), Draw/Dora labels
 group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	thr
-NFP2D.KPC	MNG9_BG01		24,28,228,16	15	East 2   South Seat   24000 pts   Turn 8	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG01		24,28,228,16	15	East 2   South Seat   24000 points   Turn 8	button	11	1			cm	0.82	0.5
 NFP2D.KPC	MNG9_BG01		60,58,136,18	15	Which tile to discard?	button	11	1			cm	0.85	0.5
 NFP2D.KPC	MNG9_BG01		3,28,12,48	15	-	button		1			cm		
-NFP2D.KPC	MNG9_BG02		24,28,228,16	15	South 4   North Seat   1300 pts   Turn 11	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG02		24,28,228,16	15	South 4   North Seat   1300 points   Turn 11	button	11	1			cm	0.82	0.5
 NFP2D.KPC	MNG9_BG02		60,58,136,18	15	Which tile to discard?	button	11	1			cm	0.85	0.5
 NFP2D.KPC	MNG9_BG02		3,28,12,48	15	-	button		1			cm		
-NFP2D.KPC	MNG9_BG03		24,28,228,16	15	East 4   East Seat   28000 pts   Turn 15	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG03		24,28,228,16	15	East 4   East Seat   28000 points   Turn 15	button	11	1			cm	0.82	0.5
 NFP2D.KPC	MNG9_BG03		60,58,136,18	15	Which tile to discard?	button	11	1			cm	0.85	0.5
 NFP2D.KPC	MNG9_BG03		3,28,12,48	15	-	button		1			cm		
-NFP2D.KPC	MNG9_BG04		24,28,228,16	15	East 1   West Seat   25000 pts   Turn 5	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG04		24,28,228,16	15	East 1   West Seat   25000 points   Turn 5	button	11	1			cm	0.82	0.5
 NFP2D.KPC	MNG9_BG04		60,58,136,18	15	Which tile to discard?	button	11	1			cm	0.85	0.5
 NFP2D.KPC	MNG9_BG04		3,28,12,48	15	-	button		1			cm		
-NFP2D.KPC	MNG9_BG05		24,28,228,16	15	South 1   South Seat   18000 pts   Turn 10	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG05		24,28,228,16	15	South 1   South Seat   18000 points   Turn 10	button	11	1			cm	0.82	0.5
 NFP2D.KPC	MNG9_BG05		60,58,136,18	15	Which tile to discard?	button	11	1			cm	0.85	0.5
 NFP2D.KPC	MNG9_BG05		3,28,12,48	15	-	button		1			cm		
-NFP2D.KPC	MNG9_BG06		24,28,228,16	15	East 3   North Seat   23000 pts   Turn 8	button	11	1			cm	0.85	0.5
+NFP2D.KPC	MNG9_BG06		24,28,228,16	15	East 3   North Seat   23000 points   Turn 8	button	11	1			cm	0.82	0.5
 NFP2D.KPC	MNG9_BG06		60,58,136,18	15	Which tile to discard?	button	11	1			cm	0.85	0.5
 NFP2D.KPC	MNG9_BG06		3,28,12,48	15	-	button		1			cm		
 NFP2D.YCE	MNG9_CE02	0	2,14,13,7	12	1	caption		1			cm	1	0.5

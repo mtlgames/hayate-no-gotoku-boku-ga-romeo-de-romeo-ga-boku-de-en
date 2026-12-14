@@ -40,11 +40,25 @@ def main():
         dark = np.concatenate(dark)
         vals, cnt = np.unique(dark, axis=0, return_counts=True)
         target = vals[cnt.argmax()] if len(vals) else np.zeros(3, np.int32)
-        for (x, y, w, h) in RECTS:
+        # Pick a dark+parchment fallback bank for tiles in the text rects whose original bank lacks true dark ink.
+        good_banks = [
+            bb for bb in range(16)
+            if pal[bb * 16:(bb + 1) * 16].any()
+            and pal[bb * 16 + 1:(bb + 1) * 16].sum(-1).min() < 40
+            and pal[bb * 16 + 1:(bb + 1) * 16].sum(-1).max() > 680
+        ]
+        fallback_b = max(good_banks, key=lambda bb: pal[bb * 16 + 1:(bb + 1) * 16].sum(-1).max()) if good_banks else None
+        for r_idx, (x, y, w, h) in enumerate(RECTS):
             for ty in range(y // 8, (y + h - 1) // 8 + 1):
                 for tx in range(x // 8, (x + w - 1) // 8 + 1):
-                    b = banks[ty][tx]
+                    orig_b = banks[ty][tx]
+                    b = orig_b
                     cols = pal[b * 16:(b + 1) * 16]
+                    switched = False
+                    if r_idx < 2 and fallback_b is not None and cols[1:].sum(-1).min() >= 60:
+                        b = fallback_b
+                        cols = pal[b * 16:(b + 1) * 16]
+                        switched = True
                     x0, x1 = max(x, tx * 8), min(x + w, tx * 8 + 8)
                     y0, y1 = max(y, ty * 8), min(y + h, ty * 8 + 8)
                     blk = orig[y0:y1, x0:x1]
@@ -60,9 +74,20 @@ def main():
                     di = [((cols[n] - target) ** 2).sum() for n in range(16)]
                     ink_n = min(range(1, 16), key=lambda n: (di[n], n))
                     black[(ty, tx)] = ink_n
+                    if switched:
+                        # Remap the whole 8x8 tile to the new bank (4bpp KPC requires uniform bank per tile).
+                        tile_orig = orig[ty * 8:ty * 8 + 8, tx * 8:tx * 8 + 8]
+                        tile_rgb = pal[tile_orig]
+                        tile_sub = out[ty * 8:ty * 8 + 8, tx * 8:tx * 8 + 8]
+                        for yy in range(8):
+                            for xx in range(8):
+                                if not (y0 <= ty * 8 + yy < y1 and x0 <= tx * 8 + xx < x1):
+                                    px_rgb = tile_rgb[yy, xx]
+                                    best_n = min(range(1, 16), key=lambda n: ((cols[n] - px_rgb) ** 2).sum())
+                                    tile_sub[yy, xx] = b * 16 + best_n
                     sub = out[y0:y1, x0:x1]
-                    placeholder = sub == b * 16 + 15
-                    sub[sub == b * 16 + 1] = b * 16 + ink_n
+                    placeholder = sub == orig_b * 16 + 15
+                    sub[sub == orig_b * 16 + 1] = b * 16 + ink_n
                     # paper row by row: keeps the vertical gradient of the face
                     for r in range(y1 - y0):
                         lr = rgb[r][light[r]] if light[r].any() else None

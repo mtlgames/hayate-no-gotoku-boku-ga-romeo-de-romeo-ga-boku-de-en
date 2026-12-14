@@ -102,13 +102,16 @@ local warped,last,from,dest=not SCENE
 local cardFailure=false
 local function trigger()
   if menu then
-    if menu[1]==6 and SCENE~="locked" then
-      -- Outfits, sound clips and event CGs, in RAM only.
-      put(0x209b841,string.rep(string.char(255),0x55))
-      put(0x209b897,string.rep(string.char(255),7))
-    elseif menu[1]==12 then
-      poke(0x209b896,15)
-    elseif menu[1]==5 then
+    if not NO_RAM_CHEAT then
+      if menu[1]==6 and SCENE~="locked" then
+        -- Outfits, sound clips and event CGs, in RAM only.
+        put(0x209b841,string.rep(string.char(255),0x55))
+        put(0x209b897,string.rep(string.char(255),7))
+      elseif menu[1]==12 then
+        poke(0x209b896,15)
+      end
+    end
+    if menu[1]==5 then
       put(0x209c8a8,"NAGI0001\0")
     end
     poke(mode,menu[1])

@@ -167,8 +167,8 @@ def stickers(cart, out):
     # A dark plate with white lettering laid over the old tilted title (the old art was in front of the tiger too).
     S = 8
     ang = np.radians(24.1)
-    cx, cy = 32.0, 41.0                      # plate centre
-    length, thick = 68.0, 19.0
+    cx, cy = 32.0, 39.5                      # plate centre (kept inside dark-capable tile banks)
+    length, thick = 64.0, 19.0
     ux, uy = np.cos(ang), -np.sin(ang)       # along the band, rising to the right
     vx, vy = np.sin(ang), np.cos(ang)        # across it
     corners = [(cx + sx * ux * length / 2 + sy * vx * thick / 2, cy + sx * uy * length / 2 + sy * vy * thick / 2)
@@ -177,9 +177,12 @@ def stickers(cart, out):
     ImageDraw.Draw(plate).polygon([(x * S, y * S) for x, y in corners], fill=255)
     border = Image.new("L", (R * S, R * S), 0)
     ImageDraw.Draw(border).polygon([(x * S, y * S) for x, y in corners], outline=255, width=int(1.2 * S))
-    font = gfx.load_font("header", 11 * S)
+    font1 = gfx.load_font("header", int(7.0 * S))
+    font2 = gfx.load_font("header", int(8.0 * S))
     txt = Image.new("L", (int(length * S), int(thick * S)), 0)
-    ImageDraw.Draw(txt).text((txt.width // 2, txt.height // 2), "Tiger's Den", font=font, fill=255, anchor="mm")
+    drw = ImageDraw.Draw(txt)
+    drw.text((txt.width // 2, int(thick * S * 0.27)), "BUTLER", font=font1, fill=255, anchor="mm")
+    drw.text((txt.width // 2, int(thick * S * 0.72)), "TIGER'S DEN", font=font2, fill=255, anchor="mm")
     txt = txt.rotate(np.degrees(ang), resample=Image.BICUBIC, expand=True)
     letters = Image.new("L", (R * S, R * S), 0)
     letters.paste(txt, (int(cx * S - txt.width / 2), int(cy * S - txt.height / 2)))
