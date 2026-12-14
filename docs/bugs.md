@@ -1,0 +1,28 @@
+# Bugs
+
+Playtest findings and their outcome. Ticked = fixed or ruled.
+
+## Agent playtests, 2026-12-14 (build from commit 0c15ed9; prologue/menus, all six routes, bonus and quiz)
+
+Fixed:
+
+- [x] Title "Press Start": dark squares, a pale tile and a green blob around the logo. `tools/gfx_title.py` quantised each tile to its old palette bank; it now picks the best bank per tile.
+- [x] Quiz intro card (`TG_TBG_B01`) still Japanese. Never surveyed; added to `gfx/groups.tsv` and redrawn. Episode number corrected to 8810.
+- [x] Password screen OK/Back/restart buttons and direction glyphs Japanese (found by the unsurveyed-image sweep that followed). Added to the survey and redrawn.
+- [x] Credits, options values, locked gallery thumbnails, quiz end card: small captions with dropped strokes ("Hayale", "Planhing"). `tools/gfx.py` now renders captions with 1-bit hinting.
+- [x] Costume unlock hints did not read as hints ("If I press the A Button?").
+- [x] Wording: zapping system, vampire ad-lib, "today~.", comma before "…so", "Hoi!", NAGI0005 tense and full stop.
+- [x] Punctuation-only lines (`…？`, `……`) drew full-width and spaced: 604 lines given Latin forms (`tools/punct_en.py`).
+
+Ruled, no change:
+
+- [x] Locked choice prices "１００Ｐｔｓ．" are full-width: the game prints the digits full-width and the suffix matches them (`script/keep_jp.txt`).
+- [x] "Voice" plate cut off above the paper-plane prompt: the original cuts 天の声 the same way (compared on the original ROM).
+- [x] Cursor "stuck" on a locked choice: down works once the menu has settled; the playtester pressed before it did (re-checked, the cursor reaches the open option).
+- [x] Japanese faintly behind the delete-save popup: the blurred ghost art `SV_BG002`, kept by D11.
+- [x] "-san" on Paris in the play: honorifics are kept (D1); the Japanese says パリスさん.
+- [x] System Voice value "Voice": matches the in-game name plate (D10).
+- [x] "Milady" for Nagi in MARI0041: the Japanese says お嬢さま there.
+- [x] MARI0010 "Nothing but \"Princess\" is the same" and "Wh-no": reworded.
+- [x] Clear-data prompt asks twice: so does the original.
+- [x] Tutorial heading and "Now you try!" reach the screen edge: inside the image, not clipped.

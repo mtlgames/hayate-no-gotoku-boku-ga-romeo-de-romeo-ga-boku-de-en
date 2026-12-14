@@ -193,22 +193,40 @@ def quantise_to_banks(rgb, banks, pal):
     return np.take_along_axis(cand, dist.argmin(2)[:, :, None], 2)[:, :, 0].astype(np.uint8)
 
 
+def best_bank_tiles(comp, arr, banks, pal, touched):
+    """Re-quantise every 8x8 tile holding a touched pixel in whichever of the image's own banks fits it best (the
+    importer rewrites the tile's bank). A tile's original bank often holds only the Japanese lettering's colours,
+    which turned the foliage around the new logo into dark squares."""
+    own = banks.astype(int)
+    used = sorted({int(b) for b in own[::8, ::8].ravel()})
+    tiles = lambda m: m.reshape(H // 8, 8, W // 8, 8).transpose(0, 2, 1, 3)          # noqa: E731
+    quant = [quantise_to_banks(comp, np.full((H, W), b, np.uint8), pal) for b in used]
+    cost = np.stack([tiles((((pal[q].astype(float) - comp) ** 2) * np.array([3.0, 5.0, 2.0])).sum(2)).sum((2, 3))
+                     for q in quant])
+    for i, b in enumerate(used):                                        # a tie keeps the tile's own bank
+        cost[i] -= (own[::8, ::8] == b) * 1e-3
+    pick = cost.argmin(0).repeat(8, 0).repeat(8, 1)
+    new = np.take_along_axis(np.stack(quant), pick[None], 0)[0]
+    clear = ((arr & 15) == 0) & ~touched                                # nibble 0 stays see-through in the new bank
+    new[clear] = new[clear] & 0xF0
+    res = arr.copy()
+    redo = tiles(touched).any((2, 3)).repeat(8, 0).repeat(8, 1)
+    res[redo] = new[redo]
+    return res
+
+
 SHIFTS = [(0, -48), (0, 24), (-56, 0), (56, 0), (0, -24), (0, 48), (-28, -28), (28, 28), (-80, 0), (80, 0),
           (0, -72), (0, 72)]
 
 
-TILE_SHIFTS = [(0, -6), (0, 3), (-7, 0), (7, 0), (0, -3), (0, 6), (-10, 0), (10, 0), (0, -9), (0, 9), (-3, 0), (3, 0),
-               (-14, 0), (14, 0), (-5, -5), (5, 5), (-5, 5), (5, -5), (0, -12), (0, 12)]
-
-
-def scenery_fill(rgb, mask):
+def scenery_fill(rgb, mask, avoid):
     """Foliage under the removed logo: copy green, unmasked pixels from fixed offsets (keeps the leaf texture;
     Telea inpainting smears the sky colour in). Whatever is still open falls back to OpenCV inpainting."""
     k = mask.astype(bool)
     out = rgb.astype(float).copy()
     open_ = k.copy()
     r, g, b = (rgb[..., i].astype(int) for i in range(3))
-    leaf = (g > r + 10) & (g > b + 20) & ~k
+    leaf = (g > r + 10) & (g > b + 20) & ~k & ~avoid      # the subtitle's olive boxes pass the colour test
     yy, xx = np.mgrid[0:H, 0:W]
     for dx, dy in SHIFTS:
         sy, sx = yy + dy, xx + dx
@@ -233,7 +251,7 @@ def build_kpc(name, src, out, masks, logo, flat_bg):
     if flat_bg is not None:
         rgb[mask] = flat_bg
     else:
-        rgb = scenery_fill(pal[arr], word)                       # leaves behind the wordmark
+        rgb = scenery_fill(pal[arr], word, sub)                  # leaves behind the wordmark
         k = cv2.dilate(sub.astype(np.uint8), np.ones((3, 3), np.uint8))   # sky and trunks behind the subtitle
         bgr = cv2.cvtColor(rgb.astype(np.uint8), cv2.COLOR_RGB2BGR)
         inp = cv2.cvtColor(cv2.inpaint(bgr, k, 3, cv2.INPAINT_TELEA), cv2.COLOR_BGR2RGB)
@@ -242,25 +260,7 @@ def build_kpc(name, src, out, masks, logo, flat_bg):
     a = logo[..., 3:4]
     comp = rgb * (1 - a) + logo[..., :3] * a
     touched = mask | (a[..., 0] > 0.02)
-    new = quantise_to_banks(comp, banks, pal)
-    res = arr.copy()
-    res[touched] = new[touched]
-    if flat_bg is None:
-        # The scenery copy has almost no spare tiles (703 chars, import cannot add any). Where the Japanese is
-        # removed and no lettering lands, reuse a whole untouched foliage tile of the same bank from a fixed
-        # offset: the importer dedupes it into an existing char instead of spending a new one.
-        tl = lambda m: m.reshape(H // 8, 8, W // 8, 8).any((1, 3))                      # noqa: E731
-        t_mask, t_ink = tl(mask), tl(a[..., 0] > 0.02)
-        tb = banks[::8, ::8] >> 4
-        leaf = (lambda c: (c[..., 1].astype(int) > c[..., 0] + 10) & (c[..., 1].astype(int) > c[..., 2] + 20))(pal[arr])
-        t_leaf = leaf.reshape(H // 8, 8, W // 8, 8).mean((1, 3))
-        for ty, tx in np.argwhere(tl(word) & ~tl(sub) & ~t_ink):
-            for dx, dy in TILE_SHIFTS:
-                sy, sx = ty + dy, tx + dx
-                if (0 <= sy < H // 8 and 0 <= sx < W // 8 and not t_mask[sy, sx] and not t_ink[sy, sx]
-                        and tb[sy, sx] == tb[ty, tx] and t_leaf[sy, sx] >= 0.9):
-                    res[ty * 8:ty * 8 + 8, tx * 8:tx * 8 + 8] = arr[sy * 8:sy * 8 + 8, sx * 8:sx * 8 + 8]
-                    break
+    res = best_bank_tiles(comp, arr, banks, pal, touched)
     gfx.save_png(gfx.indexed(res, [tuple(c) for c in pal]), out / f"{name}.png")
     return res
 

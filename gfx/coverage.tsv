@@ -182,6 +182,23 @@ NFP2D.YCE.TG_WCE_A01.9	notext	already English: WARNING!!! / NEXT SCENE frames
 NFP3D.3DG.TG_TBG_C01.0	notext	bamboo stalk
 NFP3D.3DG.TG_TBG_C01.1	notext	bamboo stalk
 NFP3D.3DG.TG_TBG_C01.2	notext	bamboo stalk
+NFP3D.3DG.TG_TBG_B01.0	notext	clock digits 8:14 only
+NFP3D.3DG.TG_TBG_B01.1	notext	digits 15 only
+NFP3D.3DG.PSW_3D009.0	notext	A button letter
+NFP3D.3DG.PSW_3D010.0	notext	B button letter
+NFP3D.3DG.PSW_3D011.0	notext	X button letter
+NFP3D.3DG.PSW_3D012.0	notext	Y button letter
+NFP3D.3DG.PSW_3D013.0	notext	skull button icon
+NFP3D.3DG.PSW_3DA09.0	notext	glowing A button
+NFP3D.3DG.PSW_3DA10.0	notext	glowing B button
+NFP3D.3DG.PSW_3DA11.0	notext	glowing X button
+NFP3D.3DG.PSW_3DA12.0	notext	glowing Y button
+NFP3D.3DG.PSW_3DA13.0	notext	glowing skull button
+NFP3D.3DG.PSW_3DB01.0	notext	solid square
+NFP3D.3DG.PSW_3DB06.0	notext	A glyph
+NFP3D.3DG.PSW_3DB07.0	notext	B glyph
+NFP3D.3DG.PSW_3DB08.0	notext	X glyph
+NFP3D.3DG.PSW_3DB09.0	notext	Y glyph
 NFP2D.YCE.BTR_CURS.0	notext	arrow cursor / mascot icon
 NFP2D.YCE.BTR_CURS.1	notext	arrow cursor / mascot icon
 NFP2D.YCE.BTR_CURS.10	notext	arrow cursor / mascot icon

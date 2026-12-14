@@ -11,14 +11,14 @@ options	NFP2D.KPC:OPT_BG00[12] NFP2D.YCE:OPT_CE001 NFP2D.YCE:OPT_CE002	settings 
 saves	NFP2D.KPC:SV_BG00[234] NFP2D.YCE:SV_CE001 NFP2D.YCE:SV_CE002 NFP2D.YCE:SV_CE005	dialog messages + buttons	62	Confirmations, slot actions, errors, power warnings
 addscn	NFP2D.KPC:SSEL_BG00[12] NFP2D.KPC:SADD_BG001 NFP2D.YCE:SADD_CE001	handwritten title + instructions + buttons	13	Additional scenario selection and password add
 comm	NFP2D.KPC:COM_BG00[123] NFP2D.YCE:COM_CE001	heading + status messages	9	Wireless communication screens; CE001 cells 3-4 are a joke button
-password	NFP2D.KPC:PSW_BG00[12] NFP3D.3DG:PSW_3D00[1-8] NFP3D.3DG:PSW_3DC0[1-6]	prompt labels + falling glyphs	40	Compare ARM9 strings; PSW_3DC tiny green katakana glyphs
+password	NFP2D.KPC:PSW_BG00[12] NFP3D.3DG:PSW_3D00[1-8] NFP3D.3DG:PSW_3DC0[1-6] NFP3D.3DG:PSW_3D009 NFP3D.3DG:PSW_3D01[0-3] NFP3D.3DG:PSW_3DA* NFP3D.3DG:PSW_3DB*	prompt labels + falling glyphs	40	Compare ARM9 strings; PSW_3DC tiny green katakana glyphs
 gallery_ui	NFP2D.KPC:GALM_BG00[12] NFP2D.KPC:GALV_BG00[12] NFP2D.YCE:GALM_CE001 NFP2D.YCE:GALV_CE001	category labels + headers	50	Gallery categories, character names (glossary), unknown labels 36-37
 gallery_3d	NFP3D.3DG:GALM_3D002 NFP3D.3DG:S_EVT000_01 NFP3D.3DG:S_EVT001_01	thumbnail titles (small)	1	Miniature series logo and event thumbnails; scale is small (3 unsupported-format textures skipped)
 costume	NFP2D.KPC:COS_BG001 NFP2D.KPC:VOICE_BG001 NFP2D.YCE:COS_CE004	header + price/balance lines + selectors	19	Costume target, voice cost, balance, unlock, cancel
 intermission	NFP2D.KPC:SCE_BG01 NFP2D.YCE:SCE_CE01 NFP2D.YCE:SCE_CEL NFP3D.3DG:SCE_3D[01]0[1-5] NFP3D.3DG:SCE_3D202	menu button (3 states) + header	70	Advance, games or tiger, outfits, save, load; disabled copies in YCE
 badend	BG.KPC:BADEND	handwritten title	1	Series title above BAD END (the lower caption is script text)
 credits	NFP2D.YCE:STFR_CE00[1-35-9] NFP2D.YCE:STFR_CE01[0-7]	credit lines (role + names)	16	004 is already STAFF. Names stay romanised per glossary; check each role heading
-tiger	NFP2D.KPC:TG_BBG_A02 NFP2D.KPC:TG_EBG_B01 NFP2D.KPC:TG_EBG_C01 NFP2D.YCE:TG_WCE_A01 NFP3D.3DG:TG_TBG_C01 NFP3D.3DG:TG_EBG_B02	calligraphic title + end cards + result labels	56	Tiger title animation cells (partial strokes), NEXT SCENE, results texture 0 (Pathos gained / total)
+tiger	NFP2D.KPC:TG_BBG_A02 NFP2D.KPC:TG_EBG_B01 NFP2D.KPC:TG_EBG_C01 NFP2D.YCE:TG_WCE_A01 NFP3D.3DG:TG_TBG_C01 NFP3D.3DG:TG_EBG_B02 NFP3D.3DG:TG_TBG_B01	calligraphic title + end cards + result labels	56	Tiger title animation cells (partial strokes), NEXT SCENE, results texture 0 (Pathos gained / total)
 tutorial	NFP2D.KPC:LOAD_B0[2-6] NFP2D.YCE:LOAD_C02 NFP2D.YCE:BTR_CURS	tutorial headers/footers + placards	43	LOAD_C02 mascot placards and BTR_CURS cursor frames: check for text first
 sfx	NFP2D.YCE:BTR_DOKI NFP2D.YCE:BTR_GUSA NFP2D.YCE:TG_BCE_A06 NFP2D.NCE:BTR_DOKI NFP2D.NCE:BTR_GUSA	onomatopoeia / impact words	8	Heartbeat and impact; NCE copies have the palette in BTR_*.NCL, edit both YCE and NCE
 mng_misc	NFP2D.YCE:MNG0_CE02 NFP3D.3DG:MNG2_3D01 NFP3D.3DG:MNG4_3D01 NFP2D.YCE:MNG8_CE01 NFP2D.YCE:PAROOBJ08 NFP2D.YCE:QUARTH01	handwritten commands / feedback	28	Cleaning prompt, tap and shout commands, circle/cross feedback, banners, telephone marks

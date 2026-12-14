@@ -1,5 +1,5 @@
 # Gallery menu thumbnail (64x64): miniature series logo in a frame, three short lines of caption lettering. S_EVT000_01 / S_EVT001_01 are format-5 textures (not redrawable, see report).
 group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	thr
-NFP3D.3DG	GALM_3D002	0	10,17,44,10	218	Hayate the	caption	9	#ff186a			cm	0.8	0.42
+NFP3D.3DG	GALM_3D002	0	9,17,46,10	218	Hayate the	caption	9	#ff186a			cm	0.8	0.42
 NFP3D.3DG	GALM_3D002	0	10,27,44,10	218	Combat	caption	9	#ff186a			cm	0.9	0.42
 NFP3D.3DG	GALM_3D002	0	10,37,44,10	218	Butler	caption	9	#ff186a			cm	0.9	0.42

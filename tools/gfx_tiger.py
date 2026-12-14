@@ -1,7 +1,8 @@
 """Tiger group generator: python -X utf8 tools/gfx_tiger.py [--out gfx/out/tiger]
 
 Renders gfx/tiger.tsv with tools/gfx.py, with one patch: on 4bpp KPC a "white" paper (nibble 15) becomes each tile
-bank's own whitest nibble (TG_EBG_B01 has tiles whose bank has black at 15). Then draws what the TSV cannot:
+bank's own whitest nibble (TG_EBG_B01 has tiles whose bank has black at 15), and rows with `aa` set (the intro card
+TG_TBG_B01) are antialiased, `turn` also reading top to bottom (its title strip). Then draws what the TSV cannot:
 the title cells of TG_WCE_A01, the sticker pattern TG_BBG_A02, the finale TG_EBG_C01 and the title characters
 TG_TBG_C01 3-9. Reads the ROM only; writes only the output folder.
 """
@@ -43,8 +44,35 @@ def banked(value, banks, sl):
 _render_row = gfx.render_row
 
 
+def aa_row(img, row):
+    """A row with `aa` set: antialiased lettering centred in `box` on a transparent A5I3 texture (pixel = alpha << 3 |
+    colour; `ink` is the colour number). `flat` = as written (the thresholded gfx.py lettering is blocky at these
+    sizes); `turn` = turned to read top to bottom."""
+    from PIL import Image, ImageDraw
+    S = 8
+    font = gfx.load_font(row["font"], int(row["size"]) * S)
+    text = row["text"].replace("\\n", "\n")
+    measure = ImageDraw.Draw(Image.new("L", (1, 1)))
+    l, t, r, b = (round(v) for v in measure.multiline_textbbox((0, 0), text, font=font, align="center"))
+    flat = Image.new("L", (r - l, b - t), 0)
+    ImageDraw.Draw(flat).multiline_text((-l, -t), text, font=font, fill=255, align="center")
+    line = flat.resize((round(flat.width * float(row["xscale"] or 1)), flat.height), Image.LANCZOS)
+    if row["aa"] == "turn":
+        line = line.transpose(Image.ROTATE_270)
+    bx, by, bw, bh = map(int, row["box"].split(","))
+    if line.width > bw * S or line.height > bh * S:
+        raise ValueError(f"{row['text']!r}: {line.width // S}x{line.height // S} does not fit {bw}x{bh}")
+    h, w = img.arr.shape
+    big = Image.new("L", (w * S, h * S), 0)
+    big.paste(line, (bx * S + (bw * S - line.width) // 2, by * S + (bh * S - line.height) // 2))
+    alpha = np.rint(np.array(big.resize((w, h), Image.BOX)) / 255 * 31).astype(int)
+    return np.where(alpha > 0, (alpha << 3) | int(row["ink"]), 0).astype(img.arr.dtype)
+
+
 def render_row(img, row, loader=None):
     CUR["img"] = img
+    if row.get("aa"):
+        return aa_row(img, row)
     return _render_row(img, row, loader)
 
 

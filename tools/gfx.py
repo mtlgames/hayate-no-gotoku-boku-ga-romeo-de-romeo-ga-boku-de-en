@@ -683,37 +683,41 @@ def load_font(cls, size):
     return ImageFont.truetype(str(path), size)
 
 
-def text_cov(text, cls, size, xscale=1.0, track=0):
+def text_cov(text, cls, size, xscale=1.0, track=0, hint=False):
     """Soft coverage (float 0-1, cropped to the ink) of the text at final pixel size.
 
     Also returns the baseline row (relative to the crop) and the capital height, for baseline alignment.
-    Glyphs are rendered SS times larger, then box-filtered; callers threshold, so no antialiasing remains."""
-    font = load_font(cls, size * SS)
+    Glyphs are rendered SS times larger, then box-filtered; callers threshold, so no antialiasing remains.
+    hint: render at the final size with the font's own 1-bit hinting instead (small captions keep their strokes)."""
+    ss = 1 if hint else SS
+    font = load_font(cls, size * ss)
     lines = text.split("\\n")
     asc, desc = font.getmetrics()
     lh = asc + desc
-    width = int(max(font.getlength(s) + track * SS * len(s) for s in lines)) + 4 * SS
-    im = Image.new("L", (width, lh * len(lines) + 2 * SS), 0)
+    width = int(max(font.getlength(s) + track * ss * len(s) for s in lines)) + 4 * ss
+    im = Image.new("L", (width, lh * len(lines) + 2 * ss), 0)
     dr = ImageDraw.Draw(im)
+    if hint:
+        dr.fontmode = "1"
     for n, s in enumerate(lines):
-        x, y = 2 * SS, SS + n * lh + asc
+        x, y = 2 * ss, ss + n * lh + asc
         if track:
             for ch in s:
                 dr.text((x, y), ch, font=font, fill=255, anchor="ls")
-                x += font.getlength(ch) + track * SS
+                x += font.getlength(ch) + track * ss
         else:
             dr.text((x, y), s, font=font, fill=255, anchor="ls")
     a = np.array(im)
     ys, xs = np.nonzero(a > 8)
     if not len(ys):
         raise GfxError(f"empty text {text!r}")
-    top, bot = ys.min() // SS * SS, (ys.max() // SS + 1) * SS
-    left, right = xs.min() // SS * SS, (xs.max() // SS + 1) * SS
+    top, bot = ys.min() // ss * ss, (ys.max() // ss + 1) * ss
+    left, right = xs.min() // ss * ss, (xs.max() // ss + 1) * ss
     a = a[top:bot, left:right]
-    nw = max(1, round((right - left) / SS * xscale))
-    small = Image.fromarray(a).resize((nw, (bot - top) // SS), Image.BOX)
-    base = (SS + (len(lines) - 1) * lh + asc - top) / SS
-    cap = -font.getbbox("H", anchor="ls")[1] / SS
+    nw = max(1, round((right - left) / ss * xscale))
+    small = Image.fromarray(a).resize((nw, (bot - top) // ss), Image.BOX)
+    base = (ss + (len(lines) - 1) * lh + asc - top) / ss
+    cap = -font.getbbox("H", anchor="ls")[1] / ss
     return np.asarray(small, float) / 255.0, base, cap
 
 
@@ -873,7 +877,13 @@ def render_row(img, row, loader=None):
     gl = 1 if soft else 0
     inset = ow + gl + (int(np.ceil(2 * blur)) if blur else 0)
     iw, ih = bw - 2 * inset - sh, bh - 2 * inset - sh
-    cov, base, cap = fit_text(text, cls, iw, ih, size, xs, track, thr)
+    got = None
+    if cls == "caption" and size:  # hinted and unsqueezed whenever that fits: thresholded small strokes drop out
+        hinted = text_cov(text, cls, size, 1.0, track, hint=True)
+        ys, xs_ = np.nonzero(hinted[0] >= thr)
+        if len(ys) and xs_.max() - xs_.min() + 1 <= iw and ys.max() - ys.min() + 1 <= ih:
+            got = hinted
+    cov, base, cap = got or fit_text(text, cls, iw, ih, size, xs, track, thr)
     ys, xs_ = np.nonzero(cov >= thr)
     if not len(ys):
         raise GfxError(f"{text!r}: nothing left at threshold {thr}")

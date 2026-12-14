@@ -2,11 +2,14 @@
 # patches the KPC paper so a "white" fill picks each tile bank's own white nibble (bank 7 has black at 15), and it also
 # makes the title cells TG_WCE_A01 10-40, the sticker pattern TG_BBG_A02, the finale TG_EBG_C01 and the title-character
 # textures TG_TBG_C01 3-9 (those are drawn in code, not listed here). TG_EBG_B01 is near the tile budget (113 chars).
-group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	owidth	box	thr	note
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	owidth	box	thr	note	aa
 NFP2D.KPC	TG_EBG_B01		84,3,84,14;153,6,15,63	15;15	Serial DS Novel	caption	9	1			cm	0.9			0.5	serial note
 NFP2D.KPC	TG_EBG_B01		102,20,54,116;116,136,28,40	15;15	Butler\nTiger's\nDen	header	16	1			cm	0.8		102,20,54,116	0.4	vertical title
-NFP2D.KPC	TG_EBG_B01		66,136,50,48	15	Episode\n88/10	button	11	1			cm	0.9			0.5	episode number
+NFP2D.KPC	TG_EBG_B01		66,136,50,48	15	Episode\n8810	button	11	1			cm	0.9			0.5	episode number
 NFP2D.KPC	TG_EBG_B01		216,157,36,30	15	END	header	13	1			cm	0.9			0.5	end mark
+NFP3D.3DG	TG_TBG_B01	2	0,0,32,64	transparent	Serial\nDS\nNovel	caption	10	0			cm	0.9		0,2,30,60		intro serial note	flat
+NFP3D.3DG	TG_TBG_B01	3	0,0,32,256	transparent	Butler Tiger's Den	header	21	0			cm	1		0,32,32,192		intro vertical title	turn
+NFP3D.3DG	TG_TBG_B01	4	0,0,64,64	transparent	Episode\n8810	button	14	0			cm	0.95		0,0,64,62		intro episode number	flat
 NFP3D.3DG	TG_EBG_B02	0	18,11,96,32	right	Pathos Gained	button	17	#ffffff	#ff9c9c	#eee6d5	lm	0.78	1	18,11,96,24	0.4	results label
 NFP3D.3DG	TG_EBG_B02	0	18,68,96,32	right	Total Pathos	button	17	#ffffff	#ff9c9c	#eee6d5	lm	0.78	1	18,68,96,24	0.4	results label
 NFP3D.3DG	TG_TBG_C01	3	6,14,118,113	transparent	BUT	header		#ffffff	#000000		cm	1	1			title char 3
