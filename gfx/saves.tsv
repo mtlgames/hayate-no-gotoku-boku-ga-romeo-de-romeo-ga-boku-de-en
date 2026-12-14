@@ -1,0 +1,51 @@
+# Save/load dialogs: YCE label strips (transparent paper), KPC window text
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	track	dx	dy
+NFP2D.YCE	SV_CE001	0	0,0,32,16	transparent	Yes	button	12	15	14	13	cm	0.9			
+NFP2D.YCE	SV_CE001	1	0,0,40,16	transparent	No	button	12	15	14	13	cm	0.9			
+NFP2D.YCE	SV_CE001	2	0,0,32,16	transparent	Yes	button	12	12	11	10	cm	0.9			
+NFP2D.YCE	SV_CE001	3	0,0,40,16	transparent	No	button	12	12	11	10	cm	0.9			
+NFP2D.YCE	SV_CE001	4	0,0,184,16	transparent	Really delete this?	button	12	15	14	13	cm	0.9			
+NFP2D.YCE	SV_CE001	5	0,0,168,16	transparent	Overwrite this file?	button	12	15	14	13	cm	0.9			
+NFP2D.YCE	SV_CE001	6	0,0,168,16	transparent	Load this file?	button	12	15	14	13	cm	0.9			
+NFP2D.YCE	SV_CE001	7	0,0,152,16	transparent	Saving...	button	12	15	14	13	cm	0.8			
+NFP2D.YCE	SV_CE001	7	0,24,152,16	transparent	Do not turn off the power.	button	12	15	14	13	cm	0.8			
+NFP2D.YCE	SV_CE001	8	0,0,88,16	transparent	Save complete	button	12	15	14	13	cm	0.9			
+NFP2D.YCE	SV_CE001	9	0,0,128,16	transparent	Save failed	button	12	15	14	13	cm	0.8			
+NFP2D.YCE	SV_CE001	9	0,24,128,16	transparent	Please turn off the power.	button	12	15	14	13	cm	0.8			
+NFP2D.YCE	SV_CE001	10	0,0,144,16	transparent	Quit without saving?	button	12	15	14	13	cm	0.9			
+NFP2D.YCE	SV_CE001	10	0,24,144,16	transparent	Are you sure?	button	12	15	14	13	cm	0.9			
+NFP2D.YCE	SV_CE001	11	0,0,136,16	transparent	Are you sure?	button	12	15	14	13	cm	0.9			
+NFP2D.YCE	SV_CE001	12	0,0,168,16	transparent	Save the clear data?	button	11	15	14	13	cm	0.8			
+NFP2D.YCE	SV_CE001	12	0,16,168,16	transparent	Are you sure?	button	11	15	14	13	cm	0.8			
+NFP2D.YCE	SV_CE001	12	0,32,168,16	transparent	Saving unlocks choices and	button	11	15	14	13	cm	0.8			
+NFP2D.YCE	SV_CE001	12	0,48,168,16	transparent	carries over your Pathos.	button	11	15	14	13	cm	0.8			
+NFP2D.YCE	SV_CE002	0	0,0,40,16	transparent	File	button	12	15	3	4	cm	0.9			
+NFP2D.YCE	SV_CE002	1	0,0,16,16	transparent	/	button	12	15	3	4	cm	0.9			
+NFP2D.YCE	SV_CE002	2	0,0,16,16	transparent	/	button	12	15	3	4	cm	0.9			
+NFP2D.YCE	SV_CE002	3	0,0,16,16	transparent	-	button	12	15	3	4	cm	0.9			
+NFP2D.YCE	SV_CE002	5	0,0,40,16	transparent	Clear	button	12	15	3	4	cm	0.9			
+NFP2D.YCE	SV_CE002	17	0,0,72,16	transparent	Unlocked	button	12	15	3	4	cm	0.9			
+NFP2D.YCE	SV_CE002	18	0,0,120,16	transparent	Load and Start	button	12	15	3	4	cm	0.9			
+NFP2D.YCE	SV_CE002	19	0,0,104,16	transparent	Delete File	button	12	15	3	4	cm	0.9			
+NFP2D.YCE	SV_CE002	20	0,0,40,16	transparent	Back	button	12	15	3	4	cm	0.9			
+NFP2D.YCE	SV_CE002	21	0,0,120,16	transparent	Load and Start	button	12	15	14	13	cm	0.9			
+NFP2D.YCE	SV_CE002	22	0,0,104,16	transparent	Delete File	button	12	15	14	13	cm	0.9			
+NFP2D.YCE	SV_CE002	23	0,0,40,16	transparent	Back	button	12	15	14	13	cm	0.9			
+NFP2D.YCE	SV_CE002	28	0,0,120,16	transparent	No Data	button	12	15	3	4	cm	0.9			
+NFP2D.YCE	SV_CE002	29	0,0,144,16	transparent	File Corrupted	button	12	15	3	4	cm	0.9			
+NFP2D.YCE	SV_CE002	30	0,0,16,16	transparent	:	button	12	15	3	4	cm	0.9			
+NFP2D.YCE	SV_CE002	31	0,0,16,16	transparent	-	button	12	15	3	4	cm	0.9			
+NFP2D.YCE	SV_CE002	32	0,0,144,16	transparent	Saving Data...	button	12	15	3	4	cm	0.9			
+NFP2D.YCE	SV_CE005	0	0,0,32,16	transparent	Nagi	button	12	15	11	10	cm	0.9			
+NFP2D.YCE	SV_CE005	1	0,0,56,16	transparent	Hinagiku	button	12	15	11	10	cm	0.85			
+NFP2D.YCE	SV_CE005	2	0,0,40,16	transparent	Isumi	button	12	15	11	10	cm	0.9			
+NFP2D.YCE	SV_CE005	3	0,0,40,16	transparent	Sakuya	button	12	15	11	10	cm	0.85			
+NFP2D.YCE	SV_CE005	4	0,0,40,16	transparent	Ayumu	button	12	15	11	10	cm	0.9			
+NFP2D.YCE	SV_CE005	5	0,0,40,16	transparent	Maria	button	12	15	11	10	cm	0.9			
+NFP2D.YCE	SV_CE005	6	0,0,56,16	transparent	Klaus	button	12	15	11	10	cm	0.9			
+NFP2D.YCE	SV_CE005	7	0,0,40,16	transparent	Extra	button	12	15	11	10	cm	0.9			
+NFP2D.YCE	SV_CE005	12	0,0,40,16	transparent	Hayate	button	12	15	11	10	cm	0.9			
+NFP2D.KPC	SV_BG003		82,75,86,18	fill	Saving...	button	12	15	14	13	cm	0.9			
+NFP2D.KPC	SV_BG003		50,99,150,18	fill	Do not turn off the power.	button	12	15	14	13	cm	0.9			
+NFP2D.KPC	SV_BG004		82,75,86,18	fill	Saving...	button	12	15	14	13	cm	0.9			
+NFP2D.KPC	SV_BG004		50,99,150,18	fill	Do not turn off the power.	button	12	15	14	13	cm	0.9			

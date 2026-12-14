@@ -1,0 +1,4 @@
+# BAD END screen: series title above "[BAD END]" (the Japanese logo has an official English title). Black letters, white 2 px outline.
+# gfx.py render draws the hard letters; then `python tools/gfx_badend.py` adds the soft white glow and removes the Japanese tails below y=54.
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	thr	owidth
+BG.KPC	BADEND		16,11,220,44;236,12,7,43;90,55,157,12	col:15;row:14;col:15	Hayate the Combat Butler	button	24	1	255		cm	0.7	0.35	1

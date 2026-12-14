@@ -1,0 +1,91 @@
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	thr
+NFP2D.YCE	MESNAME_A	0	12,3,34,9	15	All	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	1	12,3,52,9	15	Ayumu's Dad	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	2	12,3,34,9	15	Hero	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	3	12,3,34,9	15	???	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	4	12,3,34,9	15	Child	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	5	12,3,41,9	15	Mother	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	6	12,3,41,9	15	Man	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	7	12,3,41,9	15	Woman	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	8	12,3,34,9	15	Crow	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	9	12,3,41,9	15	Student A	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	10	12,3,41,9	15	Student B	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	11	12,3,41,9	15	Student C	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	12	12,3,41,9	15	Student D	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	13	12,3,44,9	15	Clerk	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	14	10,3,34,9	15	All	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	15	7,3,52,9	15	Ayumu's Dad	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	16	10,3,34,9	15	Hero	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	17	10,3,34,9	15	???	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	18	10,3,34,9	15	Child	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	19	7,3,41,9	15	Mother	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	20	7,3,41,9	15	Man	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	21	7,3,41,9	15	Woman	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	22	10,3,34,9	15	Crow	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	23	7,3,41,9	15	Student A	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	24	7,3,41,9	15	Student B	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	25	7,3,41,9	15	Student C	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	26	7,3,41,9	15	Student D	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	27	10,3,44,9	15	Clerk	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	28	12,3,69,9	15	Hermione	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME_A	29	7,3,69,9	15	Hermione	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	0	12,3,34,9	15	All	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	1	12,3,52,9	15	Ayumu's Dad	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	2	12,3,34,9	15	Hero	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	3	12,3,34,9	15	???	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	4	12,3,34,9	15	Child	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	5	12,3,41,9	15	Mother	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	6	12,3,41,9	15	Man	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	7	12,3,41,9	15	Woman	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	8	12,3,34,9	15	Crow	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	9	12,3,41,9	15	Student A	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	10	12,3,41,9	15	Student B	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	11	12,3,41,9	15	Student C	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	12	12,3,41,9	15	Student D	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	13	12,3,44,9	15	Clerk	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	14	10,3,34,9	15	All	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	15	7,3,52,9	15	Ayumu's Dad	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	16	10,3,34,9	15	Hero	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	17	10,3,34,9	15	???	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	18	10,3,34,9	15	Child	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	19	7,3,41,9	15	Mother	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	20	7,3,41,9	15	Man	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	21	7,3,41,9	15	Woman	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	22	10,3,34,9	15	Crow	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	23	7,3,41,9	15	Student A	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	24	7,3,41,9	15	Student B	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	25	7,3,41,9	15	Student C	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	26	7,3,41,9	15	Student D	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	27	10,3,44,9	15	Clerk	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	28	12,3,69,9	15	Hermione	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME1_A	29	7,3,69,9	15	Hermione	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	0	12,4,34,9	12	All	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	1	12,4,52,9	12	Ayumu's Dad	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	2	12,4,34,9	12	Hero	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	3	12,4,34,9	12	???	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	4	12,4,34,9	12	Child	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	5	12,4,41,9	12	Mother	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	6	12,4,41,9	12	Man	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	7	12,4,41,9	12	Woman	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	8	12,4,34,9	12	Crow	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	9	12,4,41,9	12	Student A	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	10	12,4,41,9	12	Student B	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	11	12,4,41,9	12	Student C	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	12	12,4,41,9	12	Student D	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	13	12,4,44,9	12	Clerk	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	14	10,4,34,9	12	All	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	15	7,4,52,9	12	Ayumu's Dad	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	16	10,4,34,9	12	Hero	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	17	10,4,34,9	12	???	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	18	10,4,34,9	12	Child	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	19	7,4,41,9	12	Mother	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	20	7,4,41,9	12	Man	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	21	7,4,41,9	12	Woman	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	22	10,4,34,9	12	Crow	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	23	7,4,41,9	12	Student A	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	24	7,4,41,9	12	Student B	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	25	7,4,41,9	12	Student C	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	26	7,4,41,9	12	Student D	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	27	10,4,44,9	12	Clerk	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	28	12,4,69,9	12	Hermione	button	9	9			cm	0.85	0.4
+NFP2D.YCE	MESNAME2_A	29	7,4,69,9	12	Hermione	button	9	9			cm	0.85	0.4

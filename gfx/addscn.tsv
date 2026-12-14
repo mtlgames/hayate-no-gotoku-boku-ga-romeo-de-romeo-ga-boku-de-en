@@ -1,0 +1,12 @@
+# Additional scenario screens: handwritten headers, instruction panel, logo, command strips
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	track	dx	dy	box
+NFP2D.KPC	SADD_BG001		4,0,82,16	rgb:230,238,255	Add Scenario	header		1			lm	0.9				8,0,78,16
+NFP2D.KPC	SSEL_BG002		4,0,108,16	rgb:230,238,255	Bonus Scenarios	header		1			lm	0.9				8,0,104,16
+NFP2D.KPC	SADD_BG001		36,23,194,15	rgb:230,238,255	Add a new scenario.	button	12	9	6	5	cm	0.9				
+NFP2D.KPC	SADD_BG001		24,39,222,15	rgb:230,238,255	Choose how to add it.	button	12	9	6	5	cm	0.9				
+NFP2D.KPC	SSEL_BG001		10,46,236,98	rgb:255,255,255	Hayate the\nCombat Butler!	header		1			cm	1.0				
+NFP2D.KPC	SSEL_BG001		187,179,68,13	rgb:230,230,230	Bonus Scenario	caption	11	1			lm	0.78				189,179,64,13
+NFP2D.YCE	SADD_CE001	4	0,0,72,16	transparent	Connect	button	12	12	11	10	cm	0.9				
+NFP2D.YCE	SADD_CE001	5	0,0,216,16	transparent	Enter Password Command	button	12	12	11	10	cm	0.9				
+NFP2D.YCE	SADD_CE001	6	0,0,72,16	transparent	Connect	button	12	15	14	13	cm	0.9				
+NFP2D.YCE	SADD_CE001	7	0,0,216,16	transparent	Enter Password Command	button	12	15	14	13	cm	0.9				

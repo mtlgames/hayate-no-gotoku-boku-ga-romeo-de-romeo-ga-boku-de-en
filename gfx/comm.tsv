@@ -1,0 +1,13 @@
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	thr	box
+NFP2D.KPC	COM_BG001		40,24,184,16	10	Receiving a distributed scenario	button	12	11	8	7	cm	0.9	0.45	40,24,184,16
+NFP2D.KPC	COM_BG001		32,40,200,18;80,56,8,2	10;15	Touch the button below	button	12	11	8	7	cm	0.9	0.45	32,40,200,16
+NFP2D.KPC	COM_BG001		67,56,134,20;80,56,8,8	10;15	when ready.	button	12	11	8	7	cm	0.9	0.45	88,56,88,16
+NFP2D.KPC	COM_BG001		8,0,28,16	15	Link	header	14	1			cm	0.9	0.45	
+NFP2D.KPC	COM_BG002		64,87,137,17;104,87,8,1;152,87,8,1;192,87,9,1;200,88,1,8	10;15;15;15;15	Communication failed.	button	12	11	8	7	cm	0.9	0.45	64,88,136,16
+NFP2D.KPC	COM_BG002		32,104,200,18	10	Touch the screen to go back.	button	12	11	8	7	cm	0.9	0.45	32,104,200,16
+NFP2D.KPC	COM_BG002		8,0,28,16	15	Link	header	14	1			cm	0.9	0.45	
+NFP2D.KPC	COM_BG003		40,87,184,17;72,87,24,1;144,87,8,1;160,87,8,1;176,87,8,1;192,87,24,1	10;15;15;15;15;15	Searching for a scenario...	button	12	11	8	7	cm	0.9	0.45	40,88,184,16
+NFP2D.KPC	COM_BG003		24,104,216,18	10	Touch the screen to cancel.	button	12	11	8	7	cm	0.9	0.45	24,104,216,16
+NFP2D.KPC	COM_BG003		8,0,28,16	15	Link	header	14	1			cm	0.9	0.45	
+NFP2D.YCE	COM_CE001	3	0,0,160,16	transparent	I pick the blue button!	button	12	15	14	13	cm	0.9	0.45	
+NFP2D.YCE	COM_CE001	4	0,0,160,16	transparent	I pick the blue button!	button	12	12	11	10	cm	0.9	0.45	

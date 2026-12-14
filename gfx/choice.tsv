@@ -1,0 +1,3 @@
+# Choice window heading (cell 0); cells 1-2 are arrow / blank, EFOBJ_CE06 "?" and EFOBJ_CE08 "..." bubbles carry no words
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	thr
+NFP2D.YCE	EFOBJ_CE09	0	17,7,48,11	5	Choices	button	10	15			cm	0.9	0.4
