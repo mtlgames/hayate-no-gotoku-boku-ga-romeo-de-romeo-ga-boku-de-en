@@ -124,4 +124,6 @@ Binding as prose (not yet enforced by check):
 - Ghost story terms: 悪霊 evil spirit (悪霊ボス Evil Spirit Boss); 霊力 spiritual power; 謎の声 mysterious voice; ゴーストスイーパーハヤテ Ghost Sweeper Hayate; 大おばあさま (Isumi's) Great-grandmother.
 - テロリストリーダー / テロリストA-D -> Terrorist Leader / Terrorist Grunt A-D (as in ARM9); リーダー (thugs' boss) Boss.
 - 十二単 -> twelve-layer robes; 玉手箱 jeweled box; 火ネズミの皮衣 fire-rat robe; 草薙の剣 Kusanagi Sword; 鯉の滝登り carp waterfall climb; トントン相撲 paper sumo; 三千院奥義 Sanzenin Secret Art; モヤシ (the statue's name for Hayate) beansprout.
+- 立体映像 -> hologram; ＣＧ -> computer graphics.
+- Name plates (graphics, ~36 px wide): 天の声 is drawn "Voice"; さくや plate "Saku"; シスター "Sister"; いずみの中のハヤテ "Hayate in Isumi", ハヤテの中のいすみ "Isumi in Hayate".
 - Ending cards: "<Title> End" in title case (e.g. "Don't Drink and Drive End").
