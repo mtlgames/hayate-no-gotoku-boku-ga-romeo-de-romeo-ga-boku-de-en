@@ -372,6 +372,78 @@ def build_backints(src, out):
     gfx.save_png(gfx.indexed(res, [tuple(c) for c in pal]), out / f"{BACKINTS}.png")
 
 
+BACKBG2 = "NFP2D.KPC.BACKBG2"
+BB_TILE = 64                                    # the screen repeats one 64x64 block (8x8 chars) 4x4 times
+BB_ANGLE = 30                                   # the Japanese logo rises at ~45 degrees; 30 keeps 11 px Latin legible
+BB_CENTRE = (31, 30)                            # centre of the Japanese logo plate inside the block
+BB_LINES = [("Hayate the", 13, 0, -2, 0.80), ("Combat Butler!", 11, 0, 10, 0.75)]  # text, size, dx, baseline dy, xs
+BB_BG = [2, 4, 5, 7, 9, 10, 12, 13]             # the lavender cloud colours (the logo uses 1 3 6 8 11 14 15)
+BB_FILL, BB_RING, BB_OUT = (230, 123, 222), (213, 189, 213), (164, 115, 230)
+
+
+def build_backbg2(src, out):
+    """History screen backdrop: one 64x64 block with the Japanese series logo, tiled 4x4. Remove the logo
+    (inpainted on the torus, so the repeat stays seamless), draw the English wordmark on the same diagonal in the
+    logo's own pink, keyline and purple outline, fold it back onto the torus and repeat the block."""
+    im = Image.open(src / f"{BACKBG2}.png")
+    arr = np.array(im, np.uint8)
+    pal = np.array(im.getpalette(), np.uint8).reshape(-1, 3)[:16]
+    T = BB_TILE
+    blk = arr[:T, :T]
+    assert all((arr[y:y + T, x:x + T] == blk).all() for y in range(0, arr.shape[0], T) for x in range(0, W, T))
+    rgb = pal[blk].astype(int)
+    logo = (rgb[..., 0] - rgb[..., 1]) >= 20
+    logo = cv2.dilate(np.tile(logo, (3, 3)).astype(np.uint8), np.ones((3, 3), np.uint8))[T:2 * T, T:2 * T] > 0
+    tiled = telea(np.tile(rgb, (3, 3, 1)), np.tile(logo, (3, 3)), 4)[T:2 * T, T:2 * T]
+    # lettering at SS x on a 3T canvas, centred on the middle block, rotated, then folded mod T
+    n = 3 * T * SS
+    lay = []
+    for text, size, dx, dy, xs in BB_LINES:
+        f = _font(size)
+        strip = Image.new("L", (n, n), 0)
+        ImageDraw.Draw(strip).text((n // 2, n // 2 + dy * SS), text, font=f, fill=255, anchor="ms")
+        bbox = strip.getbbox()
+        part = strip.crop(bbox)
+        part = part.resize((max(1, round(part.width * xs)), part.height), Image.LANCZOS)
+        im2 = Image.new("L", (n, n), 0)
+        im2.paste(part, (n // 2 + dx * SS - part.width // 2, bbox[1]))
+        lay.append(np.array(im2))
+    t = np.maximum.reduce(lay)
+    t = (t > 127).astype(np.uint8) * 255
+    t = _dilate(t, 0.3)
+    big = np.zeros((n, n, 4))
+    _over(big, _dilate(t, 2.2), BB_OUT)
+    _over(big, _dilate(t, 1.1), BB_RING)
+    _over(big, t, BB_FILL)
+    cx, cy = (T + BB_CENTRE[0]) * SS, (T + BB_CENTRE[1]) * SS
+    m = cv2.getRotationMatrix2D((n / 2, n / 2), BB_ANGLE, 1.0)
+    m[:, 2] += (cx - n / 2, cy - n / 2)
+    big = cv2.warpAffine(big.astype(np.float32), m, (n, n), flags=cv2.INTER_LINEAR).astype(float)
+    small = big.reshape(3 * T, SS, 3 * T, SS, 4).mean((1, 3))
+    fold = np.zeros((T, T, 4))
+    for by in range(3):
+        for bx in range(3):
+            piece = small[by * T:(by + 1) * T, bx * T:(bx + 1) * T]
+            fold = piece + fold * (1 - piece[..., 3:4])
+    a = fold[..., 3:4]
+    lrgb = np.where(a > 0, fold[..., :3] / np.maximum(a, 1e-6), 0)
+    ink = a[..., 0] > 0.35
+    sel = logo | ink
+    res = blk.copy()
+    bgpal = np.full(pal.shape, 1e4)
+    bgpal[BB_BG] = pal[BB_BG]
+    res[logo] = quantise_free(tiled, bgpal, logo)[logo]                       # cloud: lavender colours only
+    ink_rgb = np.where(a > 0.35, lrgb, tiled)
+    lp = pal.astype(float)
+    lp[0] = 1e4                                                               # never the transparent entry
+    res[ink] = quantise_free(ink_rgb, lp, ink)[ink]
+    assert sel.any()
+    full = np.tile(res, (arr.shape[0] // T, W // T))
+    gfx.save_png(gfx.indexed(full, [tuple(c) for c in np.array(im.getpalette(), np.uint8).reshape(-1, 3)]),
+                 out / f"{BACKBG2}.png")
+    return full
+
+
 def ensure_src(src, names):
     missing = [n for n in names if not (src / f"{n}.png").exists()]
     if missing:
@@ -388,11 +460,12 @@ def main(argv=None):
     ap.add_argument("--src", default=str(ROOT / "work/gfx/src"))
     ap.add_argument("--out", default=str(ROOT / "gfx/out/title"))
     ap.add_argument("--alt", action="store_true",
-                    help="title_alt: redraw the logo of WHF_BG01 and BACKINTS in gfx/out/title_alt (render the TSV first)")
+                    help="title_alt: redraw the logo of WHF_BG01, BACKINTS and BACKBG2 in gfx/out/title_alt "
+                         "(render the TSV first)")
     ap.add_argument("--alt-out", default=str(ROOT / "gfx/out/title_alt"))
     args = ap.parse_args(argv)
     src, out = Path(args.src), Path(args.out)
-    ensure_src(src, SRC_KPC + [SRC_TEX, WHF, BACKINTS])
+    ensure_src(src, SRC_KPC + [SRC_TEX, WHF, BACKINTS, BACKBG2])
     _, ref_arr, ref_pal, _ = load_kpc(REF, src)
     ref_rgb = ref_pal[ref_arr]
     masks = footprint_mask(ref_rgb, (0, 0, 0))
@@ -403,6 +476,7 @@ def main(argv=None):
         card = alt / f"{WHF}.png"
         build_whf(card, card, masks, logo, src / f"{WHF}.png")
         build_backints(src, alt)
+        build_backbg2(src, alt)
         print("wrote", alt)
         return
     out.mkdir(parents=True, exist_ok=True)

@@ -6,8 +6,9 @@ Exit 0 only when:
 1. `tools/batches.py check` exits 0 (every entry translated and within its limits, glossary terms kept);
 2. the story pass is current: `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts` exits 0
    (every chapter part has an ok/fixed verdict newer than its last change);
-3. every graphics group in gfx/groups.tsv has gfx/<group>.tsv and English PNGs in gfx/out/<group>/
-   (a group kept in Japanese is listed in docs/decisions.md as "kept Japanese: <group>");
+3. every redrawn graphics group in gfx/groups.tsv has gfx/<group>.tsv, and every image its stems cover (each KPC screen,
+   YCE/NCE cell, 3DG texture) has gfx/out/<group>/<image>.png or a gfx/coverage.tsv row saying why not
+   (notext, or kept under a ruling); see tools/gfx_coverage.py;
 4. all those PNGs import together (`gfx.apply`) with no error and no warning.
 """
 import subprocess
@@ -29,22 +30,27 @@ def run(label, cmd):
 
 def graphics():
     import gfx
-    decisions = (ROOT / "docs/decisions.md").read_text(encoding="utf8")
-    groups = [line.split("\t")[0] for line in (ROOT / "gfx/groups.tsv").read_text(encoding="utf8").splitlines()[1:]
-              if line.strip() and not line.startswith("#")]
-    missing, pngs = [], []
-    for g in groups:
-        if f"kept Japanese: {g}" in decisions:
-            continue
-        out = sorted((ROOT / "gfx/out" / g).glob("*.png"))
-        if not (ROOT / "gfx" / f"{g}.tsv").exists() or not out:
-            missing.append(g)
-        pngs += out
-    if missing:
-        print(f"[FAIL] graphics: groups not redrawn: {' '.join(missing)}")
+    import gfx_coverage as cov
+    groups = cov.read_groups()
+    outs = cov.outputs(groups)
+    no_tsv = [g for g in groups if outs[g] and not (ROOT / "gfx" / f"{g}.tsv").exists()]   # all-kept groups need none
+    if no_tsv:
+        print(f"[FAIL] graphics: redrawn groups without gfx/<group>.tsv: {' '.join(no_tsv)}")
         return False
+    cart = gfx.Cart(None)
     try:
-        res = gfx.apply(gfx.Cart(None), pngs)
+        manifest = cov.read_manifest()
+    except ValueError as ex:
+        print(f"[FAIL] graphics coverage: {ex}")
+        return False
+    bad = cov.problems(cov.surveyed(cart, groups), outs, manifest)
+    if bad:
+        print(f"[FAIL] graphics coverage: {len(bad)} problems, first: {bad[0]}")
+        return False
+    print(f"[ok] graphics coverage: every surveyed image redrawn or listed in gfx/coverage.tsv ({len(manifest)} rows)")
+    pngs = sorted(p for g in groups for p in (ROOT / "gfx/out" / g).glob("*.png"))
+    try:
+        res = gfx.apply(cart, pngs)
     except gfx.GfxError as ex:
         print(f"[FAIL] graphics import: {ex}")
         return False

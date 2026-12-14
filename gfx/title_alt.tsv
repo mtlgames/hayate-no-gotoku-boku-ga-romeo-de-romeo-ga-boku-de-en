@@ -1,4 +1,4 @@
-# title_alt: choice cards, launch cards (WHF_BG01 logo is redrawn by tools/gfx_title.py --alt after this render), history plates. Rendered by: python -X utf8 tools/gfx.py render gfx/title_alt.tsv --out gfx/out/title_alt && python -X utf8 tools/gfx_title.py --alt
+# title_alt: choice cards, launch cards (WHF_BG01 logo, BACKINTS logo and the whole BACKBG2 repeating-logo backdrop are redrawn by tools/gfx_title.py --alt after this render), history plates. Rendered by: python -X utf8 tools/gfx.py render gfx/title_alt.tsv --out gfx/out/title_alt && python -X utf8 tools/gfx_title.py --alt
 group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	box	thr
 NFP2D.KPC	CTIT_BG001		80,88,96,16	1	Hayate the\nCombat Butler!	caption	8	2			cm			0.4
 NFP2D.KPC	CTIT_BG004		80,88,96,16	254	Hayate the\nCombat Butler!	caption	8	255			cm			0.4
@@ -7,6 +7,7 @@ NFP2D.KPC	CTIT_BG002		104,101,60,15	1	Watch Demo	caption	8	2			lm			0.4
 NFP2D.KPC	WHF_BG01		34,3,192,22;0,30,256,150	left;down	Nintendo DS Software	button	15	#ffffff		#1c2873	cm	0.9		
 NFP2D.KPC	WHF_BG02		12,167,234,24	left	Coming August 23, 2007!	button	17	#ffffff		#1c2873	cm	0.9		
 NFP2D.KPC	WHF_BG03		72,167,116,24	left	Now on Sale!	button	17	#ffffff		#1c2873	cm	0.9		
+NFP2D.KPC	BACKBG2		0,0,256,256	5	-	caption	9	15			cm	1.0		0.4
 NFP2D.KPC	BACKINTS		150,160,106,32	up	-	caption	9	15			cm			
 NFP2D.KPC	BACKBG3		91,35,26,10	1	History	caption	8	15			cm	0.8		0.4
 NFP2D.KPC	BACKBG3		219,35,26,10	1	History	caption	8	15			cm	0.8		0.4

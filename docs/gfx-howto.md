@@ -38,6 +38,10 @@ TSV columns (all text in English, `\n` = line break):
 Alpha textures: the PNG pixel is the raw texel (format 1 = alpha<<5 | colour 0-31, format 6 = alpha<<3 | colour 0-7);
 `ink`/`outline` are the colour part, alpha is added by the tool. A transparent texel is any value with alpha 0.
 
+Coverage: every image a group's stems cover (KPC screen, YCE/NCE cell, 3DG texture) needs `gfx/out/<group>/<image>.png`
+(TSV render or a `tools/gfx_<group>.py` helper) or a row in `gfx/coverage.tsv` (`notext`, or `kept` naming the ruling).
+`python -X utf8 tools/gfx_coverage.py --todo` lists the images that have neither; the phase 6 check fails on any.
+
 ## Font classes (tools/gfx.py `FONT_CLASSES`, files in fonts/, listed in docs/fonts.md)
 
 - `button`: M PLUS Rounded 1c Bold (OFL), menu commands, buttons, plates; pilot used size 15, xscale 0.8, white ink and a

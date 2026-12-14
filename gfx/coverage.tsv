@@ -1,0 +1,222 @@
+# Graphics coverage: surveyed images with no English output, and why (tools/gfx_coverage.py; checked by tools/phase6_check.py).
+# notext = no Japanese on it; kept = Japanese left under the ruling the note names (docs/decisions.md). Every other surveyed image must have gfx/out/<group>/<image>.png.
+image	disposition	note
+NFP2D.YCE.SADD_CE001.0	notext	empty button bar (label is a separate cell)
+NFP2D.YCE.SADD_CE001.1	notext	empty button bar (label is a separate cell)
+NFP2D.YCE.SADD_CE001.2	notext	empty button bar (label is a separate cell)
+NFP2D.YCE.SADD_CE001.3	notext	empty button bar (label is a separate cell)
+NFP2D.YCE.SADD_CE001.8	notext	frame / blank cell
+NFP2D.YCE.SADD_CE001.9	notext	frame / blank cell
+BG.KPC.B_COMM_00	kept	shop awnings in painted calligraphy and the 10 px Big Sale banner (D11)
+BG.KPC.B_COMM_01	notext	bus stop and vending machines, no legible lettering (bg_signs survey)
+BG.KPC.B_COMM_01A	notext	bus stop and vending machines, no legible lettering (bg_signs survey)
+BG.KPC.B_COMM_06	kept	mahjong tile faces: game symbols, kept like the mahjong group's tiles (D11)
+BG.KPC.B_NISH_00	notext	room with book spines, no legible lettering (bg_signs survey)
+BG.KPC.B_SCHO_04	notext	stage, plaque has no legible lettering (bg_signs survey)
+BG.KPC.B_SCHO_05	kept	classroom notices a few px high, unreadable (D11)
+NFP2D.YCE.EFOBJ_CE06.0	notext	question-mark bubble
+NFP2D.YCE.EFOBJ_CE06.1	notext	empty speech bubble
+NFP2D.YCE.EFOBJ_CE08.0	notext	progressive ellipsis bubble (dots only)
+NFP2D.YCE.EFOBJ_CE08.1	notext	progressive ellipsis bubble (dots only)
+NFP2D.YCE.EFOBJ_CE08.2	notext	progressive ellipsis bubble (dots only)
+NFP2D.YCE.EFOBJ_CE08.3	notext	progressive ellipsis bubble (dots only)
+NFP2D.YCE.EFOBJ_CE09.1	notext	arrow / blank cell
+NFP2D.YCE.EFOBJ_CE09.2	notext	arrow / blank cell
+CHR.KPC.C_HINA_0501	notext	nurse badge is blank
+CHR.KPC.C_HINA_0502	notext	nurse badge is blank
+NFP2D.YCE.COM_CE001.0	notext	empty button bar / frame
+NFP2D.YCE.COM_CE001.1	notext	empty button bar / frame
+NFP2D.YCE.COM_CE001.2	notext	empty button bar / frame
+NFP2D.YCE.COM_CE001.5	notext	empty button bar / frame
+NFP2D.YCE.COS_CE004.10	notext	digit
+NFP2D.YCE.COS_CE004.11	notext	digit
+NFP2D.YCE.COS_CE004.12	notext	digit
+NFP2D.YCE.COS_CE004.13	notext	digit
+NFP2D.YCE.COS_CE004.14	notext	digit
+NFP2D.YCE.COS_CE004.15	notext	digit
+NFP2D.YCE.COS_CE004.6	notext	digit
+NFP2D.YCE.COS_CE004.7	notext	digit
+NFP2D.YCE.COS_CE004.8	notext	digit
+NFP2D.YCE.COS_CE004.9	notext	digit
+EV.KPC.E_ETC_07	kept	event_art: orange symbols, stroke fragments and scribbles only (D11)
+EV.KPC.E_ISUM_01	kept	event_art: orange symbols, stroke fragments and scribbles only (D11)
+EV.KPC.E_ISUM_07	kept	event_art: orange symbols, stroke fragments and scribbles only (D11)
+EV.KPC.E_SAKU_03	kept	event_art: orange symbols, stroke fragments and scribbles only (D11)
+EV.KPC.E_SAKU_06	kept	event_art: orange symbols, stroke fragments and scribbles only (D11)
+NFP2D.KPC.E_ETC_01A	kept	event_art: orange symbols, stroke fragments and scribbles only (D11)
+NFP2D.KPC.E_ETC_01B	kept	event_art: orange symbols, stroke fragments and scribbles only (D11)
+NFP3D.3DG.S_E_ETC_07.0	kept	event_art: orange symbols, stroke fragments and scribbles only (D11)
+NFP3D.3DG.S_E_ISUM_01.0	kept	event_art: orange symbols, stroke fragments and scribbles only (D11)
+NFP3D.3DG.S_E_ISUM_07.0	kept	event_art: orange symbols, stroke fragments and scribbles only (D11)
+NFP3D.3DG.S_E_SAKU_03.0	kept	event_art: orange symbols, stroke fragments and scribbles only (D11)
+NFP3D.3DG.S_E_SAKU_06.0	kept	event_art: orange symbols, stroke fragments and scribbles only (D11)
+NFP3D.3DG.S_EVT000_01.0	kept	format-5 thumbnail texture the encoder cannot write (D11)
+NFP3D.3DG.S_EVT000_01.1	kept	format-5 thumbnail texture the encoder cannot write (D11)
+NFP3D.3DG.S_EVT001_01.0	kept	format-5 thumbnail texture the encoder cannot write (D11)
+NFP2D.YCE.GALV_CE001.18	notext	frame / blank cell
+NFP2D.YCE.GALV_CE001.19	notext	frame / blank cell
+NFP2D.YCE.GALV_CE001.20	notext	frame / blank cell
+NFP2D.YCE.GALV_CE001.25	notext	digit or slash
+NFP2D.YCE.GALV_CE001.26	notext	digit or slash
+NFP2D.YCE.GALV_CE001.27	notext	digit or slash
+NFP2D.YCE.GALV_CE001.28	notext	digit or slash
+NFP2D.YCE.GALV_CE001.29	notext	digit or slash
+NFP2D.YCE.GALV_CE001.30	notext	digit or slash
+NFP2D.YCE.GALV_CE001.31	notext	digit or slash
+NFP2D.YCE.GALV_CE001.32	notext	digit or slash
+NFP2D.YCE.GALV_CE001.33	notext	digit or slash
+NFP2D.YCE.GALV_CE001.34	notext	digit or slash
+NFP2D.YCE.GALV_CE001.35	notext	digit or slash
+NFP2D.YCE.GALV_CE001.36	notext	question marks ???
+NFP2D.YCE.GALV_CE001.37	notext	question marks ???
+NFP2D.YCE.SCE_CE01.10	notext	digit
+NFP2D.YCE.SCE_CE01.11	notext	digit
+NFP2D.YCE.SCE_CE01.12	notext	digit
+NFP2D.YCE.SCE_CE01.13	notext	digit
+NFP2D.YCE.SCE_CE01.14	notext	digit
+NFP2D.YCE.SCE_CE01.5	notext	digit
+NFP2D.YCE.SCE_CE01.6	notext	digit
+NFP2D.YCE.SCE_CE01.7	notext	digit
+NFP2D.YCE.SCE_CE01.8	notext	digit
+NFP2D.YCE.SCE_CE01.9	notext	digit
+NFP3D.3DG.SCE_3D001.0	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D001.1	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D002.0	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D002.1	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D003.0	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D003.1	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D004.0	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D004.1	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D005.0	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D005.1	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D101.0	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D101.1	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D102.0	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D102.1	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D103.0	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D103.1	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D104.0	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D104.1	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D105.0	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D105.1	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D202.0	notext	diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.SCE_3D202.1	notext	diamond button plate, no lettering (labels are texture 2)
+NFP2D.YCE.MNG0_CE02.1	notext	candy icon
+NFP2D.YCE.MNG0_CE02.2	notext	candy icon
+NFP2D.YCE.MNG0_CE02.3	notext	candy icon
+NFP2D.YCE.MNG0_CE02.4	notext	candy icon
+NFP2D.YCE.MNG0_CE02.5	notext	candy icon
+NFP2D.YCE.MNG0_CE02.6	notext	candy icon
+NFP2D.YCE.MNG0_CE02.7	notext	candy icon
+NFP2D.YCE.MNG8_CE01.0	notext	pudding cup / blank card / circle and cross marks
+NFP2D.YCE.MNG8_CE01.1	notext	pudding cup / blank card / circle and cross marks
+NFP2D.YCE.MNG8_CE01.2	notext	pudding cup / blank card / circle and cross marks
+NFP2D.YCE.MNG8_CE01.3	notext	pudding cup / blank card / circle and cross marks
+NFP2D.YCE.MNG8_CE01.4	notext	pudding cup / blank card / circle and cross marks
+NFP2D.YCE.MNG8_CE01.5	notext	pudding cup / blank card / circle and cross marks
+NFP2D.YCE.MNG8_CE01.6	notext	pudding cup / blank card / circle and cross marks
+NFP2D.YCE.MNG8_CE01.7	notext	pudding cup / blank card / circle and cross marks
+NFP2D.YCE.MNG8_CE01.8	notext	pudding cup / blank card / circle and cross marks
+NFP2D.YCE.QUARTH01.0	notext	robot sprite
+NFP2D.YCE.QUARTH01.1	notext	robot sprite
+NFP2D.YCE.QUARTH01.2	notext	robot sprite
+NFP2D.YCE.QUARTH01.3	notext	robot sprite
+NFP3D.3DG.MSEL_3D301.0	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D301.1	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D302.0	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D302.1	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D303.0	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D303.1	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D304.0	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D304.1	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D305.0	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D305.1	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D306.0	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D306.1	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D401.0	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D401.1	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D402.0	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D402.1	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D403.0	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D403.1	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D404.0	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D404.1	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D405.0	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D405.1	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D406.0	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP3D.3DG.MSEL_3D406.1	notext	orange/blue diamond button plate, no lettering (labels are texture 2)
+NFP2D.KPC.OPT_BG002	kept	blurred faded ghost of the options panel behind a dialog, nothing legible (D11)
+NFP2D.YCE.OPT_CE001.13	notext	slider track
+NFP2D.KPC.SV_BG002	kept	blurred faded ghost of the save slots behind a dialog, nothing legible (D11)
+NFP2D.YCE.SV_CE002.10	notext	digit or % sign
+NFP2D.YCE.SV_CE002.11	notext	digit or % sign
+NFP2D.YCE.SV_CE002.12	notext	digit or % sign
+NFP2D.YCE.SV_CE002.13	notext	digit or % sign
+NFP2D.YCE.SV_CE002.14	notext	digit or % sign
+NFP2D.YCE.SV_CE002.15	notext	digit or % sign
+NFP2D.YCE.SV_CE002.16	notext	digit or % sign
+NFP2D.YCE.SV_CE002.24	notext	empty slot bar
+NFP2D.YCE.SV_CE002.25	notext	empty slot bar
+NFP2D.YCE.SV_CE002.26	notext	empty slot bar
+NFP2D.YCE.SV_CE002.27	notext	empty slot bar
+NFP2D.YCE.SV_CE002.4	notext	already English: pathos
+NFP2D.YCE.SV_CE002.6	notext	digit or % sign
+NFP2D.YCE.SV_CE002.7	notext	digit or % sign
+NFP2D.YCE.SV_CE002.8	notext	digit or % sign
+NFP2D.YCE.SV_CE002.9	notext	digit or % sign
+NFP2D.YCE.SV_CE005.10	notext	star rating icon
+NFP2D.YCE.SV_CE005.11	notext	star rating icon
+NFP2D.YCE.SV_CE005.8	notext	star rating icon
+NFP2D.YCE.SV_CE005.9	notext	star rating icon
+NFP2D.YCE.TG_WCE_A01.0	notext	already English: WARNING!!! / NEXT SCENE frames
+NFP2D.YCE.TG_WCE_A01.1	notext	already English: WARNING!!! / NEXT SCENE frames
+NFP2D.YCE.TG_WCE_A01.2	notext	already English: WARNING!!! / NEXT SCENE frames
+NFP2D.YCE.TG_WCE_A01.3	notext	already English: WARNING!!! / NEXT SCENE frames
+NFP2D.YCE.TG_WCE_A01.4	notext	already English: WARNING!!! / NEXT SCENE frames
+NFP2D.YCE.TG_WCE_A01.41	notext	already English: WARNING!!! / NEXT SCENE frames
+NFP2D.YCE.TG_WCE_A01.5	notext	already English: WARNING!!! / NEXT SCENE frames
+NFP2D.YCE.TG_WCE_A01.6	notext	already English: WARNING!!! / NEXT SCENE frames
+NFP2D.YCE.TG_WCE_A01.7	notext	already English: WARNING!!! / NEXT SCENE frames
+NFP2D.YCE.TG_WCE_A01.8	notext	already English: WARNING!!! / NEXT SCENE frames
+NFP2D.YCE.TG_WCE_A01.9	notext	already English: WARNING!!! / NEXT SCENE frames
+NFP3D.3DG.TG_TBG_C01.0	notext	bamboo stalk
+NFP3D.3DG.TG_TBG_C01.1	notext	bamboo stalk
+NFP3D.3DG.TG_TBG_C01.2	notext	bamboo stalk
+NFP2D.YCE.BTR_CURS.0	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.1	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.10	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.11	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.12	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.13	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.14	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.15	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.16	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.17	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.18	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.19	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.2	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.20	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.21	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.22	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.23	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.24	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.25	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.26	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.27	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.3	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.4	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.5	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.6	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.7	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.8	notext	arrow cursor / mascot icon
+NFP2D.YCE.BTR_CURS.9	notext	arrow cursor / mascot icon
+NFP2D.YCE.LOAD_C02.0	notext	mascot robot (digital display shows digits only)
+NFP2D.YCE.LOAD_C02.1	notext	mascot robot (digital display shows digits only)
+NFP2D.YCE.LOAD_C02.2	notext	mascot robot (digital display shows digits only)
+NFP2D.YCE.LOAD_C02.3	notext	mascot robot (digital display shows digits only)
+NFP2D.YCE.LOAD_C02.4	notext	mascot robot (digital display shows digits only)
+NFP2D.YCE.LOAD_C02.5	notext	mascot robot (digital display shows digits only)
+NFP2D.YCE.LOAD_C02.6	notext	mascot robot (digital display shows digits only)
+NFP2D.YCE.LOAD_C02.7	notext	mascot robot (digital display shows digits only)
+NFP2D.YCE.LOAD_C02.8	notext	mascot robot (digital display shows digits only)
+NFP2D.YCE.LOAD_C02.9	notext	mascot robot (digital display shows digits only)
