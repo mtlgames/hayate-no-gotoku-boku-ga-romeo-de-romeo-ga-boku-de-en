@@ -1,0 +1,18 @@
+# sfx group: heartbeat ドキ -> BA / DUM (two blocks, left then right, like ド and キ), stab グサッ -> STAB!
+# NCE copies carry the same indices as the YCE ones (palette lives in BTR_*.NCL, untouched).
+# The first row of an image clears the whole old art (clear) and letters BA inside box; the second letters DUM.
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	owidth	box	note
+NFP2D.YCE	BTR_DOKI	0	0,4,64,56	transparent	BA	button	18	2	15	3	cm	0.95	1	0,4,44,26	heartbeat left
+NFP2D.YCE	BTR_DOKI	0	20,32,44,28	transparent	DUM	button	18	2	15	3	cm	0.95	1	20,32,44,28	heartbeat right
+NFP2D.NCE	BTR_DOKI	0	0,4,64,56	transparent	BA	button	18	2	15	3	cm	0.95	1	0,4,44,26	heartbeat left
+NFP2D.NCE	BTR_DOKI	0	20,32,44,28	transparent	DUM	button	18	2	15	3	cm	0.95	1	20,32,44,28	heartbeat right
+NFP2D.YCE	BTR_GUSA	0	0,4,96,60	transparent	STAB!	button	26	2	1	5	cm	0.9	1	0,4,96,60	stab
+NFP2D.NCE	BTR_GUSA	0	0,4,96,60	transparent	STAB!	button	26	2	1	5	cm	0.9	1	0,4,96,60	stab
+NFP2D.YCE	TG_BCE_A06	0	0,0,40,56	transparent	BA	button	18	15	5	5	cm	0.95	2	0,0,40,22	heartbeat left frame 0
+NFP2D.YCE	TG_BCE_A06	0	24,24,48,48	transparent	DUM	button	15	15	5	5	rm	0.85	2	40,24,32,48	heartbeat right frame 0 (left of x=40 overlaps the left block's parts)
+NFP2D.YCE	TG_BCE_A06	1	0,0,40,56	transparent	BA	button	18	15	5	5	cm	0.95	2	0,0,40,22	heartbeat left frame 1
+NFP2D.YCE	TG_BCE_A06	1	25,36,52,48	transparent	DUM	button	18	15	5	5	rm	0.9	2	29,36,48,48	heartbeat right frame 1
+NFP2D.YCE	TG_BCE_A06	2	0,0,40,56	transparent	BA	button	18	15	5	5	cm	0.95	2	0,0,40,22	heartbeat left frame 2
+NFP2D.YCE	TG_BCE_A06	2	38,8,50,48	transparent	DUM	button	18	15	5	5	rm	0.9	2	40,8,48,48	heartbeat right frame 2
+NFP2D.YCE	TG_BCE_A06	3	0,6,40,56	transparent	BA	button	18	15	5	5	cm	0.95	2	0,6,40,22	heartbeat left frame 3
+NFP2D.YCE	TG_BCE_A06	3	48,0,48,48	transparent	DUM	button	18	15	5	5	cm	0.95	2	48,0,48,48	heartbeat right frame 3

@@ -1,0 +1,121 @@
+# credits: caption 12 white, no outline, YCE transparent paper
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale	dx
+NFP2D.YCE	STFR_CE001	0	0,0,256,15	transparent	Hayate the Combat Butler!	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE001	0	0,16,256,15	transparent	I'm Romeo and Romeo Is Me	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE001	0	0,48,256,15	transparent	Original Work: Kenjiro Hata	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE001	0	0,64,256,15	transparent	(Serialized in Weekly Shonen Sunday	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE001	0	0,80,256,15	transparent	"Hayate the Combat Butler!")	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE002	0	0,0,256,15	transparent	CAST	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE002	0	0,46,113,15	transparent	Hayate Ayasaki	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE002	0	113,46,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE002	0	157,46,99,15	transparent	Ryoko Shiraishi	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE002	0	0,62,113,15	transparent	Nagi Sanzenin	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE002	0	113,62,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE002	0	157,62,99,15	transparent	Rie Kugimiya	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE002	0	0,78,113,15	transparent	Maria	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE002	0	113,78,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE002	0	157,78,99,15	transparent	Rie Tanaka	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE002	0	0,94,113,15	transparent	Hinagiku Katsura	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE002	0	113,94,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE002	0	157,94,99,15	transparent	Shizuka Ito	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE002	0	0,110,113,15	transparent	Isumi Saginomiya	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE002	0	113,110,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE002	0	157,110,99,15	transparent	Miyu Matsuki	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE002	0	0,126,113,15	transparent	Sakuya Aizawa	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE002	0	113,126,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE002	0	157,126,99,15	transparent	Kana Ueda	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE002	0	0,142,113,15	transparent	Ayumu Nishizawa	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE002	0	113,142,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE002	0	157,142,99,15	transparent	Mikako Takahashi	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE003	0	0,0,113,15	transparent	Yukiji Katsura	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE003	0	113,0,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE003	0	157,0,99,15	transparent	Hitomi Nazume	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE003	0	0,15,113,15	transparent	Wataru Tachibana	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE003	0	113,15,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE003	0	157,15,99,15	transparent	Marina Inoue	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE003	0	0,31,113,15	transparent	Saki Kijima	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE003	0	113,31,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE003	0	157,31,99,15	transparent	Saki Nakajima	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE003	0	0,47,113,15	transparent	Izumi Segawa	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE003	0	113,47,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE003	0	157,47,99,15	transparent	Sayuri Yahagi	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE003	0	0,63,113,15	transparent	Miki Hanabishi	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE003	0	113,63,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE003	0	157,63,99,15	transparent	Eri Nakao	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE003	0	0,79,113,15	transparent	Risa Asakaze	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE003	0	113,79,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE003	0	157,79,99,15	transparent	Masumi Asano	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE003	0	0,95,113,15	transparent	Tama	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE003	0	113,95,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE003	0	157,95,99,15	transparent	Jurota Kosugi	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE003	0	0,127,113,15	transparent	Voice of Heaven	caption	12	15			lm	0.9	9
+NFP2D.YCE	STFR_CE003	0	113,127,44,15	transparent	···	caption	12	15			cm	1	
+NFP2D.YCE	STFR_CE003	0	157,127,99,15	transparent	Norio Wakamoto	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE005	0	0,0,160,15	transparent	Planning Unit	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE005	0	0,32,160,15	transparent	Planning	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE005	0	0,48,160,15	transparent	Hiroshi Hanada	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE005	0	0,81,160,15	transparent	Scenario	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE005	0	0,96,160,15	transparent	Ryuichi Chiba	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE005	0	0,112,160,15	transparent	Ritsuko Hisasue	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE006	0	0,0,256,15	transparent	Program Unit	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE006	0	0,32,256,15	transparent	Main Programmer	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE006	0	0,48,256,15	transparent	Koichi Nobori	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE006	0	0,80,256,15	transparent	System Programmer	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE006	0	0,96,256,15	transparent	Kenichi Motozawa	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE006	0	0,128,256,15	transparent	Script	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE006	0	0,144,256,15	transparent	Mutsumi Ishikawa	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE006	0	0,160,256,15	transparent	Yuki Yamazaki	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE007	0	0,0,144,15	transparent	Design Unit	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE007	0	0,32,144,15	transparent	Fumihiro Ono	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE007	0	0,48,144,15	transparent	Makoto Matsuyama	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE008	0	0,2,256,15	transparent	Sound Unit	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE008	0	0,33,256,15	transparent	Chief Sound Producer	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE008	0	0,49,256,15	transparent	Hideyuki Suzuki	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE008	0	0,75,256,15	transparent	Sound Producer	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE008	0	0,91,256,15	transparent	Ayumu Kashiwazaki	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE008	0	0,117,256,15	transparent	Sound Director	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE008	0	0,133,256,15	transparent	Nobuyuki Agena	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE008	0	0,160,256,15	transparent	BGM / SE	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE008	0	0,175,256,15	transparent	Kanayo Ono	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE009	0	0,0,144,15	transparent	Product Design	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE009	0	0,32,144,15	transparent	Yuko Ishii	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE009	0	0,76,144,15	transparent	Promotion	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE009	0	0,108,144,15	transparent	Tomomi Yamamiya	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE009	0	0,124,144,15	transparent	Tomomi Okada	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE009	0	0,140,144,15	transparent	Rui Naito	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE010	0	0,0,256,15	transparent	Debug	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE010	0	10,32,246,15	transparent	KDE-J PSC Monitoring Center	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE010	0	83,48,173,15	transparent	Tadashi Kobayashi	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE010	0	83,64,173,15	transparent	Kayoko Shibasaki	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE010	0	83,80,173,15	transparent	Sho Yokoyama	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE011	0	0,0,160,15	transparent	Production Support	caption	12	15			cm	0.8	
+NFP2D.YCE	STFR_CE011	0	0,31,160,15	transparent	Shogakukan	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE011	0	0,63,160,15	transparent	Shogakukan Production	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE012	0	0,0,208,15	transparent	81 Produce Co., Ltd.	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE012	0	0,32,208,15	transparent	HALF H.P STUDIO Co., Ltd.	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE012	0	0,64,208,15	transparent	Alpha Unit Co., Ltd.	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE012	0	0,96,208,15	transparent	SynergySP Ltd.	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE012	0	0,128,208,15	transparent	Arks Create Ltd.	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE012	0	0,160,208,15	transparent	Legs Co., Ltd.	caption	12	15			lm	0.9	
+NFP2D.YCE	STFR_CE013	0	0,0,256,15	transparent	Special Thanks	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE013	0	0,31,256,15	transparent	Masahiro Sato	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE013	0	0,47,256,15	transparent	Takao Yamagishi	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE013	0	0,63,256,15	transparent	Yasushi Shimada	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE013	0	0,79,256,15	transparent	Mitsuo Nagai	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE013	0	0,111,256,15	transparent	"Nanikiru" Puzzles by	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE013	0	0,127,256,15	transparent	Tomokazu Takahashi	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE013	0	0,159,256,15	transparent	Baked Pudding Game Concept	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE013	0	0,175,256,15	transparent	Hiroshi Hanada	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE014	0	0,0,144,15	transparent	Director	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE014	0	0,32,144,15	transparent	Kaname Igarashi	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE014	0	0,80,144,15	transparent	Chief Director	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE014	0	0,112,144,15	transparent	Mayuko Miura	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE015	0	0,0,256,15	transparent	Assistant Producer	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE015	0	0,32,256,15	transparent	Shin Murato	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE015	0	0,72,256,15	transparent	Producer	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE015	0	0,104,256,15	transparent	Hideki Hayakawa	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE015	0	0,144,256,15	transparent	Executive Producer	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE015	0	0,176,256,15	transparent	Katsunori Okita	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE016	0	0,1,256,15	transparent	Production and Copyright	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE016	0	0,34,256,15	transparent	Konami Digital Entertainment Co., Ltd.	caption	12	15			cm	0.9	
+NFP2D.YCE	STFR_CE017	0	0,2,48,14	transparent	The End	caption	12	15			cm	0.9	
