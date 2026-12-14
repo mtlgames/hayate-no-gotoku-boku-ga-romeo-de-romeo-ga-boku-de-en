@@ -68,7 +68,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 綾崎ハーマイオニー | Hermione Ayasaki | | Hayate as a maid | |
 | ハーマイオニー | Hermione | | | |
 | 借金執事 | Debt Butler | | Wataru's and Saku's name for Hayate | |
-| お嬢さま / お嬢様 | Milady | | Hayate addressing Nagi | |
+| お嬢さま / お嬢様 | Milady / Lady / miss / young lady | | Milady when Hayate addresses Nagi; others' servants and shop clerks: "Lady Isumi", "miss", "young lady" | |
 | ハムスター | Hamster | | Nagi's name for Ayumu | |
 | ちびエイト | Chibi-Eight | | robot | |
 | でかエイト | Deka-Eight | | robot | |
@@ -88,6 +88,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 大演舞会 | Grand Stage Festival / festival | | the school's play festival | |
 | 白皇の像 | Hakuo statue | | the romance-loving statue | |
 | 生徒会長 | Student Council President / president | | | |
+| 生徒会長さん | Madam President / President / president | | a title: no -san needed | |
 | 生徒会 | Student Council / council | | | |
 | 執事とらのあな | Butler Tiger's Den | | quiz mini-game | |
 | パトス | Pathos | | points currency | |
