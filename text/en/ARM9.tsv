@@ -14,11 +14,11 @@ ARM9:8BAC4	Bonus Scenarios
 ARM9:8BAD4	Maria: Witch
 ARM9:8BAE4	Hayate: Shinsengumi
 ARM9:8BAF4	Nagi: Pastel
-ARM9:8BB04	Tama's Part-Time Life
+ARM9:8BB04	Tama's Part-Time Job
 ARM9:8BB18	Bonus Costumes
 ARM9:8BB2C	Yukiji, Hakuo Mahjong Legend
 ARM9:8BB40	Hermione the Combat Maid
-ARM9:8BC94	System and unused voices added{lf}to the Gallery voices!
+ARM9:8BC94	System and unused voices added{lf}to the Gallery!
 ARM9:8BD10	%s{lf}%s{lf}added!
 ARM9:8C094	Zai
 ARM9:8C098	Jin
@@ -160,7 +160,7 @@ ARM9:8E744	Uh-huh~
 ARM9:8E750	Not bad…
 ARM9:8E75C	Oh, shoot
 ARM9:8E768	Exactly
-ARM9:8EC64	That's just cruel~
+ARM9:8EC64	Aw, c'mon, that's cruel~
 ARM9:8EC74	Nyanyaa!
 ARM9:8EC84	Let's do our best
 ARM9:8EC94	Could it be…
@@ -182,7 +182,7 @@ ARM9:8ED84	Knight in Red Armor
 ARM9:8ED94	Nyanyaa!
 ARM9:8EDA4	Hinagiku-san
 ARM9:8EDB4	Meanwhile
-ARM9:8EDC4	W-wha… idiot
+ARM9:8EDC4	Wha… i-idiot!
 ARM9:8EDD4	Haa… haa…
 ARM9:8EDE4	Pardon me
 ARM9:8EDF4	The Grand… Stage Festival…
@@ -212,8 +212,8 @@ ARM9:8EFE4	If it isn't Saki
 ARM9:8EFF4	Please let go!
 ARM9:8F004	Kyaaah?!
 ARM9:8F014	See ya~
-ARM9:8F024	Hina-emon!
-ARM9:8F034	Used sleep mode?
+ARM9:8F024	Hina-emooon!
+ARM9:8F034	Did you use sleep mode?
 ARM9:8F054	Naive… too naive!
 ARM9:8F064	Hey, Hayata-kun
 ARM9:8F074	Our story is…
@@ -231,7 +231,7 @@ ARM9:8F124	Please let go!
 ARM9:8F134	Kyaaah?!
 ARM9:8F144	Unused: Ayumu 01
 ARM9:8F154	See ya~
-ARM9:8F164	Hina-emon!
+ARM9:8F164	Hina-emooon!
 ARM9:8F174	Unused: Ayumu 02
 ARM9:8F184	Unused: Ayumu 03
 ARM9:8F194	What a shame
@@ -245,7 +245,7 @@ ARM9:8F58C	I'm disappointed in you…
 ARM9:8F5A0	System: Ayumu 17
 ARM9:8F5B4	'Cause I'm a grown-up
 ARM9:8F5C8	Unused: Tama 02
-ARM9:8F5DC	Life, see…
+ARM9:8F5DC	See, the thing about life…
 ARM9:8F5F0	Don't you die on me!
 ARM9:8F604	Wanna go, punk?!
 ARM9:8F618	Unused: Tama 03
@@ -253,10 +253,10 @@ ARM9:8F62C	And time passed…
 ARM9:8F640	This is Hakuo Academy…
 ARM9:8F654	And at last…
 ARM9:8F668	No way I'm losing!
-ARM9:8F67C	Prize money, prizes…
+ARM9:8F67C	Cash, prizes, that stuff…
 ARM9:8F690	Unused: Tama 04
 ARM9:8F6A4	Why don't you save?
-ARM9:8F6B8	A-are you OK~…?
+ARM9:8F6B8	A-are you all right~…?
 ARM9:8F6CC	Unused: Nagi 01
 ARM9:8F6E0	Terrorist Grunt A
 ARM9:8F6F4	Terrorist Grunt B
@@ -267,7 +267,7 @@ ARM9:8F744	I'm disappointed in you…
 ARM9:8F758	Milady…!!
 ARM9:8F76C	'Cause I'm a grown-up
 ARM9:8F780	I… you…
-ARM9:8F794	Life, see…
+ARM9:8F794	See, the thing about life…
 ARM9:8F7A8	Wanna go, punk?!
 ARM9:8F7BC	Leave it to me
 ARM9:8F7D0	…M-Milady…
@@ -292,7 +292,7 @@ ARM9:8F938	System: Ayumu 01
 ARM9:8F94C	Unused: Tama 01
 ARM9:8F960	System: Ayumu 02
 ARM9:8F974	…Where… am I…?
-ARM9:8F988	Prize money, prizes…
+ARM9:8F988	Cash, prizes, that stuff…
 ARM9:8F99C	System: Ayumu 03
 ARM9:8F9B0	System: Ayumu 04
 ARM9:8F9C4	System: Ayumu 05
@@ -302,7 +302,7 @@ ARM9:8FA00	System: Ayumu 07
 ARM9:8FA14	If I'm here…
 ARM9:8FA28	What's with these clothes
 ARM9:8FA3C	System: Ayumu 08
-ARM9:8FA50	A-are you OK~…?
+ARM9:8FA50	A-are you all right~…?
 ARM9:8FA64	System: Ayumu 09
 ARM9:8FA78	System: Ayumu 10
 ARM9:8FA8C	System: Ayumu 11
@@ -389,7 +389,7 @@ ARM9:900CC	Unused: Izumi Segawa 03
 ARM9:900E0	System: Isumi 11
 ARM9:900F4	So very grown-up…
 ARM9:90108	System: Isumi 12
-ARM9:9011C	Please don't mind it
+ARM9:9011C	Please don't worry about it
 ARM9:90130	System: Isumi 13
 ARM9:90144	System: Isumi 14
 ARM9:90158	System: Isumi 15
@@ -426,12 +426,12 @@ ARM9:903B0	System: Sakuya 17
 ARM9:903C4	Sounds good to me~
 ARM9:903D8	Oh, I'm going to…
 ARM9:903EC	Morning, Hayata-kun
-ARM9:90400	As expected, Hayate-sama
+ARM9:90400	That's Hayate-sama for you!
 ARM9:90414	That's how it should be~!
 ARM9:90428	Ya total morooon!!
 ARM9:9043C	Izumi, Risa… let's go
 ARM9:90450	Unused: Maria 01
-ARM9:90464	Mm, that's the idea
+ARM9:90464	Indeed, that's the idea.
 ARM9:9047C	System: Maria 01
 ARM9:90494	Unused: Miki Hanabishi 03
 ARM9:904AC	System: Maria 02
@@ -445,7 +445,7 @@ ARM9:90554	Over here, Hayate-kun
 ARM9:9056C	System: Maria 08
 ARM9:90584	System: Hayate 01
 ARM9:9059C	System: Hayate 02
-ARM9:905B4	Show Hayate-kun my best
+ARM9:905B4	Show Hayate-kun what I can do
 ARM9:905CC	System: Maria 09
 ARM9:905E4	System: Hayate 03
 ARM9:905FC	Unused: Miki Hanabishi 04
@@ -473,7 +473,7 @@ ARM9:907F4	It's nothing at all
 ARM9:9080C	System: Hayate 15
 ARM9:90824	System: Hayate 16
 ARM9:9083C	System: Maria 16
-ARM9:90854	This isn't my character
+ARM9:90854	That's so out of character!
 ARM9:9086C	System: Hayate 17
 ARM9:90884	System: Hayate 18
 ARM9:9089C	System: Maria 17
@@ -502,7 +502,7 @@ ARM9:90AAC	System: Voice of Heaven 11
 ARM9:90AC4	Like that'd ever happen!
 ARM9:90ADC	System: Voice of Heaven 12
 ARM9:90AF4	System: Voice of Heaven 13
-ARM9:90B0C	Touching me so casually…
+ARM9:90B0C	Who said you could touch me…?
 ARM9:90B24	System: Voice of Heaven 14
 ARM9:90B3C	System: Voice of Heaven 15
 ARM9:90B54	Unused: Risa Asakaze 01
@@ -511,7 +511,7 @@ ARM9:90B84	Is that all…?
 ARM9:90B9C	I'm just getting started
 ARM9:90BB4	Friend or foe? It's Black!
 ARM9:90BCC	Unused: Wataru Tachibana 02
-ARM9:90BE4	Mm, that's the idea
+ARM9:90BE4	Indeed, that's the idea.
 ARM9:90BFC	Unused: Hinagiku 01
 ARM9:90C14	Unused: Wataru Tachibana 03
 ARM9:90C2C	Unused: Hinagiku 02
@@ -536,12 +536,12 @@ ARM9:90DDC	Unused: Saki Kijima 01
 ARM9:90DF4	But that's another story
 ARM9:90E0C	Is the rumor true?
 ARM9:90E24	Unused: Saki Kijima 02
-ARM9:90E3C	I won't let go of this hand
+ARM9:90E3C	I'll never let go of your hand
 ARM9:90E54	I won't run away!
 ARM9:90E6C	Are we… going to kiss…?
 ARM9:90E84	Like that'd ever happen!
 ARM9:90E9C	Unused: Saki Kijima 03
-ARM9:90EB4	Touching me so casually…
+ARM9:90EB4	Who said you could touch me…?
 ARM9:90ECC	Happiest in the world… maybe
 ARM9:90EE4	Unused: Saki Kijima 04
 ARM9:90EFC	B-be careful!
@@ -623,7 +623,7 @@ ARM9:91604	…That's embarrassin'…
 ARM9:9161C	That's obvious, ain't it?
 ARM9:91634	With garlic and… garlic 
 ARM9:9164C	Wait, with no straight man…
-ARM9:91668	Comedy gods, that's overkill
+ARM9:91668	Comedy gods, ya went too far!
 ARM9:91684	Folks back then got cold easy!
 ARM9:916A0	Mister, somethin' that shameful
 ARM9:916BC	See, they call that manly!
@@ -641,7 +641,7 @@ ARM9:917F0	Hayate's choice was Sakuya
 ARM9:9180C	On to the play's climax!
 ARM9:91828	…So, lend me some money
 ARM9:91844	Whaa? M-me~?
-ARM9:91860	With me… walk through life…
+ARM9:91860	Walk through life… with me…
 ARM9:9187C	Yes, it's our little secret
 ARM9:91898	No, it's nothing
 ARM9:918B4	Isumi-san gets embarrassed
@@ -667,7 +667,7 @@ ARM9:91AC8	I won't let anyone get hurt…!
 ARM9:91AE4	Whaa? M-me~?
 ARM9:91B00	Could it be broken?
 ARM9:91B1C	A little… more gently…
-ARM9:91B38	I'll be stronger than now…
+ARM9:91B38	I'll grow even stronger…
 ARM9:91B54	Um… naughty children…
 ARM9:91B70	Um… if you insist on meddling
 ARM9:91B8C	Want me to make ya my bride?
@@ -681,7 +681,7 @@ ARM9:91C50	What's gotten into me…?
 ARM9:91C6C	Why does this happen to me…?
 ARM9:91C88	No, this is definitely wrong!
 ARM9:91CA4	If I can have legs, my voice…
-ARM9:91CC0	Today my luck is rock bottom
+ARM9:91CC0	I'm all out of luck today
 ARM9:91CDC	Outta the way! Nobody gets…
 ARM9:91CF8	Class Rep Red has arrived!
 ARM9:91D14	Well, of course. She's Izumi.
@@ -689,7 +689,7 @@ ARM9:91D30	A real man doesn't back down!
 ARM9:91D4C	And so, it begins
 ARM9:91D68	This is the only place for me
 ARM9:91D84	A ray of hope for poor Hayate
-ARM9:91DA0	Today my luck is rock bottom
+ARM9:91DA0	I'm all out of luck today
 ARM9:91DBC	Morning, brother! Wake up!
 ARM9:91DD8	No… please, go on…
 ARM9:91DF4	Ah, to have met you…
@@ -706,7 +706,7 @@ ARM9:91F0C	I wanna be with ya forever…
 ARM9:91F28	Nice, nice comeback!
 ARM9:91F44	No way! Is this allowed? 
 ARM9:91F60	A-are we really gonna kiss? 
-ARM9:91F7C	Don't get up, stay still
+ARM9:91F7C	Stay put, ya hear? Don't move.
 ARM9:91F9C	With comebacks that quick…
 ARM9:91FBC	Don't lump me in with you!
 ARM9:91FDC	Me, Hayate-kun's Juliet…
@@ -732,12 +732,12 @@ ARM9:9223C	Pop, beat and paradise-y
 ARM9:9225C	Alas, there's no turning back
 ARM9:9227C	I declare the festival open!
 ARM9:9229C	Is there anything you need?
-ARM9:922BC	Ask me… anything at all
+ARM9:922BC	Anything you wish… just ask.
 ARM9:922DC	…I see… I envy you…
 ARM9:922FC	Gawkin' at me lookin' like this
 ARM9:9231C	Like this, the world's at peace
 ARM9:9233C	Is a setup like this allowed?
-ARM9:9235C	Move now and ya'll melt apart
+ARM9:9235C	Move and ya melt to pieces!
 ARM9:9237C	Some reflexes for a sick guy!
 ARM9:9239C	Really… really, with me…
 ARM9:923BC	Hayate… I'll stay with ya always
@@ -757,7 +757,7 @@ ARM9:9255C	Even with all that talent…
 ARM9:9257C	Even if I'm like Voice of Heaven
 ARM9:9259C	Hah… To think I'd collapse…
 ARM9:925BC	Hah… Even I was surprised.
-ARM9:925DC	I'd worry so, with just Nagi.
+ARM9:925DC	I'd worry if Nagi were alone.
 ARM9:925FC	To meet my prince like this…
 ARM9:9261C	Never honest. But that's great.
 ARM9:9263C	It's a victory for us both…!!

@@ -1,1218 +1,1218 @@
-- [ ] `AYUM0050:7241–7265` - An ordinary girl achieving an ordinary score is unremarkable - “Scores ordinary” sounds unnatural and weakens Nagi's smug delivery. - `Ordinary girl, ordinary score.{lf}So what?`
-- [ ] `AYUM0050:785D–7885` - Ayumu dismisses Nagi as a minor rival in her manga fantasy - “The rival bit part” muddles the theatrical put-down. - `Your bit part as my rival{lf}ends right here!`
-- [ ] `AYUM0050:FF4B–FF71` - Hayate thinks Nagi should thank Ayumu - The inverted English syntax makes his straightforward thought sound unusually stiff. - `(Milady really ought to{lf}thank Nishizawa-san…)`
-- [ ] `AYUM0050:13E14` - Being ordinary is boring - Switching to “Normal” and “much fun” weakens the callback to Ayumu's two recurring insecurities. - `Ordinary is boring, huh?`
-- [ ] `AYUM0050:1508D–150B1` - The narrator progressively loses confidence in reassuring Ayumu - Repeated “no” sounds like a negative answer to her question and obscures the comic escalation. - `…Of course! Well… probably…{lf}…Or at least… possibly…`
-- [ ] `AYUM0060:853–879` - Ayumu hopes for a private outing - “We two could go out” sounds unusually formal for her shy, excited inner voice. - `…And if I'm lucky… n-next` / `time we could go out alone…`
-- [ ] `AYUM0060:4282–42E5` - Ayumu resigns herself to never being Hayate's Juliet - “As if” sounds more dismissive than hurt, weakening the emotional low before Izumi's intervention. - `(…Me, Hayate-kun's` / `Juliet…?)` / `(…I guess I never could be.)`
-- [ ] `AYUM0060:8D47–8D6F` - Ayumu finally secures the heroine role - “Claimed the heroine's seat” is awkward and blunts the narrator's triumphant setup for the mock cliffhanger. - `And so, Ayumu landed` / `the leading role.`
-- [ ] `AYUM0070:500D` - Risa declares ringlets a rich girl's trademark - “Rich girls rock real ringlets!” is itself a tongue twister, slightly undermining Hayate's immediate request to resume tongue twisters. - `A must for any heiress!`
-- [ ] AYUM0010:330, 486 - Nagi proposes The Town Musicians of Bremen - Hayate immediately repeats the title with different word order, weakening the direct echo. - `The Bremen Town Musicians…`
-- [ ] AYUM0020:48C9–48E5 - Ayumu insists twice that she's the heroine - Two consecutive questions make her sound more uncertain than indignant. Keep the repeated word for the running gag. - `I'm the heroine, right?{lf}I'm the heroine, you know!`
-- [ ] AYUM0020:4ABE–4B3A - The narrator questions which way Ayumu's future lies - “Where is Ayumu's tomorrow?” sounds awkward and obscures the directional joke. - `…Which way to Ayumu's future?` / `Straight ahead, of course!`
-- [ ] AYUM0040:207C, 598A - Listen to Ayumu's thoughts - Both occurrences of the recurring choice exceed 30 characters. - `Read Nishizawa-san's mind`
-- [ ] AYUM0040:20C5 - Casually ignore Ayumu - Matching the narrator's wording and Ayumu's subsequent protest would strengthen the repeated fourth-wall gag. - `Just brush her off`
-- [ ] `AYUM0071:2697–26BF` - Ayumu deliberately lets Hayate's accidental implication slide. - “Poke at that part” obscures the comedy of her declining to deliver the obvious comeback. - Suggested EN: `It's okay, Hayate-kun.` / `I'll let that one slide…`
-- [ ] `AYUM0071:D251–D2CE` - Hayate wonders whether he fears Nagi discovering that he spent time with Ayumu. - “Were together” can imply an established romantic relationship, prematurely strengthening his still-confused realization. - Suggested EN: `(…What if Milady found out` / `I'd been with Nishizawa-san…?)` / `(Is that what` / `I'm afraid of…?)`
-- [ ] `AYUM0080:F0C–F2C` - Romeo acknowledges that his unfortunate fate brought him to Juliet. - “It's true I got to meet you” drops out of the theatrical register established by the preceding ill-fated star. - Suggested EN: `…Yet it was that very star…` / `that led me to you…`
-- [ ] `AYUM0080:3C01–3C21` - Miki smugly agrees that her exercise is entertaining. - “It's quite entertaining, this” sounds closer to Risa's mock-pompous delivery. - Suggested EN: `See? I knew you'd` / `get hooked.`
-- [ ] `AYUM0080:A2ED–A315, A6F1–A713` - Ayumu wonders whether she can savor this happiness, and the narrator confirms they do. - Using “soak up” followed by “savored” weakens the deliberate repetition of 満喫 that closes the scene. - Suggested EN: `(…Is it okay… to savor` / `every second of this…?)` and `In the hush, Hayate and Ayumu` / `savored each second together.`
-- [ ] **HINA0001:2B4–2D8** - Izumi teases Hayate about the romantic implications of co-starring. “Including the festival rumor” sounds administrative and weakens the opening tease. Suggested EN: `So you're hoping that rumor` / `about co-stars is true~?`
-- [ ] **HINA0002:53C7** - Hinagiku acknowledges Hayate's acting ability. “I see your skill” sounds mechanical just before her increasingly personal invitation. Suggested EN: `You've got talent, Hayate-kun.`
-- [ ] **HINA0003:67E / 6B9** - The two evasive answers play on nearly identical Japanese wording. The English loses that deliberate repetition. Suggested EN: `Bend the truth` / `Bend the truth a little`
-- [ ] **HINA0003:3360** - Hayate compliments Hinagiku's appearance today. The current choice exceeds the stated limit at 33 characters. Suggested EN: `So lovely today, Hinagiku-san!`
-- [ ] **HINA0003:57E4–580C** - Hayate suddenly realizes what he almost did. The inverted English syntax interrupts his mounting panic. Suggested EN: `(What was I about to do…` / `to Hinagiku-san…?)`
-- [ ] **HINA0003:844A / 849D** - Hinagiku's desperate plea breaks up before the call dies. The complete “trapped” and missing final exclamation soften the abrupt cutoff. Suggested EN: `I'm… trapp…!` / `…!!`
-- [ ] `AYUM0100:F93–FB7` - Hinagiku understands from Hayate's hesitant answer - “Hearing that from Hayate-kun” sounds like she's discussing him with someone else. Suggested EN: `…I think I get the picture,{lf}Hayate-kun.`
-- [ ] `AYUM0100:2FD9–2FFD` - Ayumu has never been happier - “This is my happiest moment” sounds unusually declarative for her breathless internal monologue. Suggested EN: `(…I'm so happy… I've never…{lf}felt this happy before…)`
-- [ ] `AYUM0100:3E0C–3E34` - Ayumu imagines God has given her a precious memory of adolescence - “Surely a page of youth” loses her ordinary teenage voice. Suggested EN: `(Maybe God gave me this one{lf}perfect high school memory…)`
-- [ ] `AYUM0100:1163A–1165E` - The narrator wonders whether their paths will cross again - “The fated paths of him and her” makes the bittersweet closing sound mechanical. Suggested EN: `Are their paths destined{lf}to cross again someday?`
-- [ ] `HINA0013:523E–525C` - The narrator retracts his premature conclusion - “Or so it would be, but it's not over” makes the comic reversal unnecessarily cumbersome - `…Well, we can't very well` / `end it there, can we?`
-- [ ] `HINA0013:6D18–6D40` - Hinagiku teasingly suggests Hayate deserves a lesson - Referring to Hayate in the third person while addressing him directly makes her teasing sound oddly detached - `Might teach you a lesson,` / `don't you think, Hayate-kun?`
-- [ ] `SAKU0080:4B5–4CF` - Sakuya awkwardly admits she was concerned about Hayate - “Worried about your health” sounds unusually formal for her, especially alongside her flustered denials - `W-well… I was just a bit` / `worried about ya…`
-- [ ] `SAKU0090:3E93` - Sakuya congratulates Hayate after the Retort Game - “Good work, you” sounds awkward and loses her breezy delivery - `Nice work out there!`
-- [ ] `SAKU0090:462E–464E` - The king's attendant echoes the performers' repeated ヌルい joke - “Tepid” loses the connection to the crowd being easy to please - `But HE won't be so easy` / `to please with that weak act!!`
-- [ ] `SAKU0090:8ABA–8B1D` - Hayate earnestly answers Sakuya's question - The fragmented “Of course, they're…! That I want…” interrupts the emotional buildup - `How I feel? Well, of course…!` / `I want to stay` / `by your side…!`
-- [ ] `SAKU0090:B3DD–B3F9` - Isumi recalls Sakuya dropping the statue into the puddle - “Knocked the statue in” leaves the destination unclear during the payoff to the recurring water gag - `…It began when Sakuya dropped` / `the statue in that puddle…`
-- [ ] `HINA0009:1516–153C` - Hayate awkwardly observes that Hinagiku keeps changing clothes - Third-person address weakens his embarrassed attempt to make conversation. Suggested EN: `…You've been changing outfits` / `all day, Hinagiku-san…`
-- [ ] `HINA0009:2913` - Hayate only gets to change clothes in his imagination - “Dressing-Down Delusion” has wordplay, but the connection to his imagined choice and subsequent reset is obscure. Suggested EN: `Get Changed in Your Dreams End`
-- [ ] `HINA0009:332A–3352` - Hinagiku briskly proposes returning to the others - The inverted English sounds unusually stilted for her. Suggested EN: `Let's head back to Nagi` / `and Maria-san, then.`
-- [ ] `HINA0011:11C1–11E9` - Hayate promises to perform for both of them - “For Hinagiku-san too” sounds detached while speaking directly to her. Suggested EN: `Yes…! I'll give it my all` / `for both of us, Hinagiku-san!`
-- [ ] `HINA0011:39AD–39D5` - Hinagiku invokes unspecified grown-up reasons for the recycled dungeon layout - Naming the development budget makes the deliberately evasive fourth-wall joke too explicit. Suggested EN: `The grown-ups have their` / `reasons. We don't ask.`
-- [ ] `HINA0012:BCD4–BCFA` - The puppy interrupts Hinagiku's near-confession - “And just then.” leaves an awkward grammatical fragment at the romantic climax. Suggested EN: `Hinagiku was just about` / `to say something when…`
-- [ ] `HINA0012:C804–C82A` - Hayate realizes who Hinagiku meant by あの子 - Restoring the repeated phrase makes the puppy reveal a cleaner callback to his speculation outside the tower. Suggested EN: `Hinagiku-san… when you said` / `"the little one," you meant…?`
-- [ ] `ADD0000:7627` - Hermione is being told to rest - “You want to rest?” assigns the rest to Master, who only joins her later when she orders him to sleep. - `Huh? You want me to rest?`
-- [ ] `ADD1000:59AF–5A37` - Hayate's diary describes how Tama's energy cheers him up - “Watching him be so lively” and “feel lively too” sound mechanical at the emotional turning point. Preserve the repeated image more naturally. - `Tama's in high spirits again.` / `Just seeing him bounce` / `around like that…` / `lifts my spirits, too.`
-- [ ] `ADD1000:925A–9282` - The wealthy young lady and Shiranui enter the Rolls-Royce - The narrator's “Milady” briefly adopts Hayate's servant register in a scenario where he has no established connection to Nagi. - `The young lady and Shiranui` / `climb into a Rolls-Royce.`
-- [ ] `ADD3000:160F–162F` - Hayate questions Yukiji's ridiculous lucky-color reasoning - “That's your dumb reason?” sounds unusually disrespectful toward his teacher compared with his other skeptical retorts. Suggested EN `…Is that really all` / `you're going on, Sensei?`
-- [ ] `ADD3000:2476` - Sonia politely questions Yukiji's competence - “Are you actually bad?” loses Sonia's composed, indirect manner. Suggested EN `Not your forte, Sensei?`
-- [ ] `ADD3000:478D` - Sonia explains why nobody discards bamboo - The dropped subject in “Don't want to deal into you” makes her sound unusually casual. Suggested EN `I'd rather not deal into you.`
-- [ ] `ADD3000:7997` - Sleeping Yukiji repeats Sonia's praise from `75A1` - “Mahjong champ” conveys the meaning but loses the exact verbal callback that bridges the dream and classroom. Suggested EN `The ultimate mahjong player~…`
-- [ ] `BUTLERAS1:2923` - Hinagiku has lost respect for Hayate. “I'm disappointed in you” slightly softens the verdict after three increasingly uncomfortable silences. Suggested EN: `…I thought better of you.`
-- [ ] `BUTLERQS2:1B91–1BB7` - Hayate worries about failing to reverse the body swap. “Not going back” sounds like a decision about returning somewhere. Suggested EN: `…Hmm… If we can't` / `switch back, we're in trouble…`
-- [ ] `BUTLERQS3:445–516` - The narrator gives a grandiose send-off that Hayate echoes resignedly. The awkwardly inverted English loses some of the comic timing. Suggested EN: `Now, Hayate Ayasaki!` / `To win back Sakuya's trust…` / `Off you go!` / `…So off I go, then…`
-- [ ] `BUTLERAS3:1CE1–1D09, 239E–23C4` - Hayate apologizes directly to Saku. Referring to her in the third person twice makes these apologies sound detached. Suggested EN: `I've been awfully rude to you,` / `Sakuya-san…` and `I embarrassed you like that,` / `Sakuya-san…`
-- [ ] `BUTLERAS3:2832–2856` - Hayate doubts Nagi enjoys manzai. “Comedy duos” introduces an unnecessary change from Saku's description of her favorite comedian and misses the glossary's established term. Suggested EN: `Yes. I doubt Milady cares` / `much for comedy acts.`
-- [ ] `BUTLERAS1:2645, 38FC; BUTLERAS2:2144; BUTLERAS3:1541, 2B91` - Hayate's recurring startled reaction becomes “Uh, huh?”, which can sound like agreement. Suggested EN: `H-huh?` or `…H-huh…?` according to the original pauses.
-- [ ] **BUTLERQS4:48E–4AC** - The narrator warns Hayate that failure will doom his future - The conversational “okay?” weakens the narrator's mock-serious delivery - `Fail here, and` / `there's no hope for you.`
-- [ ] **BUTLERQS4:11E6–120E** - Ayumu shyly asks for a bowling lesson alone with Hayate - “Not as three” sounds mechanical at the precise moment she works up the courage to suggest a date - `…This time… instead of all` / `three of us… just us two…`
-- [ ] **BUTLERQS4:230F** - Ayumu asks Hayate how he feels about the lovers' tragic ending - “What's your take?” sounds detached after her emotional appeal - `…How about you, Hayate-kun…?`
-- [ ] **BUTLERQS4:2A63–2A85** - Ayumu apologizes for overlooking Hayate's feelings - Repeating his name in the third person makes the apology sound oddly impersonal - `…I'm sorry, Hayate-kun…` / `I didn't think how you'd feel…`
-- [ ] **BUTLERQS5:9D4 → BUTLERAS5:4AF–4D1** - Hayate explains why Maria would make a wonderful heroine - “Because you, Maria-san, are… Because your smile is…” leaves the setup grammatically stranded - `Well, Maria-san, for one…` → `Your smile is as lovely` / `as a princess's.`
-- [ ] **BUTLERAS5:273B → BUTLERQS5:2458** - Hayate defends his description of Maria's composure - The quoted “calm” fails to repeat his actual wording, “composed,” blurring the callback - `Just because you're "composed"`
+- [x] `AYUM0050:7241–7265` - An ordinary girl achieving an ordinary score is unremarkable - “Scores ordinary” sounds unnatural and weakens Nagi's smug delivery. - `Ordinary girl, ordinary score.{lf}So what?` (kept: fixed via P189 wording, same rows)
+- [x] `AYUM0050:785D–7885` - Ayumu dismisses Nagi as a minor rival in her manga fantasy - “The rival bit part” muddles the theatrical put-down. - `Your bit part as my rival{lf}ends right here!`
+- [x] `AYUM0050:FF4B–FF71` - Hayate thinks Nagi should thank Ayumu - The inverted English syntax makes his straightforward thought sound unusually stiff. - `(Milady really ought to{lf}thank Nishizawa-san…)`
+- [x] `AYUM0050:13E14` - Being ordinary is boring - Switching to “Normal” and “much fun” weakens the callback to Ayumu's two recurring insecurities. - `Ordinary is boring, huh?`
+- [x] `AYUM0050:1508D–150B1` - The narrator progressively loses confidence in reassuring Ayumu - Repeated “no” sounds like a negative answer to her question and obscures the comic escalation. - `…Of course! Well… probably…{lf}…Or at least… possibly…`
+- [x] `AYUM0060:853–879` - Ayumu hopes for a private outing - “We two could go out” sounds unusually formal for her shy, excited inner voice. - `…And if I'm lucky… n-next` / `time we could go out alone…`
+- [x] `AYUM0060:4282–42E5` - Ayumu resigns herself to never being Hayate's Juliet - “As if” sounds more dismissive than hurt, weakening the emotional low before Izumi's intervention. - `(…Me, Hayate-kun's` / `Juliet…?)` / `(…I guess I never could be.)`
+- [x] `AYUM0060:8D47–8D6F` - Ayumu finally secures the heroine role - “Claimed the heroine's seat” is awkward and blunts the narrator's triumphant setup for the mock cliffhanger. - `And so, Ayumu landed` / `the leading role.`
+- [x] `AYUM0070:500D` - Risa declares ringlets a rich girl's trademark - “Rich girls rock real ringlets!” is itself a tongue twister, slightly undermining Hayate's immediate request to resume tongue twisters. - `A must for any heiress!` (kept: already fixed)
+- [x] AYUM0010:330, 486 - Nagi proposes The Town Musicians of Bremen - Hayate immediately repeats the title with different word order, weakening the direct echo. - `The Bremen Town Musicians…`
+- [x] AYUM0020:48C9–48E5 - Ayumu insists twice that she's the heroine - Two consecutive questions make her sound more uncertain than indignant. Keep the repeated word for the running gag. - `I'm the heroine, right?{lf}I'm the heroine, you know!`
+- [x] AYUM0020:4ABE–4B3A - The narrator questions which way Ayumu's future lies - “Where is Ayumu's tomorrow?” sounds awkward and obscures the directional joke. - `…Which way to Ayumu's future?` / `Straight ahead, of course!`
+- [x] AYUM0040:207C, 598A - Listen to Ayumu's thoughts - Both occurrences of the recurring choice exceed 30 characters. - `Read Nishizawa-san's mind`
+- [x] AYUM0040:20C5 - Casually ignore Ayumu - Matching the narrator's wording and Ayumu's subsequent protest would strengthen the repeated fourth-wall gag. - `Just brush her off`
+- [x] `AYUM0071:2697–26BF` - Ayumu deliberately lets Hayate's accidental implication slide. - “Poke at that part” obscures the comedy of her declining to deliver the obvious comeback. - Suggested EN: `It's okay, Hayate-kun.` / `I'll let that one slide…` (kept: already fixed)
+- [x] `AYUM0071:D251–D2CE` - Hayate wonders whether he fears Nagi discovering that he spent time with Ayumu. - “Were together” can imply an established romantic relationship, prematurely strengthening his still-confused realization. - Suggested EN: `(…What if Milady found out` / `I'd been with Nishizawa-san…?)` / `(Is that what` / `I'm afraid of…?)` (kept: already fixed)
+- [x] `AYUM0080:F0C–F2C` - Romeo acknowledges that his unfortunate fate brought him to Juliet. - “It's true I got to meet you” drops out of the theatrical register established by the preceding ill-fated star. - Suggested EN: `…Yet it was that very star…` / `that led me to you…` (kept: already fixed)
+- [x] `AYUM0080:3C01–3C21` - Miki smugly agrees that her exercise is entertaining. - “It's quite entertaining, this” sounds closer to Risa's mock-pompous delivery. - Suggested EN: `See? I knew you'd` / `get hooked.` (kept: already fixed)
+- [x] `AYUM0080:A2ED–A315, A6F1–A713` - Ayumu wonders whether she can savor this happiness, and the narrator confirms they do. - Using “soak up” followed by “savored” weakens the deliberate repetition of 満喫 that closes the scene. - Suggested EN: `(…Is it okay… to savor` / `every second of this…?)` and `In the hush, Hayate and Ayumu` / `savored each second together.`
+- [x] **HINA0001:2B4–2D8** - Izumi teases Hayate about the romantic implications of co-starring. “Including the festival rumor” sounds administrative and weakens the opening tease. Suggested EN: `So you're hoping that rumor` / `about co-stars is true~?` (kept: current line already keeps rumor insinuation)
+- [x] **HINA0002:53C7** - Hinagiku acknowledges Hayate's acting ability. “I see your skill” sounds mechanical just before her increasingly personal invitation. Suggested EN: `You've got talent, Hayate-kun.`
+- [x] **HINA0003:67E / 6B9** - The two evasive answers play on nearly identical Japanese wording. The English loses that deliberate repetition. Suggested EN: `Bend the truth` / `Bend the truth a little`
+- [x] **HINA0003:3360** - Hayate compliments Hinagiku's appearance today. The current choice exceeds the stated limit at 33 characters. Suggested EN: `So lovely today, Hinagiku-san!` (kept: 33 letters fits the 34-letter choice limit)
+- [x] **HINA0003:57E4–580C** - Hayate suddenly realizes what he almost did. The inverted English syntax interrupts his mounting panic. Suggested EN: `(What was I about to do…` / `to Hinagiku-san…?)`
+- [x] **HINA0003:844A / 849D** - Hinagiku's desperate plea breaks up before the call dies. The complete “trapped” and missing final exclamation soften the abrupt cutoff. Suggested EN: `I'm… trapp…!` / `…!!`
+- [x] `AYUM0100:F93–FB7` - Hinagiku understands from Hayate's hesitant answer - “Hearing that from Hayate-kun” sounds like she's discussing him with someone else. Suggested EN: `…I think I get the picture,{lf}Hayate-kun.`
+- [x] `AYUM0100:2FD9–2FFD` - Ayumu has never been happier - “This is my happiest moment” sounds unusually declarative for her breathless internal monologue. Suggested EN: `(…I'm so happy… I've never…{lf}felt this happy before…)`
+- [x] `AYUM0100:3E0C–3E34` - Ayumu imagines God has given her a precious memory of adolescence - “Surely a page of youth” loses her ordinary teenage voice. Suggested EN: `(Maybe God gave me this one{lf}perfect high school memory…)`
+- [x] `AYUM0100:1163A–1165E` - The narrator wonders whether their paths will cross again - “The fated paths of him and her” makes the bittersweet closing sound mechanical. Suggested EN: `Are their paths destined{lf}to cross again someday?`
+- [x] `HINA0013:523E–525C` - The narrator retracts his premature conclusion - “Or so it would be, but it's not over” makes the comic reversal unnecessarily cumbersome - `…Well, we can't very well` / `end it there, can we?` (kept: already fixed)
+- [x] `HINA0013:6D18–6D40` - Hinagiku teasingly suggests Hayate deserves a lesson - Referring to Hayate in the third person while addressing him directly makes her teasing sound oddly detached - `Might teach you a lesson,` / `don't you think, Hayate-kun?` (kept: already fixed)
+- [x] `SAKU0080:4B5–4CF` - Sakuya awkwardly admits she was concerned about Hayate - “Worried about your health” sounds unusually formal for her, especially alongside her flustered denials - `W-well… I was just a bit` / `worried about ya…`
+- [x] `SAKU0090:3E93` - Sakuya congratulates Hayate after the Retort Game - “Good work, you” sounds awkward and loses her breezy delivery - `Nice work out there!`
+- [x] `SAKU0090:462E–464E` - The king's attendant echoes the performers' repeated ヌルい joke - “Tepid” loses the connection to the crowd being easy to please - `But HE won't be so easy` / `to please with that weak act!!` (kept: already echoes "soft" from crowd joke)
+- [x] `SAKU0090:8ABA–8B1D` - Hayate earnestly answers Sakuya's question - The fragmented “Of course, they're…! That I want…” interrupts the emotional buildup - `How I feel? Well, of course…!` / `I want to stay` / `by your side…!` (kept: already fixed: "How I feel…? That's obvious!")
+- [x] `SAKU0090:B3DD–B3F9` - Isumi recalls Sakuya dropping the statue into the puddle - “Knocked the statue in” leaves the destination unclear during the payoff to the recurring water gag - `…It began when Sakuya dropped` / `the statue in that puddle…`
+- [x] `HINA0009:1516–153C` - Hayate awkwardly observes that Hinagiku keeps changing clothes - Third-person address weakens his embarrassed attempt to make conversation. Suggested EN: `…You've been changing outfits` / `all day, Hinagiku-san…` (kept: already fixed)
+- [x] `HINA0009:2913` - Hayate only gets to change clothes in his imagination - “Dressing-Down Delusion” has wordplay, but the connection to his imagined choice and subsequent reset is obscure. Suggested EN: `Get Changed in Your Dreams End` (kept: already fixed)
+- [x] `HINA0009:332A–3352` - Hinagiku briskly proposes returning to the others - The inverted English sounds unusually stilted for her. Suggested EN: `Let's head back to Nagi` / `and Maria-san, then.` (kept: already fixed)
+- [x] `HINA0011:11C1–11E9` - Hayate promises to perform for both of them - “For Hinagiku-san too” sounds detached while speaking directly to her. Suggested EN: `Yes…! I'll give it my all` / `for both of us, Hinagiku-san!` (kept: already fixed)
+- [x] `HINA0011:39AD–39D5` - Hinagiku invokes unspecified grown-up reasons for the recycled dungeon layout - Naming the development budget makes the deliberately evasive fourth-wall joke too explicit. Suggested EN: `The grown-ups have their` / `reasons. We don't ask.` (kept: already fixed)
+- [x] `HINA0012:BCD4–BCFA` - The puppy interrupts Hinagiku's near-confession - “And just then.” leaves an awkward grammatical fragment at the romantic climax. Suggested EN: `Hinagiku was just about` / `to say something when…` (kept: already fixed)
+- [x] `HINA0012:C804–C82A` - Hayate realizes who Hinagiku meant by あの子 - Restoring the repeated phrase makes the puppy reveal a cleaner callback to his speculation outside the tower. Suggested EN: `Hinagiku-san… when you said` / `"the little one," you meant…?` (kept: already fixed)
+- [x] `ADD0000:7627` - Hermione is being told to rest - “You want to rest?” assigns the rest to Master, who only joins her later when she orders him to sleep. - `Huh? You want me to rest?`
+- [x] `ADD1000:59AF–5A37` - Hayate's diary describes how Tama's energy cheers him up - “Watching him be so lively” and “feel lively too” sound mechanical at the emotional turning point. Preserve the repeated image more naturally. - `Tama's in high spirits again.` / `Just seeing him bounce` / `around like that…` / `lifts my spirits, too.`
+- [x] `ADD1000:925A–9282` - The wealthy young lady and Shiranui enter the Rolls-Royce - The narrator's “Milady” briefly adopts Hayate's servant register in a scenario where he has no established connection to Nagi. - `The young lady and Shiranui` / `climb into a Rolls-Royce.`
+- [x] `ADD3000:160F–162F` - Hayate questions Yukiji's ridiculous lucky-color reasoning - “That's your dumb reason?” sounds unusually disrespectful toward his teacher compared with his other skeptical retorts. Suggested EN `…Is that really all` / `you're going on, Sensei?` (kept: same row fixed via P115 wording)
+- [x] `ADD3000:2476` - Sonia politely questions Yukiji's competence - “Are you actually bad?” loses Sonia's composed, indirect manner. Suggested EN `Not your forte, Sensei?`
+- [x] `ADD3000:478D` - Sonia explains why nobody discards bamboo - The dropped subject in “Don't want to deal into you” makes her sound unusually casual. Suggested EN `I'd rather not deal into you.`
+- [x] `ADD3000:7997` - Sleeping Yukiji repeats Sonia's praise from `75A1` - “Mahjong champ” conveys the meaning but loses the exact verbal callback that bridges the dream and classroom. Suggested EN `The ultimate mahjong player~…` (kept: already echoes 75A1 "queen of mahjong")
+- [x] `BUTLERAS1:2923` - Hinagiku has lost respect for Hayate. “I'm disappointed in you” slightly softens the verdict after three increasingly uncomfortable silences. Suggested EN: `…I thought better of you.` (kept: already fixed)
+- [x] `BUTLERQS2:1B91–1BB7` - Hayate worries about failing to reverse the body swap. “Not going back” sounds like a decision about returning somewhere. Suggested EN: `…Hmm… If we can't` / `switch back, we're in trouble…`
+- [x] `BUTLERQS3:445–516` - The narrator gives a grandiose send-off that Hayate echoes resignedly. The awkwardly inverted English loses some of the comic timing. Suggested EN: `Now, Hayate Ayasaki!` / `To win back Sakuya's trust…` / `Off you go!` / `…So off I go, then…`
+- [x] `BUTLERAS3:1CE1–1D09, 239E–23C4` - Hayate apologizes directly to Saku. Referring to her in the third person twice makes these apologies sound detached. Suggested EN: `I've been awfully rude to you,` / `Sakuya-san…` and `I embarrassed you like that,` / `Sakuya-san…`
+- [x] `BUTLERAS3:2832–2856` - Hayate doubts Nagi enjoys manzai. “Comedy duos” introduces an unnecessary change from Saku's description of her favorite comedian and misses the glossary's established term. Suggested EN: `Yes. I doubt Milady cares` / `much for comedy acts.`
+- [x] `BUTLERAS1:2645, 38FC; BUTLERAS2:2144; BUTLERAS3:1541, 2B91` - Hayate's recurring startled reaction becomes “Uh, huh?”, which can sound like agreement. Suggested EN: `H-huh?` or `…H-huh…?` according to the original pauses.
+- [x] **BUTLERQS4:48E–4AC** - The narrator warns Hayate that failure will doom his future - The conversational “okay?” weakens the narrator's mock-serious delivery - `Fail here, and` / `there's no hope for you.`
+- [x] **BUTLERQS4:11E6–120E** - Ayumu shyly asks for a bowling lesson alone with Hayate - “Not as three” sounds mechanical at the precise moment she works up the courage to suggest a date - `…This time… instead of all` / `three of us… just us two…`
+- [x] **BUTLERQS4:230F** - Ayumu asks Hayate how he feels about the lovers' tragic ending - “What's your take?” sounds detached after her emotional appeal - `…How about you, Hayate-kun…?`
+- [x] **BUTLERQS4:2A63–2A85** - Ayumu apologizes for overlooking Hayate's feelings - Repeating his name in the third person makes the apology sound oddly impersonal - `…I'm sorry, Hayate-kun…` / `I didn't think how you'd feel…` (kept: already fixed)
+- [x] **BUTLERQS5:9D4 → BUTLERAS5:4AF–4D1** - Hayate explains why Maria would make a wonderful heroine - “Because you, Maria-san, are… Because your smile is…” leaves the setup grammatically stranded - `Well, Maria-san, for one…` → `Your smile is as lovely` / `as a princess's.`
+- [x] **BUTLERAS5:273B → BUTLERQS5:2458** - Hayate defends his description of Maria's composure - The quoted “calm” fails to repeat his actual wording, “composed,” blurring the callback - `Just because you're "composed"`
 
 ## Batch-review minors (codex, per batch)
-- [ ] ADD0000:37B/ADD0000:3A3 - dangling participial opening is awkward; suggest "He's just a college student{lf}in a run-down apartment."
-- [ ] ADD0000:AE6/ADD0000:B08 - "Raise me" sounds like child-rearing; suggest "please train me to be{lf}a proper maid♪"
-- [ ] ADD0000:37B7 - "It's not wrong… maybe" sounds translated; suggest "No, I got it right… I think."
-- [ ] ADD0000:407A - "Strong" too literal for gaming skill; suggest "You're really good, Master!"
-- [ ] ADD0000:41C2/ADD0000:41D8 - "Getting late into the night" unidiomatic; suggest "Oh, it's getting quite{lf}late, isn't it?"
-- [ ] ADD0000:5290/ADD0000:52B4 - stiff backpedal; suggest "Oh, well… I was just{lf}wondering, that's all…"
-- [ ] ADD0000:59B0/ADD0000:59D6 - cumbersome doubt; suggest "I really don't think{lf}it is, though…"
-- [ ] ADD0000:7DE9/ADD0000:7E07 - stiff tease; suggest "But… hee hee, you looked{lf}pretty cute asleep, you know?"
-- [ ] ADD0000:8439/ADD0000:845F, ADD0000:AE52/ADD0000:AE78 - "studied all sorts from" reads awkwardly; suggest "Hermione learned a lot{lf}from the maid handbook."
-- [ ] ADD0000:86F0/ADD0000:8704 - "Maids don't do fighting" unnatural; suggest "Maids don't fight,{lf}do they…?"
-- [ ] ADD0000:9DA8 - cut-off "ye…" looks like a typo; suggest "I haven't even brushed you…"
-- [ ] ADD0000:B125/ADD0000:B149 - formal restatement too close to Hayate's slip; suggest "Um… if I may, I don't believe{lf}maids are meant to fight…"
-- [ ] ADD0000:BD49/ADD0000:BD71 - overly literal, no closing punctuation; suggest "On days like this, one longs{lf}to take tea on the balcony."
-- [ ] ADD0000:C0AB/ADD0000:C0D3 - "I'm the one who is cooked for" cumbersome; suggest "I'm usually the one being{lf}served, you know…"
-- [ ] ADD0000:C5B8/ADD0000:C5E0 - awkward, softens smugness; suggest "As if anything I made could{lf}possibly taste bad. Ohoho…"
-- [ ] ADD0000:CEEC - "How indulgent you are" ambiguous; suggest "You do spoil yourself, Master!"
-- [ ] ADD0000:EF71/ADD0000:EF93 - "Tell me anything you want" sounds like confiding; suggest "Master! Ask me to do{lf}anything you like!"
-- [ ] ADD0000:104A9/ADD0000:104CF - "How was life with me for you?" cumbersome; suggest "Master… what was it like{lf}living with me?"
-- [ ] ADD0000:106C1/ADD0000:106E9 - "Even just kinda" interrupts awkwardly; suggest "But, Master… knowing you{lf}had fun, even just "kinda"…"
-- [ ] ADD0000:10A36/ADD0000:10A5E - "Please enjoy the main scenario" too literal; suggest "For that sort of thing,{lf}please play the main story!"
-- [ ] ADD0000:11234/ADD0000:1125C - infinitive fragment stiff; suggest "I had to go and trip in front{lf}of you one last time, Master…"
-- [ ] ADD0000:112C1 - "How embarrassing" loses the pause; suggest "I'm so… embarrassed."
-- [ ] ADD1000:FB/ADD1000:123 - awkward, missing closing punctuation; suggest "It's got nothing, NOTHING{lf}to do with the main story."
-- [ ] ADD1000:6DF/ADD1000:707 - "My food for the whole week" exaggerates; suggest "Those were my side dishes{lf}for the week! Now what?!"
-- [ ] ADD1000:A77/ADD1000:A9F - fragmented self-correction; suggest "How can I feed a tiger…{lf}I mean, a cat, on my pay?!"
-- [ ] ADD1000:D06/ADD1000:D28 - "With owner Hayate" reads like a caption; suggest "Tama lives with his owner,{lf}Hayate, in a studio apartment…"
-- [ ] ADD1000:31F6/ADD1000:3212 - unnatural; suggest "We can barely scrape by{lf}as it is, just the two of us…"
-- [ ] ADD1000:3805/ADD1000:3827 - "You broke owner" lacks bite; suggest "What, no milk, you{lf}penniless excuse for an owner?"
-- [ ] ADD1000:3E61 - "Job magazine" unnatural; suggest "Hand me those job listings."
-- [ ] ADD1000:5668/ADD1000:5690 - "working himself pretty late" unidiomatic; suggest "(…Man, he's still hard at it{lf}this late…)"
-- [ ] ADD1000:6334 - "Now knowing Hayate's heart" overly literary; suggest "Knowing how Hayate felt…"
-- [ ] ADD1000:6CF7 - awkward word order; suggest "I'm sure even we can…"
-- [ ] ADD1000:7DC2-ADD1000:7E1D - repeats "days", loses the brevity; suggest "But all he can think of is…{lf}those few days he spent{lf}with Shiranui…"
-- [ ] ADD1000:8BAF/ADD1000:8BCD - "I'm wishing him happiness" too formal for Tama; suggest "I just want him{lf}to be happy, is all…!"
-- [ ] ADD1000:8C4E - "You go live happy" forced; suggest "You be happy now, got it?"
-- [ ] ADD1000:925A/ADD1000:9282 - stilted inverted syntax; suggest "Milady and Shiranui get into{lf}the waiting Rolls-Royce."
-- [ ] ADD2000:1CAC/ADD2000:1CC4 - "please try me properly" awkward; suggest "Even if it's a pain,{lf}please give me a fair trial!"
-- [ ] ADD2000:25CC - "working bike deliveries" unnatural; suggest "I was making bike deliveries…"
-- [ ] ADD2000:2609/ADD2000:2627 - "Got a stamp" sounds like a postage stamp; suggest "and the recipient stamped{lf}my delivery slip!"
-- [ ] ADD2000:2918/ADD2000:293E - clunky, drops the bicycle; suggest "…Let's see… He really was{lf}making deliveries by bike~"
-- [ ] ADD2000:368C - should follow the corrected anniversary callback (3300/331A now "anniversary of Nello's death"); suggest "On Nello's memorial day, too~"
-- [ ] ADD2000:5151/ADD2000:516B - "That cheesy of a line" awkward; suggest "W-was my line really…{lf}that cheesy…?"
-- [ ] ADD2000:5F21/ADD2000:5F49 - "Gazing at me so hotly" sounds translated; suggest "Such a smoldering gaze…{lf}Why, you'll make me blush."
-- [ ] ADD2000:80FF/ADD2000:811F - detached names awkward; suggest "Did Hayata-kun kidnap{lf}Sanzenin-kun?"
-- [ ] ADD2000:8B61/ADD2000:8B75 - "We'll consider all sorts" sounds unfinished; suggest "Oh, don't worry,{lf}we'll weigh our options."
-- [ ] ADD2000:983D - "Half-hearted" suggests lack of enthusiasm; suggest "How can you be so casual?!"
-- [ ] ADD2000:9E98 - "I'm truly sorry" weakens the ominous refrain; suggest "Hayata-kun… What a shame."
-- [ ] ADD2000:AB88 - "Yeah, it is" lacks an antecedent; suggest "…I suppose so."
-- [ ] ADD2000:AF9F/ADD2000:AFC1 - trailing "though" redundant after "In exchange"; suggest "you'll work for the Sanzenin{lf}family as a maid."
-- [ ] ADD3000:12AE - "Racking up points quietly" too literal; suggest "I'll take what I can get!"
-- [ ] ADD3000:160F/ADD3000:162F - "That's your dumb reason?" too blunt for Hayate; suggest "…That's the best reason{lf}you could come up with?"
-- [ ] ADD3000:2476 - "Are you actually bad?" loses tact; suggest "Sensei, are you any good?"
-- [ ] ADD3000:258A/ADD3000:25A4 - repetitive; suggest "The hand ended with{lf}everyone in tenpai."
-- [ ] ADD3000:467E - "It washed out" literal; suggest "Ahh, another draw."
-- [ ] ADD3000:4DB5 / ADD3000:4DDB - "That 'isn't it obvious' face" reads awkwardly; suggest "Um, how can you say that{lf}with such a straight face…"
-- [ ] ADD3000:5C44 - "Fresh young girl" sounds unnatural; suggest "I'm still young and gorgeous!"
-- [ ] ADD3000:70DA - bare "Come…" awkward; suggest "Come on…"
-- [ ] ADD3000:797D / ADD3000:7997 - sleep-talk should echo 75A1 verbatim; suggest "Mumble… I'm the ultimate{lf}mahjong player~…"
-- [ ] ADD3000:7BC9 / ADD3000:7BED - "Sleeping so comfy" awkward; suggest "She looks so cozy napping{lf}in the middle of class~."
-- [ ] ARM9:8BB04 - "Part-Time Life" obscures the job; suggest "Tama's Part-Time Job"
-- [ ] ARM9:8BC94 - repeated "voices" clunky; suggest "System and unused voices added{lf}to the Gallery!"
-- [ ] ARM9:8EC64 - more of Saku's comic indignation; suggest "Aw, c'mon, that's cruel~"
-- [ ] ARM9:8EDC4 - keep the stammer on the insult; suggest "Wha… i-idiot!"
-- [ ] ARM9:8F024 / ARM9:8F164 - keep the drawn-out plea; suggest "Hina-emooon!"
-- [ ] ARM9:8F034 - prompt sounds clipped; suggest "Did you use sleep mode?"
-- [ ] ARM9:8F5DC / ARM9:8F794 - "Life, see…" unnatural; suggest "See, the thing about life…"
-- [ ] ARM9:8F67C / ARM9:8F988 - "Prize money, prizes…" repetitive; suggest "Cash, prizes, that stuff…"
-- [ ] ARM9:8F6B8 / ARM9:8FA50 - avoid abbreviated "OK"; suggest "A-are you all right~…?"
-- [ ] ARM9:9011C - "Please don't mind it" sounds translated; suggest "Please don't worry about it"
-- [ ] ARM9:90400 - "As expected" detached; suggest "That's Hayate-sama for you!"
-- [ ] ARM9:905B4 - "Show Hayate-kun my best" unidiomatic; suggest "Show Hayate-kun what I can do"
-- [ ] ARM9:90854 - "This isn't my character" sounds like a casting error; suggest "That's so out of character!"
-- [ ] ARM9:90B0C - "Touching me so casually…" too literal; suggest "Who said you could touch me…?"
-- [ ] ARM9:90EB4 - "Touching me so casually…" too literal; suggest "Who said you could touch me…?"
-- [ ] ARM9:90E3C - "this hand" sounds detached; suggest "I'll never let go of your hand"
-- [ ] ARM9:91668 - could carry more of Saku's brashness; suggest "Comedy gods, ya went too far!"
-- [ ] ARM9:91860 - inverted English strained; suggest "Walk through life… with me…"
-- [ ] ARM9:91B38 - "stronger than now" awkward; suggest "I'll grow even stronger…"
-- [ ] ARM9:91CC0 - "my luck is rock bottom" sounds translated; suggest "I'm all out of luck today"
-- [ ] ARM9:91DA0 - "my luck is rock bottom" sounds translated; suggest "I'm all out of luck today"
-- [ ] ARM9:91F7C - loses Saku's Kansai delivery; suggest "Stay put, ya hear? Don't move."
-- [ ] ARM9:922BC - "Ask me anything" reads as questions; suggest "Anything you wish… just ask."
-- [ ] ARM9:9235C - "ya'll" suggests the ruled-out Southern dialect; suggest "Move and ya melt to pieces!"
-- [ ] ARM9:925DC - "I'd worry so, with just Nagi" unnatural; suggest "I'd worry if Nagi were alone."
-- [ ] ARM9:9261C / ARM9:9267C - punchline weakened; suggest "Never honest. Gotta love it."
-- [ ] AYUM0010:464 / AYUM0010:486 - keep title form from 330; suggest "It doesn't have to be{lf}The Town Musicians of Bremen…"
-- [ ] AYUM0010:70C / AYUM0010:734 - "in question herself" awkward; suggest "Meanwhile, the girl they{lf}keep calling "Hamster"…"
-- [ ] AYUM0010:103A / AYUM0010:1060 / AYUM0010:109B - stiff jab; suggest "Wait a minute. Why are you{lf}taking a bath when everyone" / "else is still at school?"
-- [ ] AYUM0010:3476 / AYUM0010:3FD0 / AYUM0010:4981 / AYUM0010:55D5 - "Okay, measuring" mechanical; suggest "Okay, let's measure it~!"
-- [ ] AYUM0010:3B64 / AYUM0010:3B84 - "Flying it negative" unidiomatic; suggest "It's even harder to get{lf}a negative score!"
-- [ ] AYUM0010:4276 / AYUM0010:4298 - too literal; suggest "Well… what do butlers have{lf}to do with paper planes…?"
-- [ ] AYUM0020:1ED / AYUM0020:20B - nested "day" repeated; suggest "and the festival play{lf}was about to be chosen."
-- [ ] AYUM0020:4C5 / AYUM0020:4E3 - "this is a drag, for me" forced; suggest ""This is it"? I'm only here{lf}because I have to be."
-- [ ] AYUM0020:1A59 / AYUM0020:1A7D - fragments read like labels; suggest "Katsura-san's bouquet is mine!{lf}All mine!"
-- [ ] AYUM0020:2EB0 - "Nice to work with you" stiff; suggest "Can't wait to work with you~!"
-- [ ] AYUM0020:3206 / AYUM0020:322E - "at rehearsals from tomorrow" awkward; suggest "Rehearsals start tomorrow.{lf}Give it your all, everyone!"
-- [ ] AYUM0020:3A4F / AYUM0020:3A6B - restore Nagi's stammer; suggest "(H-how can he act out{lf}a play like that?!)"
-- [ ] AYUM0020:46DD / AYUM0020:472E - unnatural word order; suggest "Segawa's co-star…{lf}in Romeo and Juliet…{lf}is none other than Hayate."
-- [ ] AYUM0020:4ABE / AYUM0020:4B3A - "Where is Ayumu's tomorrow?" translated-sounding; suggest "…Which way to Ayumu's future?{lf}Straight ahead, thank you!"
-- [ ] AYUM0030:2F6 / AYUM0030:31A - "Starting today… begin" redundant; suggest "Today we start rehearsing{lf}for the festival."
-- [ ] AYUM0030:F29 / AYUM0030:FD6 - question restarts and comma splice; suggest "…How about we practice{lf}the scene where Juliet falls{lf}off the balcony and Romeo{lf}swoops in to save her~?"
-- [ ] AYUM0030:12A3/AYUM0030:12C5 - direct address makes the shift to monologue abrupt; suggest "I wonder where Segawa-san{lf}will land first…?"
-- [ ] AYUM0030:3A78/AYUM0030:3A98 - isolated name after full stop stiff for Izumi; suggest "Ooh~, that's my Hayata-kun!{lf}[blank]"
-- [ ] AYUM0030:4B17/AYUM0030:4B3F - "meaningful practice" too academic; suggest "…But did any of that{lf}actually help…?"
-- [ ] AYUM0030:502C - "thank you for your work" too formal; suggest "Thanks for today, everyone!"
-- [ ] AYUM0030:50E4/AYUM0030:5106 - dangling "Tomorrow~." fragment; suggest "Well, Hayata-kun,{lf}see you tomorrow~!"
-- [ ] AYUM0040:2DB/AYUM0040:2FF - passive "a figure is seen" clinical; suggest "Hayate spots someone{lf}coming his way."
-- [ ] AYUM0040:129A/AYUM0040:12C0 - "this, that" unfinished, weak irritation; suggest "What, Hayate? How many times{lf}must I hear "since we're out"?"
-- [ ] AYUM0040:1EAF/AYUM0040:1ED1 - "standing tall like a statue" loses the confrontational stance; suggest "Muttering to themselves,{lf}feet planted wide apart…"
-- [ ] AYUM0040:207C - "Hear Nishizawa-san's inner voice" cumbersome; suggest "Hear Nishizawa-san's thoughts"
-- [ ] AYUM0040:22F5/AYUM0040:231D - "Talk to her carelessly" unnatural; suggest "Startle her and she'll lose{lf}focus. Then we're doomed!"
-- [ ] AYUM0040:41D3 - "You don't need to" loses Nagi's smug certainty; suggest "I already know!"
-- [ ] AYUM0040:4D63/AYUM0040:4D89 - awkward "either way" placement; suggest "(Either way, as long as{lf}Sanzenin-chan's around…)"
-- [ ] AYUM0040:4E43/AYUM0040:4F20 - fragmented plan hard to follow; suggest "(Maybe I should back off…){lf}(When Hayate-kun's alone…)" / "(I could try crashing into{lf}him again then… right?)"
-- [ ] AYUM0040:7167/AYUM0040:718F - "Fix your lack of exercise" mechanical; suggest "you'd get some much-needed{lf}exercise too, Milady."
-- [ ] AYUM0050:A92/AYUM0050:AF7 - comma makes Sanzenin-chan sound addressed; suggest "(Wait… Does Sanzenin-chan…)" / "(only know bowling from{lf}video games…?)"
-- [ ] AYUM0050:F1E/AYUM0050:F46 - "No, they won't" doesn't answer "they're fine"; suggest "No, they're not! They're{lf}way too big on you!"
-- [ ] AYUM0050:1679 - "How is it unlike other balls?" stiff for Nagi; suggest "How's this ball different?"
-- [ ] AYUM0050:321B / AYUM0050:323F - "overcome a path" awkward; suggest "a path of trials I must{lf}walk sooner or later…!"
-- [ ] AYUM0050:3361 - "First ball: released!" mechanical; suggest "Nagi lets her first ball fly!"
-- [ ] AYUM0050:375B / AYUM0050:377F - colon loses indignant demand; suggest "All the pins in one throw!{lf}That's a strike, isn't it?!"
-- [ ] AYUM0050:38FD / AYUM0050:3911 - "Even if you ask me why…" stiff; suggest "Well, Milady…{lf}how do I put this…?"
-- [ ] AYUM0050:426F - "Totally half-hearted" awkward as a choice; suggest "Barely try"
-- [ ] AYUM0050:45FB / AYUM0050:461B - "actually, it is" vague referent; suggest "Oh, I'm not that…{lf}Actually, I AM that good!"
-- [ ] AYUM0050:7241 / AYUM0050:7265 - "scores ordinary" unidiomatic; suggest "An ordinary girl like you{lf}gets an ordinary score. So?"
-- [ ] AYUM0050:77CC / AYUM0050:77F2 - "A little clumsy, ordinary ME" awkward; suggest "Who gets the prince?{lf}Plain, slightly clumsy ME!"
-- [ ] AYUM0050:785D / AYUM0050:7885 - calls Nagi a role; suggest "Your bit part as my rival{lf}ends right here!"
-- [ ] AYUM0050:8C8C / AYUM0050:8CB4 - dangling "yet" sounds translated; suggest "In a game, I could bowl{lf}a perfect 300 in my sleep…!"
-- [ ] AYUM0050:937A / AYUM0050:93A2 - makes the spares themselves miss; suggest "No gutter balls, but Ayumu{lf}keeps just missing the spare."
-- [ ] AYUM0050:93DF / AYUM0050:9405 - "contest for rankings" bureaucratic; suggest "By now, no one cared{lf}who was beating whom…"
-- [ ] AYUM0050:A959 / AYUM0050:A97D - participial fragment dilutes the reaction; suggest "Such a sensible conclusion…{lf}from you, Milady…?"
-- [ ] AYUM0050:AB28 / AYUM0050:AB4C - unnatural word order; suggest "I'm getting pretty used to{lf}the weight of the ball."
-- [ ] AYUM0050:AFD9 / AYUM0050:AFF7 - overly literal narration; suggest "For all her enthusiasm,{lf}Ayumu had mixed feelings."
-- [ ] AYUM0050:B2A6 / AYUM0050:B2CE - cumbersome; suggest "(pretty much a third wheel{lf}here…?)"
-- [ ] AYUM0050:B596 / AYUM0050:B5BE - "release point a bit earlier" mechanical; suggest "Hmm, maybe you should let go{lf}a little sooner…"
-- [ ] AYUM0050:E8BC / AYUM0050:E8E2 - "hugging it" / "swing it big" awkward; suggest "Cradle it from underneath,{lf}then give it a big swing…"
-- [ ] AYUM0050:EC45 / AYUM0050:EC6D - "you'll throw steady" awkward; suggest "You don't need much strength{lf}to keep it steady this way."
-- [ ] AYUM0050:F318 / AYUM0050:F32E - "Is this the feel?" unnatural; suggest "Like this…?{lf}Is this how it should feel…?"
-- [ ] AYUM0050:FF4B / AYUM0050:FF71 - awkward inverted word order; suggest "(Milady really ought to{lf}thank Nishizawa-san…)"
-- [ ] AYUM0050:104E4 / AYUM0050:1050C - indirect wording softens the admonition; suggest "You really ought to thank{lf}Nishizawa-san properly."
-- [ ] AYUM0050:10AD7 / AYUM0050:10AFF - "picking on the language" unnatural; suggest "Please don't pick a fight{lf}with the dictionary!"
-- [ ] AYUM0050:12E51 / AYUM0050:12E75 - "Virtual-world bowling" cumbersome; suggest "Heh heh… Nobody beats me{lf}at virtual bowling!"
-- [ ] AYUM0050:14EE5 / AYUM0050:14F05 - "hardly comes up" weakens the fourth-wall jab; suggest "…What's any of this got to do{lf}with the Grand Stage Festival?"
-- [ ] AYUM0060:2AA / AYUM0060:2D2 - "heirs" implies inheritance; suggest "Hakuo Academy, where all{lf}the rich kids go to school."
-- [ ] AYUM0060:853 / AYUM0060:879 - "we two" too formal for Ayumu; suggest "…And if I'm lucky… m-maybe{lf}we could go out together…"
-- [ ] AYUM0060:8EB..AYUM0060:960 - "If you want to retort" mechanical; suggest "…"That's a good reason?"{lf}If that's what you're thinking…" / "Take it up with her,{lf}not me."
-- [ ] AYUM0060:1125/114D - "blew a chance" slightly unnatural; suggest `…You missed your chance,{lf}Nishizawa-san.`
-- [ ] AYUM0060:16AC - "Whatever" too casual for Risa; suggest `No matter.`
-- [ ] AYUM0060:190A/1930 - "Quite the keen insight" awkward; suggest `Oho! Most perceptive{lf}of you, I must say.`
-- [ ] AYUM0060:202F/2051 - mock-formal question sharpens Risa's deadpan; suggest `A pain indeed.{lf}Shall we flee?`
-- [ ] AYUM0060:2EE8/2F06 - vocative interrupts Ayumu's rhythm; suggest `But I bet you'd be great,{lf}Hayate-kun!`
-- [ ] AYUM0060:37CF/37F5 - "fall into a fiery love" unidiomatic; suggest `(Romeo and Juliet…{lf}…fall madly in love…)`
-- [ ] AYUM0060:3B28/3B3C - past tense breaks present-tense narration; suggest `Without thinking,{lf}she blurts it out.`
-- [ ] AYUM0060:4282/42E5 - "As if" sarcastic, "I could never, after all" stiff; suggest `(…Me? Hayate-kun's Juliet…)` / `(…I guess I can't, huh?)`
-- [ ] AYUM0060:4B7B/4BA1 - awkward double possessive; suggest `Call it women's intuition.{lf}Suddenly, it hits Segawa!`
-- [ ] AYUM0060:53B5/53D7 - "clamps her mouth shut" loses the gesture; suggest `She covers her mouth,{lf}but it's too late.`
-- [ ] AYUM0060:5730/5750 - fragment sounds stiff; suggest `Besides, you can't just{lf}decide that on the spot…!`
-- [ ] AYUM0060:69C9/69E5 - "Pleased to work with you" unnatural; suggest `Oh, I-I look forward to{lf}working with you!`
-- [ ] AYUM0060:8203 - stammer lost; suggest "O-oh no…!"
-- [ ] AYUM0060:8BAD/AYUM0060:8BCB - flat; suggest "Leave it to me!{lf}I've got it all covered~!"
-- [ ] AYUM0060:8D47/AYUM0060:8D6F - "heroine's seat" too literal; suggest "And so, Ayumu has landed{lf}the part of the heroine."
-- [ ] AYUM0070:1E4/AYUM0070:20A - opening strained; suggest "Hayate and company rehearse{lf}in the park for a change."
-- [ ] AYUM0070:C64/AYUM0070:C80 - translationese; suggest "And so, another day{lf}of practice begins."
-- [ ] AYUM0070:EBA - unnatural; suggest "What are we practicing today?"
-- [ ] AYUM0070:130A/AYUM0070:1326 - "start orthodox" unidiomatic; suggest "let's start with a staple…{lf}tongue twisters."
-- [ ] AYUM0070:2717/AYUM0070:273B - "no naming sense" literal; suggest "Pixie Pyre-Summons… you sure{lf}can't name things… pfft…"
-- [ ] AYUM0070:3392/AYUM0070:33B6 - inverted phrasing; suggest "Am I the only one who feels{lf}so empty inside?!"
-- [ ] AYUM0070:472D/AYUM0070:4755 - awkward; suggest "And to you, dull Hayata-kun,{lf}I hereby award 100 points!"
-- [ ] AYUM0070:55AE-5633 - inverted English cumbersome for a straight-man retort; suggest `But did that even count` / `as practice…?` / `That's what I'd like to know…`
-- [ ] AYUM0070:5F1D/5F33 - colon makes the festival read like a heading; suggest `Do give it your all at the{lf}Grand Stage Festival!`
-- [ ] AYUM0070:6B89/6BAD - possessive awkward across lines; suggest `It's… um… my little brother{lf}K-Kazuki's birthday soon!`
-- [ ] AYUM0070:7D9F - direct address gives the romantic choice more impact; suggest `Time with you, Nishizawa-san`
-- [ ] AYUM0070:85B8 - "Isn't it?" unnatural for そうですか？; suggest `Really?`
-- [ ] AYUM0070:8D1E - "Isn't it?" unnatural for そうですか？; suggest `Really?`
-- [ ] AYUM0070:868D-873C - topic-first construction awkward; suggest `I don't know many shops` / `that sell stuff boys like…` / `And it's kind of awkward` / `going in all by myself…`
-- [ ] AYUM0070:8DF3-8EA2 - same as 868D branch; suggest `I don't know many shops` / `that sell stuff boys like…` / `And it's kind of awkward` / `going in all by myself…`
-- [ ] AYUM0070:9AF7-9BA6 - same as 868D branch; suggest `I don't know many shops` / `that sell stuff boys like…` / `And it's kind of awkward` / `going in all by myself…`
-- [ ] AYUM0070:8AFD - "too blunt" awkward for money; suggest `Cash is a bit too real, huh?`
-- [ ] AYUM0070:9E31-9EA4 - "neighborhood and such" unnatural; suggest `I'd often see boys my age` / `in my neighborhood…` / `playing with their dads` / `and things like that…`
-- [ ] AYUM0071:74C/AYUM0071:774 - awkward construction; suggest "(…But if I'm showing it to{lf}Hayate-kun… but, but, but…!)"
-- [ ] AYUM0071:B78/AYUM0071:BA0 - "forcing myself into" suggests fit; suggest "(I don't want to try too hard{lf}to look grown-up, either…)"
-- [ ] AYUM0071:2697/AYUM0071:26BF - "poke at that part" literal; suggest "It's okay, Hayate-kun.{lf}I'll let that one slide…"
-- [ ] AYUM0071:3688/AYUM0071:36B0 - "a micro brief" awkward; suggest "a mannequin in tiny briefs{lf}stood tall and proud."
-- [ ] AYUM0071:3D82/AYUM0071:3DE7/AYUM0071:3E0D - comma splice/fragment; suggest "women's swimwear section." / "I can't relax. One wrong look{lf}and I'll get arrested…"
-- [ ] AYUM0071:4912/AYUM0071:4938, AYUM0071:55A6/AYUM0071:55CC - double negative; suggest "Every guy loves seeing his{lf}girlfriend in a swimsuit!"
-- [ ] AYUM0071:615F/AYUM0071:6175 - doubled intensifier; suggest "Nishizawa-san, it suits you{lf}so well…"
-- [ ] AYUM0071:6BEC/AYUM0071:6C14 - unnatural; suggest "W-well… um… I get embarrassed{lf}when you look at me that long…"
-- [ ] AYUM0071:70F5/AYUM0071:7117 - awkward; suggest "No, really, Nishizawa-san.{lf}In that swimsuit, you look…"
-- [ ] AYUM0071:725A/AYUM0071:7282 - incomplete comparative; suggest "Like… the more I look,{lf}the more my temperature rises…"
-- [ ] AYUM0071:7D15/AYUM0071:7D35 - dull joke; suggest "Or a romance manga where{lf}the couple gets nowhere…!"
-- [ ] AYUM0071:8408 - loses apology; suggest "Sorry I made you tag along."
-- [ ] AYUM0071:8705/AYUM0071:8729 - sounds translated; suggest "Wow… so this is how{lf}women shop…"
-- [ ] AYUM0071:94BE/AYUM0071:94E6 - "try-it-out corner" awkward; suggest "Oh! We can try it out{lf}over here!"
-- [ ] AYUM0071:9B0D - stiff; suggest "No fair! Why's it always me?"
-- [ ] AYUM0071:A0C5/AYUM0071:A0E7 - literal topic fragment; suggest "Do you happen to know{lf}which club Kazuki-kun likes…?"
-- [ ] AYUM0071:B194/AYUM0071:B1B0, AYUM0071:B553/AYUM0071:B575, AYUM0071:B92A/AYUM0071:B944 - "I suppose, after all" unnatural; suggest "A date…{lf}I guess." / "A moe event…{lf}I guess." / "Boring…{lf}I guess."
-- [ ] AYUM0071:C428 - too defiant; suggest "I went ahead and took it…"
-- [ ] AYUM0071:CFB9 - stiff; suggest "I'll be there to watch, too!"
-- [ ] AYUM0080:F0C/F2C - "It's true I got to meet you" too conversational for the theatrical lines; suggest `…Yet it was that very star…{lf}that brought me to you…`
-- [ ] AYUM0080:3194/31BA - "I'm a capable girl" stiff for Ayumu's inner voice; suggest `(And show Hayate-kun{lf}what I can do…)`
-- [ ] AYUM0080:35CA - "Instant memory" unnatural; suggest `Heh heh… It's a recall test.`
-- [ ] AYUM0080:4C01/4C23 - "Instant memory stuff" repeats awkward term; suggest `Well… I'm pretty good at{lf}quick recall and all that.`
-- [ ] AYUM0080:53B6/53DA - "Don't sweat the details" softens Miki's smug game-themed dismissal; suggest `Question it and you lose,{lf}Hayata-kun.`
-- [ ] AYUM0080:66B0/66C8 - consecutive "but… But" awkward, she addresses Hayate directly; suggest `when I heard you were in it,{lf}Hayate-kun…`
-- [ ] AYUM0080:6F5B/6F83 - third person while addressing Ayumu sounds unnatural; suggest `I want you to enjoy the play{lf}to the fullest, Nishizawa-san.`
-- [ ] AYUM0080:70AF-710A - repeated "But… but…" awkward; suggest `(…But that's only because…){lf}(…Hayate-kun is Romeo…){lf}[blank]`
-- [ ] AYUM0080:72BB/72E1 - restore reciprocal "too" and hesitation; suggest `I'd like to practice too,{lf}Nishizawa-san… just us two…`
-- [ ] AYUM0080:7757/777F - two participial phrases leave narration hanging; suggest `As quietly as he can,{lf}he melts into the night…`
-- [ ] AYUM0080:85EE/860E - "a bit more of a gentle step" cumbersome; suggest `…Try taking that step{lf}a little more gently…`
-- [ ] AYUM0080:8868 - "Huh-uh?" reads as a negative; suggest `Huh… Wait, what?!`
-- [ ] AYUM0080:891B/8943 - "Do it the way you feel" awkward, keep Ayumu's echo; suggest `…Take it slow. Just do{lf}what feels right to you.`
-- [ ] AYUM0080:89BB - echo of the above; suggest `…What feels… right to me…`
-- [ ] AYUM0080:977A - third person feels distant; suggest `…Thanks to you, Hayate-kun…`
-- [ ] AYUM0080:A0F4/A10C - direct address conveys the realization better; suggest `…Hayate-kun… you feel{lf}the same way I do…`
-- [ ] AYUM0080:A6F1/A713 - loses emphasis on their time together; suggest `Hayate and Ayumu quietly{lf}savored their time together.`
-- [ ] AYUM0090:306 - sung line sounds forced; suggest `Oh, what fun~ Tomorrow's the{lf}Grand Stage Festival~♪`
-- [ ] AYUM0090:818 - too literal, misses alarm; suggest `(Yikes… Dad looks scary.)`
-- [ ] AYUM0090:12D4/12FC - use "Sanzenin mansion" consistently; suggest `At the Sanzenin mansion,{lf}Hayate was getting ready.`
-- [ ] AYUM0090:14BA/14D0 - clunky; suggest `Time sure flew by… and yet{lf}it feels like it's been ages…`
-- [ ] AYUM0090:1B35 - "Take me and run away" too literal; suggest `…Run away… with me!!`
-- [ ] AYUM0090:2090 - "Take me and run away" too literal; suggest `Run away with me!!`
-- [ ] AYUM0090:221A - too commanding for polite Hayate; suggest `but please tell me why later!`
-- [ ] AYUM0090:26D8/AYUM0090:26FE/AYUM0090:275B/AYUM0090:2779 - inverted, hard to follow; suggest "I'm sure Dad's going to try{lf}to split me and Hayate-kun up…" / "He'll send assassins{lf}after us!!"
-- [ ] AYUM0090:3100/AYUM0090:311C - loses interrupted action, past tense; suggest "Hayate is about to touch{lf}the man's shoulder…"
-- [ ] AYUM0090:3A0D/AYUM0090:3A33 - stiff inversion; suggest "Hayate nervously looks{lf}over at the man."
-- [ ] AYUM0090:3B3F/AYUM0090:3B5D - bare "rot" blunt; suggest "…And… there's no mistaking it…{lf}…He's rotting…"
-- [ ] AYUM0090:3CD4/AYUM0090:3CF4 - "Such people" formal; suggest "No, no… come on…{lf}There's no such thing as…"
-- [ ] AYUM0090:3D60/AYUM0090:3D88/AYUM0090:3DBF - "leapt into Hayate's eyes" literal; suggest "But there, right before{lf}Hayate's eyes…" / "a horde of zombies."
-- [ ] AYUM0090:40AC/AYUM0090:40D4 - detached third person; suggest "…Um… Nishizawa-san…{lf}…where does your father work…?"
-- [ ] AYUM0090:53B1/AYUM0090:53D3/AYUM0090:543A - false start weakens; suggest "…Hayate-kun… I just wanted us{lf}to play Romeo and Juliet…" / "…That's all I wanted…"
-- [ ] AYUM0090:680E - sounds resigned; suggest "Let's make the festival a hit!"
-- [ ] AYUM0100:313/AYUM0100:33B - "show my face" implies shame; suggest "Sorry I couldn't make it{lf}to rehearsals, everyone…"
-- [ ] AYUM0100:37A/AYUM0100:3A2/AYUM0100:3CD/AYUM0100:3E3 - stiff pep talk; suggest "You've all practiced so hard…{lf}Today's your chance…" / "to show us everything{lf}you've got!"
-- [ ] AYUM0100:941/AYUM0100:95B - redundant, soft; suggest "Hey, Ayumu.{lf}Let me finish!!"
-- [ ] AYUM0100:F93/AYUM0100:FB7 - third-person address; suggest "…Hayate-kun, the way you said{lf}that tells me plenty."
-- [ ] AYUM0100:10ED/AYUM0100:1111 - sounds like travel update; suggest "Anyway, we made it to the{lf}festival in one piece…"
-- [ ] AYUM0100:1BB6/AYUM0100:1BDC - "not yet seated" too broad; suggest "Guests still outside the{lf}auditorium, please hurry in."
-- [ ] AYUM0100:1EF2/AYUM0100:1F16 - misreading across break; suggest "The festival curtain rises{lf}on Romeo and Juliet."
-- [ ] AYUM0100:20B5/20D7 - dangling modifier makes the tale sound born into the era; suggest `The tale of two lovers{lf}born into that age…`
-- [ ] AYUM0100:2F37/2F55 - awkwardly reordered; suggest `(…I'm… I'm in a play…{lf}with Hayate-kun…)`
-- [ ] AYUM0100:312C/3152 - inverted question sounds unnatural; suggest `And what of Nagi and company,{lf}watching Hayate onstage…?`
-- [ ] AYUM0100:32C7-332C - "Nagi finds out" loses the deliberate disclosure; suggest `…Hmm… This is usually when{lf}someone tells Nagi and…{lf}…all heck breaks loose, but…`
-- [ ] AYUM0100:3BC7/3BE1 - "it was" shifts tense; suggest `So smoothly it's{lf}almost scary…`
-- [ ] AYUM0100:3E0C/3E34 - "a page of youth" stiff; suggest `(A moment of my youth…{lf}a gift from God just for me…)`
-- [ ] AYUM0100:6933/6957 - generic "paper" loses wet washi; suggest `Wet washi paper appears{lf}and sticks to his face.`
-- [ ] AYUM0100:6BBE/6BE4 - keep the same term in the retort; suggest `W-wet washi paper… That's{lf}no joke, seriously…`
-- [ ] AYUM0100:7374/7390 - inverted narration unnatural; suggest `Hayate rushes over{lf}to help Ayumu.`
-- [ ] AYUM0100:7491/74B9 - "shard of the potted plant" implies the plant shattered; suggest `He trips over a piece of the{lf}broken flowerpot and stumbles.`
-- [ ] AYUM0100:84B3/AYUM0100:84CF - stiff for tender reunion; suggest "…And here we are…{lf}together once more."
-- [ ] AYUM0100:850A/AYUM0100:8524 - cumbersome; suggest "No matter…{lf}where we may be…"
-- [ ] AYUM0100:8F75/AYUM0100:8F9B - unidiomatic; suggest "(Using the play as an excuse{lf}to kiss him…)"
-- [ ] AYUM0100:AC2D/AYUM0100:AC51 - unfinished, drops stammer; suggest "A-anyway, I'll go see{lf}for myself at Hakuo Academy!!"
-- [ ] AYUM0100:D98F - unnatural; suggest "It's that guy from Dad's work!"
-- [ ] AYUM0100:DEF3/DF0F - "another hard day of guarding" sounds laborious; suggest "Back on guard duty!{lf}I'll give it my all today!"
-- [ ] AYUM0100:E79E/E80B - stiff; suggest "Ayumu never got a chance{lf}to talk to Hayate…" / "and the day of the festival{lf}came to a close."
-- [ ] AYUM0100:EC1F/EC43 - "skipped the festival" implies not attending; suggest "(…Milady didn't take part{lf}in the festival, so…)"
-- [ ] AYUM0100:F64D/F667 - "made a great memory" unidiomatic; suggest "(…The festival gave me{lf}some great memories, but…)"
-- [ ] AYUM0100:10040/1005A - "your help up to yesterday" mechanical; suggest "Thank you for all your help{lf}through yesterday's show."
-- [ ] AYUM0100:10C70/10C98 - "dally with" has romantic connotation; suggest "No time to stand around here{lf}humoring the Hamster."
-- [ ] AYUM0100:10CD7 - "Let's go home" softens Nagi; suggest "We're going home, Hayate."
-- [ ] AYUM0100:10EB8/10ED4 - clipped; suggest "…Um, Milady… when will you{lf}have time for 10 games?"
-- [ ] AYUM0100:1163A/1165E - closing narration awkward; suggest "Will fate let their paths{lf}cross again someday?"
-- [ ] BUTLERAS0:38F/3B7 - "everyone's proper consent" bureaucratic; suggest "Of course, I'd have to get{lf}everyone's permission first…"
-- [ ] BUTLERAS0:1B48 - trailing agreement ends with period; suggest "…Well… that's true, but…"
-- [ ] BUTLERAS0:1D35/1D5B - "ran desperately" sounds panicked; suggest "Milady, you gave it your all{lf}to cross that finish line."
-- [ ] BUTLERAS0:2137/2159 - "Your words are mysterious" suggests obscurity; suggest "…It's funny how your words{lf}make my worries melt away."
-- [ ] BUTLERAS0:22EC - (to 2308) "with all my strength" sounds physical; suggest `I'll do everything I can{lf}to help you, Milady!`
-- [ ] BUTLERAS1:41C - "this topic is OVER" stiff; suggest `Geez, we're DONE with this!!`
-- [ ] BUTLERAS1:D3A - (to D5E) third-person address unnatural; suggest `I-I see… So that's how you{lf}feel, Hayate-kun…`
-- [ ] BUTLERAS1:DB9 - (to DDF) formal, loses comic repetition; suggest `Th-that's enough of this!{lf}Let's just drop it already!`
-- [ ] BUTLERAS1:E9F - (to EC7) "mom" adds gender; suggest `It's about a puppy who sets{lf}off alone to find his parents.`
-- [ ] BUTLERAS1:2923 - softens 見損なったわ; suggest `…I thought better of you.`
-- [ ] BUTLERAS1:36F5 - (to 3789) quoted "try" less funny; suggest `shall I put that to the test?` / `What?{lf}A-a test…?`
-- [ ] BUTLERAS1:39BF - (to 39E5) clipped command loses mock-casual tone; suggest `Hayate-kun, how about a chat{lf}in the council room later?`
-- [ ] BUTLERAS2:1C2 - (to 1EA) third person awkward; suggest `I'd love to see you in{lf}Western clothes too, Isumi-san.`
-- [ ] BUTLERAS2:794 - (to 7AC) capital "So" after comma, distant third person; suggest `so I think it'd be perfect{lf}for you, Isumi-san.`
-- [ ] BUTLERAS2:18C6/18EE - "Practice looked so painful" obscures Hayate's concern; suggest "…Isumi-san, rehearsing after" / "exorcisms looked hard on you."
-- [ ] BUTLERAS2:1B8E - missing hesitation; suggest "The Grand Stage Festival…{lf}I'll do my best."
-- [ ] BUTLERAS2:1E0F/1E35 - "properly for me" sounds supervisory; suggest "…Please keep a close eye" / "on Nagi, won't you…"
-- [ ] BUTLERAS2:2144 - "Uh, huh…?" may read as agreement; suggest "H-huh…?"
-- [ ] BUTLERAS2:24F4 - "If that's so, then good" abrupt; suggest "…Oh… if you're sure…"
-- [ ] BUTLERAS2:2C8D/2CB5/2CEC - awkwardly literal; suggest "But actually putting them on…" / "Well, that was something I…" / "had no idea about."
-- [ ] BUTLERAS3:1541/2B91 - "Uh, huh?" may read as affirmative; suggest "H-huh?"
-- [ ] BUTLERAS3:1F6C/1F94 - tangled; suggest "Sure, I thought Isumi-san" / "made a fine Princess Kaguya…"
-- [ ] BUTLERAS3:2595 - softens Saku's warning; suggest "Don't ya forget it!"
-- [ ] BUTLERAS3:2BBE/2BDE - "Lukewarm reaction?" reads like annotation; suggest "Sakuya-san… A bit lukewarm?" / "Or downright cold?"
-- [ ] BUTLERAS4:87E/89E - "You and me, we match" sounds like outfits; suggest "We're a good match, I know it!{lf}You and me… We really are!!"
-- [ ] BUTLERAS4:C17/C35/C6C - tangled double negative, "not into" too casual for Hayate; suggest "Of course, it's not like{lf}I have no interest in…" / "…d-dating girls…"
-- [ ] BUTLERAS4:19D1/19ED - third person sounds detached; suggest "…I see… So that's{lf}your answer, Hayate-kun…"
-- [ ] BUTLERAS4:1A6B - "Uh, huh?" may read affirmative; suggest "H-huh?"
-- [ ] BUTLERAS4:34C9 - "Uh, huh?" may read affirmative; suggest "H-huh?"
-- [ ] BUTLERAS4:4EEB - "Uh, huh?" may read affirmative; suggest "H-huh?"
-- [ ] BUTLERAS4:21CD/21F5 - conflicting certainty; suggest "And as a council officer,{lf}I think she has some pull."
-- [ ] BUTLERAS4:25C7/25EB/2620/2648 - awkward comparison, drops acting context; suggest "When I act with Segawa-san…{lf}Well, with you, Nishizawa-san…" / "I feel more relaxed, I guess…{lf}…more at ease…"
-- [ ] BUTLERAS4:3E17 - "I'd say this is the one?" unnatural; suggest "Maybe this would do?"
-- [ ] BUTLERAS4:4732/4758/4787 - "precious people" stiff; suggest "Milady and…{lf}you, Nishizawa-san…" / "both mean so much to me."
-- [ ] BUTLERAS4:49EC/4A0E - mirror wording above; suggest "…Sanzenin-chan and I…{lf}We both mean so much to him…"
-- [ ] BUTLERAS4:4F83/4F9B - third person weakens confrontation; suggest "…Hayate-kun, I had no idea{lf}you were like that…!"
-- [ ] BUTLERAS5:987/9A7 - "someone like Maria-san" distant; suggest "after all that, Maria-san…{lf}when you're this sad…"
-- [ ] BUTLERAS5:CBA - (/CE2) "doing your own best" unidiomatic; suggest `For now, please concentrate{lf}on doing your best.`
-- [ ] BUTLERAS5:1049 - (/10AC) consecutive "but" clauses; suggest `what you meant…{lf}But your feelings, Hayate-kun…`
-- [ ] BUTLERAS5:16AA - (/16D2) "with a happy heart" too sentimental; suggest `to be happy about playing{lf}the heroine!`
-- [ ] BUTLERAS5:18F6 - (/191C) makes Maria the problem; suggest `And Maria-san, your age{lf}isn't a problem either.`
-- [ ] BUTLERAS5:2545 - "in spirit, I thought" stilted; suggest `I just meant you think{lf}like a teacher…`
-- [ ] BUTLERAS5:30E5 - (/310D) "suspicious" undersells innuendo; suggest `Depending on how you take it,{lf}that sounds a bit naughty…`
-- [ ] BUTLERAS5:314C - (/3172) repeated object sounds translated; suggest `But I understand how you{lf}feel, Hayate-kun.`
-- [ ] BUTLERQS0:1B0 - (/1D8) "I have a bad feeling if" awkward; suggest `If this keeps up, I think{lf}I'm in trouble…`
-- [ ] BUTLERQS0:A85 - (/AAB) "you were prince" incomplete; suggest `Hayate, say you're the prince{lf}and I'm not the heroine…`
-- [ ] BUTLERQS0:DDB - (/DF7) passive stiff; suggest `If Hinagiku-san asked me{lf}to be in the play…`
-- [ ] BUTLERQS0:F2C - (/F52) double negative weakens Nagi's boast; suggest `Hah! Once I get the hang of{lf}it, I'll improve in no time.`
-- [ ] BUTLERQS0:1A9D - (/1AC5) "do kendo all cool" unnatural; suggest `I can't make kendo look cool{lf}like Hinagiku does…`
-- [ ] BUTLERQS0:1AF8 - (/1B1E) passive stiff for Nagi; suggest `Even in the marathon, Hayate,{lf}you kept having to carry me…`
-- [ ] BUTLERQS1:212 - (/238) "fix Hinagiku-san's mood" awkward; suggest `I have to calm Hinagiku-san{lf}down fast…`
-- [ ] BUTLERQS1:269 - (/28D) "something irreversible" clinical; suggest `or it'll be too late{lf}to make things right…!!`
-- [ ] BUTLERQS1:62E/652 - stiff; suggest "Do I really have…{lf}no feminine charm?"
-- [ ] BUTLERQS1:6FD/725 - trailing name sounds like direct address; suggest "Hinagiku-san sounds calm…{lf}but she's absolutely furious."
-- [ ] BUTLERQS1:7DD - match the wording above; suggest "Speaking of feminine charm…"
-- [ ] BUTLERQS1:AC7/AE1 - "Would I suit the prince more?" awkward; suggest "Do I suit the prince's part{lf}better than Snow White's?"
-- [ ] BUTLERQS1:1338/135E - "mood needs fixing" mechanical; suggest "A-anyway, I've got to cheer{lf}Hinagiku-san up, fast!"
-- [ ] BUTLERQS1:2708/2761 - unnatural word order; suggest "Hayate-kun, do you talk{lf}to other girls…" / "the way you talk to me?"
-- [ ] BUTLERQS2:417/43D - lacks narrator's theatrical energy; suggest "Take over for Hayate{lf}and fire Isumi up again!"
-- [ ] BUTLERQS2:A92/AB4 - "slow tempo" clinical; suggest "(Isumi-san really does{lf}take her time talking.)"
-- [ ] BUTLERQS2:B9D/BBF - awkward; suggest "Why did you choose me…{lf}over Nagi… as the heroine?"
-- [ ] BUTLERQS2:1186/11A6 - third-person name unnatural; suggest "Hayate-sama… it's true{lf}that you're strong…"
-- [ ] BUTLERQS2:2073/209B - Isumi addresses him directly; suggest "Before you came, Hayate-sama,{lf}I was attacked several times…"
-- [ ] BUTLERQS2:2739 - "Toward Isumi-san, I'd…" sounds translated - How I'd feel about Isumi-san…
-- [ ] BUTLERQS3:445/BUTLERQS3:46D - tangled word order - Hayate Ayasaki! To win back{lf}Sakuya's trust…
-- [ ] BUTLERQS3:FC1/BUTLERQS3:FE7 - "better off more ladylike" is awkward - I wonder if Sakuya-san{lf}should act more ladylike…
-- [ ] BUTLERQS3:146A/BUTLERQS3:148C - "fix Sakuya-san's mood" unnatural - I need to cheer up{lf}Sakuya-san right now!
-- [ ] BUTLERQS3:1A1B/BUTLERQS3:1A3B - awkward role question - Does Sakuya-san make{lf}a good Princess Kaguya…?
-- [ ] BUTLERQS3:1CD2/BUTLERQS3:1CF6 - "a rare comedian's DVD" ambiguous - I got a DVD the other day{lf}of a comic ya hardly see~!
-- [ ] BUTLERQS4:295/BUTLERQS4:2B3 - "get Nishizawa-san's good mood back" stiff - I've got to cheer up{lf}Nishizawa-san somehow…!
-- [ ] BUTLERQS4:5B8/BUTLERQS4:5DE - "Hayate alone is unreliable" too categorical - I'm worried about Hayate{lf}on his own, so help him out!
-- [ ] BUTLERQS4:11E6/BUTLERQS4:120E - "not as three" unidiomatic - …This time… not all three{lf}of us… just… the two of us…
-- [ ] BUTLERQS4:17F8 - dangling comparison - …I've got so far to go…
-- [ ] BUTLERQS4:1AAC/BUTLERQS4:1AD4 - overly formal - What should I say{lf}to her right now…?
-- [ ] BUTLERQS4:230F - "what's your take?" detached - …Hayate-kun… what about you?
-- [ ] BUTLERQS4:25E2/BUTLERQS4:260A - word order obscures climax - could you give up your family…{lf}everything… for me?
-- [ ] BUTLERQS4:267E/BUTLERQS4:26A6 - "as Romeo and Juliet" suggests acting roles - If Nishizawa-san and I{lf}were like Romeo and Juliet…
-- [ ] BUTLERQS4:299F/BUTLERQS4:29C7 - "The mood says" calque - I get the feeling I'd better{lf}smooth things over, fast!
-- [ ] BUTLERQS4:2A63/BUTLERQS4:2A85 - third-person name in direct address - …Sorry, Hayate-kun, I…{lf}didn't think how you'd feel…
-- [ ] BUTLERQS4:3005/BUTLERQS4:3017 - "if it's" breaks the conditional - If it were your birthday{lf}instead, Hayate-kun…
-- [ ] BUTLERQS4:36BA/36D8 - "Would… I guess?" unnatural; suggest "…Think a boy would like{lf}some sports gear?"
-- [ ] BUTLERQS5:6AF/6EC/714 - "even if you say heroine" too literal; suggest "A heroine, you say…" / "But there are so many kinds" / "of heroines, aren't there~?"
-- [ ] BUTLERQS5:876/89E/8CF/8F3 - cumbersome opening; suggest "If you don't mind, could you" / "tell me a little more…" / "What makes you think I'd be" / "right for the heroine's role?"
-- [ ] BUTLERQS5:E08/E2E/E6D - inverted construction stiff, loses teasing; suggest "Oh my… You really do care" / "about me, Hayate-kun…" / "That's quite clear to me now."
-- [ ] BUTLERQS5:12B3/12DB - "at this rate" placement interrupts; suggest "At this rate, my ending flag" / "with Maria-san…"
-- [ ] BUTLERQS5:1800/1828 - missing article in "to be heroine"; suggest "Hayate-kun, do you want me" / "to play the heroine that much?"
-- [ ] BUTLERQS5:2996/29BE - "I meant not to think" stiff; suggest "And here I thought I'd put" / "it out of my mind…"
-- [ ] DEMO:21D/243/272 - comma after "Sunday" splits subject and verb; suggest "The hit manga from Weekly" / "Shonen Sunday is finally" / "getting its very own game!"
-- [ ] DEMO:11B3/11DB - inverted opening ceremonial for Nagi; suggest "Whisper your thoughts into" / "Hayate's head and take over!"
-- [ ] HINA0001:2B4/2D8 - literal, weakens insinuation; suggest "Is that festival rumor" / "part of the appeal too~?"
-- [ ] HINA0001:1445/HINA0001:146D - "Out of my league" risks a romantic reading - I can't hold a candle to{lf}Hina-chan~!
-- [ ] HINA0001:1CE4/HINA0001:1D0A - "An awakening kiss" unnatural - woken with a kiss from Hina{lf}in the role of the prince.
-- [ ] HINA0001:2DEA - "The same goes for me" stiff - Please go easy on me, too.
-- [ ] HINA0001:3BC9/HINA0001:3BF1 - loses Risa's theatrical approval - Such quick thinking! A true{lf}Student Council President!
-- [ ] HINA0001:48B2/HINA0001:48D6 - repetitive and passive - Now then… let's choose{lf}the festival play.
-- [ ] HINA0001:4BE8/HINA0001:4C0C - inverted construction buries the reveal - This will decide which{lf}class's play we perform!
-- [ ] HINA0001:5014 - "I'll draw a lot" ambiguous - Now… I'll draw the winner.
-- [ ] HINA0001:5DA3/HINA0001:5DCB - "do casting" awkward - Oh, right… I caught one,{lf}so I get to cast someone.
-- [ ] HINA0001:5ECC/HINA0001:5EF0 - inverted fourth-wall prompt - Whisper your thoughts{lf}into Hayate's head!
-- [ ] HINA0001:7C1C/HINA0001:7C44 - passive reads like a report - Hayate happens to catch sight{lf}of Hinagiku.
-- [ ] HINA0001:7E4A/HINA0001:7E60 - inverted congratulations - Congratulations on landing{lf}the role of the heroine!!
-- [ ] HINA0001:7F0D/HINA0001:7F33 - missing article - But you're the one who cast{lf}me as the heroine, Hayate-kun.
-- [ ] HINA0001:8043 - missing article - as the heroine…?
-- [ ] HINA0001:8D4C/HINA0001:8D74 - topic-first construction weakens setup - I can't wait to see your{lf}ladylike side, Hinagiku-san.
-- [ ] HINA0001:8F00/HINA0001:8F28 - "Like I said" sounds impatient - I mean… your ladylike side,{lf}Hinagiku-san…
-- [ ] HINA0001:92BC - "The prince role" stiff - You'd make a great prince
-- [ ] HINA0001:9BAA/HINA0001:9BCE - "Go ahead and go" repetitive - Well, Hayate, if you want to{lf}see it, go ahead.
-- [ ] HINA0001:9C0D/HINA0001:9C2B - third-person address, dangling "so" - Even if you're gone, Hayate,{lf}I'll still have Maria.
-- [ ] HINA0002:DB6/HINA0002:DD4 - literal stock phrase - Okay, everyone,{lf}let's make this a great show!
-- [ ] HINA0002:1599/HINA0002:15BB - "wants my life" unidiomatic - …No… my stepmother{lf}wants me dead…!!
-- [ ] HINA0002:186C - "with a fun feel" mechanical - Say it like you're having fun.
-- [ ] HINA0002:207B/HINA0002:20A1 - trailing "already, it feels like" awkward - It already feels like she's{lf}become Snow White herself.
-- [ ] HINA0002:27CF/HINA0002:27EF - comma splice - Miki and the others get bored{lf}in no time and head home.
-- [ ] HINA0002:34E7/HINA0002:350D - "your own prince" sounds possessive - Any scene, Hayate-kun.{lf}How would you play the prince?
-- [ ] HINA0002:358F - "The prince role" stiff - The part of the prince, right.
-- [ ] HINA0002:39D5 - "My destined one" literal - the one I'm meant to be with.
-- [ ] HINA0002:3EFA/HINA0002:3F20 - "winning sales smile" obscures childhood-job joke - I mastered my customer service{lf}smile when I was just a kid!!
-- [ ] HINA0002:4604 - same literal "destined" phrasing - we were meant to be.
-- [ ] HINA0002:53C7 - "I see your skill" stilted - Hayate-kun, you've got talent.
-- [ ] HINA0002:5406/HINA0002:542E - "please join practice" formal - If you're free, why not come{lf}to rehearsal tomorrow too?
-- [ ] HINA0002:5E5D/HINA0002:5E83 - "praised my acting so much" awkward - Hinagiku-san said I did{lf}such a great job acting…!
-- [ ] HINA0002:66CD/HINA0002:6706/HINA0002:672E - "That you're" fragment weakens delivery - But do you realize, Hayate…{lf}you're just a practice partner?{lf}Nobody cast you as the prince!
-- [ ] HINA0003:93D/HINA0003:965 - "joined school events" unidiomatic - I had to work part-time, so{lf}I missed every school event…
-- [ ] HINA0003:1FB9 - "came to play practice" awkward - Hayate arrives for rehearsal.
-- [ ] HINA0003:23FC/HINA0003:241A - cumbersome - it seems he can't perform{lf}at the Grand Stage Festival.
-- [ ] HINA0003:3360 - current EN reported over 30 letters (check passes; verify) - So lovely today, Hinagiku-san
-- [ ] HINA0003:4088 - "Gigolo lines" sounds translated - What are you, a gigolo?
-- [ ] HINA0003:49DF - "I just." ends abruptly; Hayate trails off - …You didn't answer, so I just…
-- [ ] HINA0003:507C/HINA0003:50A2 - "Which next scene" awkward prompt - So, which of these scenes{lf}came to Hayate's mind?
-- [ ] HINA0003:5126 - dangling modifier - Nursing Snow White
-- [ ] HINA0003:56D0 - "Faking it is plenty" unnatural - Pretending is enough, right?
-- [ ] HINA0003:576A - keep Hinagiku's echo of Hayate's wording - Pretending is enough!
-- [ ] HINA0003:57E4/HINA0003:580C - inverted "to Hinagiku-san" - (…What was I about to do{lf}to Hinagiku-san just now…?)
-- [ ] HINA0003:6063/HINA0003:6083 - "think of you as trouble" less romantic - You could never be{lf}a burden to me!!
-- [ ] HINA0003:73CE - "Yeah, right" can read sarcastic - …Uh-huh. I see.
-- [ ] HINA0004:17F1/HINA0004:1815 - "almost want to scream" understates - Yes, I can barely keep{lf}myself from screaming…
-- [ ] HINA0004:1921/HINA0004:1941 - third-person address to Hinagiku - Yes… With you here,{lf}Hinagiku-san, I can manage…
-- [ ] HINA0004:2553 - tag question needs "?": "we're all alone, aren't we?"
-- [ ] HINA0004:2D86/HINA0004:2DAE - missing determiner: "Suddenly, Hinagiku was holding{lf}Masamune, her wooden sword."
-- [ ] HINA0004:3589 - stiff: "Come to think of it, why…?"
-- [ ] HINA0004:4E8D/HINA0004:4EAB - redundant "that's it"/"done": "Phew… that's all my work{lf}done for today."
-- [ ] HINA0004:5199/HINA0004:51D8/HINA0004:51F4 - address Hayate directly: "…Hayate-kun, why do I always{lf}end up looking so uncool{lf}in front of you…?"
-- [ ] HINA0004:5496/HINA0004:54AC - sounds translated: "Wh-what are you…{lf}Don't be ridiculous!"
-- [ ] HINA0004:59BC/HINA0004:59E0 - awkward order: "Or so Hinagiku thought.{lf}Just a little."
-- [ ] HINA0005:1BB0/HINA0005:1BD6 - blunted reaction: "Wait, I'm already{lf}in the courtyard…"
-- [ ] HINA0005:1D36/HINA0005:1D5E - disconnected notes: "Hanabishi-san said to try the{lf}council room for Hinagiku-san!"
-- [ ] HINA0005:388E/HINA0005:38B6 - comma then ellipsis reads awkward; suggest "…I think I hear something…{lf}Must be my imagination."
-- [ ] HINA0005:45F6 - past tense clashes with present-tense narration; suggest "And there he finds…"
-- [ ] HINA0005:4D17 - "So, you were looking… why?" sounds unfinished; suggest "So… why'd you come find me?"
-- [ ] HINA0005:5191 - "Go on back ahead" is redundant; suggest "Go on ahead, Hayate-kun."
-- [ ] HINA0005:827B - "Go on back ahead" is redundant; suggest "Go on ahead, Hayate-kun."
-- [ ] HINA0005:571E/HINA0005:573C - tag "no?" stiff for Hayate; suggest "But you'll wear the costume{lf}for the show… won't you?"
-- [ ] HINA0005:5DD2 - "Your hand" sounds commanding; suggest "…Now… may I have your hand?"
-- [ ] HINA0005:6AE5 - "What a reliable prince" clinical; suggest "A prince I can count on!"
-- [ ] HINA0005:784F/HINA0005:7875 - "Dating Cinderella" implies a relationship; suggest "I might be on a date{lf}with Cinderella then…"
-- [ ] HINA0005:85B5 - sharpen fourth-wall joke after three identical choices; suggest "I had no choice!"
-- [ ] HINA0005:871A/HINA0005:8740 - "Harmless" weakens Hinagiku's pointed repeat; suggest "So you meant no harm by{lf}helping me change, did you?"
-- [ ] HINA0005:8AFC - unnatural word order; suggest "Within a kilometer? I'll go."
-- [ ] HINA0005:8DF6/HINA0005:8E1E - "Just me?" sounds like polling someone; suggest "…Did my mouth just move{lf}on its own? Am I imagining it?"
-- [ ] HINA0005:9204/HINA0005:922A - names awkwardly appended; suggest "Bit by bit, Hayate and{lf}Hinagiku are growing closer."
-- [ ] HINA0006:6BE - choice is 33 letters (limit 34, so it fits); optional shorter "Caught up in some danger…"
-- [ ] HINA0006:705 - choice is 33 letters (limit 34, so it fits); optional shorter "A side job on a tuna boat…"
-- [ ] HINA0006:EE5/HINA0006:F07 - "Mansion work or some reason like that" sounds translated; suggest "(He's probably just busy{lf}with work at the mansion.)"
-- [ ] HINA0006:1206/HINA0006:122E - inverted English weakens timing; suggest "And so Hinagiku wound up{lf}at the mansion after all."
-- [ ] HINA0006:3880 - "twin-tailed Milady" reads as literal tails and uses an address as description; suggest "The young lady in pigtails"
-- [ ] HINA0006:52B2/HINA0006:52D4 - "After being told that" too detached; suggest "(After a taunt like that,{lf}I can't back down!)"
-- [ ] HINA0006:65B7/HINA0006:65DD - "Battle Nagi at games" unnatural; suggest "I didn't come here to play{lf}games with Nagi, did I?"
-- [ ] HINA0006:741C/HINA0006:7440 - "In town" loses 商店街; suggest "I found a great shop in the{lf}shopping district recently~"
-- [ ] HINA0006:84EB/HINA0006:8513 - imperative "pray" too direct for Maria; suggest "Why not ask the Hakuo statue{lf}to grant you a wish…?"
-- [ ] HINA0008:13CB/HINA0008:13F3 - "Teach… a little of the work" sounds translated; suggest "Could you show Hinagiku-san{lf}how to do a few chores?"
-- [ ] HINA0008:1726/HINA0008:174E - "A mansion chore" awkward; suggest "Let me show you how we tend{lf}the trees here at the mansion."
-- [ ] HINA0008:1A81/HINA0008:1A9B - inverted comparison stiff; suggest "it's more my job{lf}than Maria-san's."
-- [ ] HINA0008:1C26/HINA0008:1C4A - passive narration blunts his speed; suggest "In a flash, Hayate trims{lf}the branches to match."
-- [ ] HINA0008:1FDD/HINA0008:201C/HINA0008:203E - "For Hayate-kun" dangles; suggest "(Time to show Hayate-kun…){lf}(just how capable I am…!!){lf}[blank]"
-- [ ] HINA0008:21AE - "How fast!" stiff; suggest "That was fast!"
-- [ ] HINA0008:2CE3/HINA0008:2D01 - "How annoying" softens her frustration; suggest "(…Ugh… It feels like I lost.{lf}I hate losing.)"
-- [ ] HINA0008:36C4/HINA0008:36E4 - "Is this much work, huh" unnatural; suggest "Phew… I had no idea tending{lf}trees was so much work."
-- [ ] HINA0008:375E/HINA0008:3786 - "Surprisingly a lot of work" awkward; suggest "Yes, it looks easy, but it{lf}takes longer than you'd think."
-- [ ] HINA0008:4555 - "Aren't you going to work?" reproachful for Hayate; suggest "Are you sure work can wait?"
-- [ ] HINA0008:4C2C/HINA0008:4C4A - "Th-that earlier" unnatural fragment; suggest "Oh, f-forget what I said{lf}just now…!"
-- [ ] HINA0008:4D27/HINA0008:4D4B - "You're free to go" sounds formal and repeats the prior command; suggest "Hayate-kun, you can go{lf}back to Nagi now…!!"
-- [ ] HINA0009:673/HINA0009:691 - "sigh he's heaving" cumbersome for Maria; suggest "…My, that was quite{lf}a wistful sigh…"
-- [ ] HINA0009:1516/HINA0009:153C - awkward order; suggest "That's a lot of outfit changes{lf}for one day, Hinagiku-san…"
-- [ ] HINA0009:1978 - "Change clothes myself too" redundant; suggest "Get changed too"
-- [ ] HINA0009:332A/HINA0009:3352 - unnatural word order; suggest "Well, let's get back to{lf}Nagi and Maria-san."
-- [ ] HINA0009:4572/HINA0009:458C - "Did nothing really happen" stiff; suggest "…Are you sure nothing{lf}happened~?"
-- [ ] HINA0011:11C1/HINA0011:11E9 - "For Hinagiku-san too" awkward addressing her; suggest "Yes…! Hinagiku-san, I'll{lf}give it my all for both of us!"
-- [ ] HINA0011:2665 - keep the verb repetition (with :2685): "I'm not sure I understand,{lf}but I understand!"
-- [ ] HINA0011:34A0 - "which way we face" is stiff (with :34C8): "I've lost my bearings,{lf}so I can't draw a map."
-- [ ] HINA0011:3F02 - deadpan narrator contradiction: "It did."
-- [ ] HINA0011:4A5A - dangling "these classic traps" (with :4A80/:4ABB): "…How many… of these{lf}classic traps… / …did they put in here…?"
-- [ ] HINA0011:7100 - "Yes, of course not" reads contradictory: "…Of course not."
-- [ ] HINA0012:994 - "too leisurely" unnatural for Hinagiku (with :9BC): "If we get hurt, do we have{lf}time to mess with herbs?"
-- [ ] HINA0012:1662 - awkward double intro (with :167C/:16B3/:16D1): "…Oh, one more thing about{lf}knight statues… / You know that old trick{lf}they always pull~?"
-- [ ] HINA0012:3579 - third-person phrasing sounds detached (with :359B): "I'm glad I came with you,{lf}Hayate-kun."
-- [ ] HINA0012:3646 - stiff possessive (with :366E): "Without you, Hinagiku-san,{lf}I couldn't have done it."
-- [ ] HINA0012:3709 - redundant "two of us together" (with :3731): "So it took both of us…{lf}is that it?"
-- [ ] HINA0012:38EC - "with money's power" unnatural (with :3925/:394B): "I'm sure the power of money…{lf}will convince him{lf}to join us…!"
-- [ ] HINA0012:4E44 - sharper indignation: "You're charging me?!"
-- [ ] HINA0012:5EAE - could read as objecting to bribery itself (with :5ED6): "Well, we only bribed him{lf}with 12 yen. Can't blame him."
-- [ ] HINA0012:6CEA - "puffs out its mouth" awkward (with :6D0C): "The dragon tilts its head back{lf}and puffs out its cheeks."
-- [ ] HINA0012:9491 - keep the flustered break in the name: "H-Hayate-kun…"
-- [ ] HINA0012:9D5A - match present-tense narration: "The tail is made of vinyl."
-- [ ] HINA0012:B9DD - more natural modesty: "I still have a long way to go…"
-- [ ] HINA0012:BCD4 - "and just then." dangles (with :BCFA): "Hinagiku was about to say{lf}something when suddenly…"
-- [ ] HINA0012:C804 - misplaced vocative (with :C82A): "…Hinagiku-san, is this…{lf}the little one you meant…?"
-- [ ] HINA0012:CD8E - dangling "Even if", vague comparison (with :CDA6/:CDDD/:CDFF): "I know it was for a puppy…{lf}but this tower's much taller / than Hakuo Academy's{lf}clock tower, you know…"
-- [ ] HINA0012:D98F - "And so, safely…" unnatural (with :D9C0/:D9E8): "And so… / Hinagiku and Hayate's ordeal…{lf}ended without further mishap."
-- [ ] HINA0013:DDC - "my destined one" literal: "You are the one fate chose…"
-- [ ] HINA0013:1320 - awkward romantic line (with :1340): "…I knew it. I can feel{lf}fate drawing us together."
-- [ ] HINA0013:1D5E - tag question needs "?" (with :1D7C): "Ahaha… The curtain came{lf}down, didn't it?"
-- [ ] HINA0013:2074 - dawning realization (with :2086): "…Huh? Wait, does that mean…" / [blank]
-- [ ] HINA0013:3C0D - missing "in" (with :3C35): "Inside, there are traps and{lf}monsters just like in an RPG…"
-- [ ] HINA0013:44C5 - awkward sequence (with :44ED): "They might have to shut it / down before it even opens."
-- [ ] HINA0013:4715 - mechanically literal (with :473B): "The other looked like a butler / …of indeterminate gender…"
-- [ ] HINA0013:4ACC - "cheap" may mean inexpensive: "It looks pretty cheap, too…"
-- [ ] HINA0013:4E4D - "attraction, so!!" unnatural (with :4E75): "That place is far too / dangerous!!"
-- [ ] HINA0013:523E - sharper deadpan reversal (with :525C): "…Or is it? / Hardly."
-- [ ] HINA0013:59FD - stiff concession: "Well, you've got a point."
-- [ ] HINA0013:5DD5 - translationese (with :5DFD): "I just did what anyone / would've done."
-- [ ] HINA0013:6985 - "Sigh" reads like a stage direction: "…Ah… so that's all it was."
-- [ ] HINA0013:6D18 - third person sounds detached (with :6D40): "That'll teach you a lesson, / won't it, Hayate-kun?"
-- [ ] ISUM0010:300 - front-loaded (with :326): "Yes, I'd love to share the / stage with Isumi-san sometime."
-- [ ] ISUM0010:AF6 - unidiomatic (with :B1E): "Since you came by / at just the right time…"
-- [ ] ISUM0010:15DF - "asking opinions" unnatural: "We just wanted your opinion!"
-- [ ] ISUM0010:447F/ISUM0010:449F - "the karuta" unnatural: "But that's it for{lf}our game of karuta."
-- [ ] ISUM0010:4F3B/ISUM0010:4F5D - "come up there" spatial: "Wh-why bring my name{lf}into this?!"
-- [ ] ISUM0010:5889/ISUM0010:58AB - stiff passive (speaker is Miki, not Nagi): "Hm! You put more thought{lf}into that than I expected."
-- [ ] ISUM0010:5AFE/ISUM0010:5B26 - sounds translated: "…We just decided it{lf}like that…?"
-- [ ] ISUM0010:5C74/ISUM0010:5C9A - weak defense (speaker is Miki): "A student's free time after{lf}school is sacred, I say!"
-- [ ] ISUM0010:74B2/ISUM0010:74D8 - class proposes, not final: "Hayate's class chose to{lf}propose Red Riding Hood."
-- [ ] ISUM0010:9643/ISUM0010:966B - inverted order: "Mantis aliens from dimension{lf}eight come for Earth's oil!"
-- [ ] ISUM0010:9ABB - drops the arrival: "And then who should show up…"
-- [ ] ISUM0010:A334/ISUM0010:A35A - fronted infinitive: "That was just an excuse to{lf}walk Isumi home, right…?"
-- [ ] ISUM0011:8F6 - "with this lottery" mechanical (with :91A): "We'll draw lots to see{lf}which play we'll put on."
-- [ ] ISUM0011:BDF - "draws a lot" ambiguous (with :BFB): "Looking solemn,{lf}Hinagiku draws a slip."
-- [ ] ISUM0011:DD3 - "It's matches!" unnatural: "Matches, Milady!"
-- [ ] ISUM0011:1D43 - "kick move" suggests an attack: "The ultimate in footwork!"
-- [ ] ISUM0011:2244 - "somewhere far" awkward: "In a flash, you're miles away!"
-- [ ] ISUM0011:30A9 - stiff "the Match Girl role" (with :30D1): "Isumi-san, you'd be perfect{lf}as the Little Match Girl."
-- [ ] ISUM0011:3CDC - "got the heroine role" unnatural (with :3D04): "You got the lead,{lf}so why the long face…?"
-- [ ] ISUM0011:40C5 - detached reassurance: "Take it at your own pace"
-- [ ] ISUM0011:424C - "No can do" too flippant for Hayate: "I'm afraid I have to work"
-- [ ] ISUM0011:47D3 - stress Nagi's reluctant repetition (with :47E9): "Only now and then!{lf}I'll come cheer now and then."
-- [ ] ISUM0020:2DC - "Don't you care" accusatory (with :2F8): "You'd like to see how{lf}Isumi-san's doing too, right?"
-- [ ] ISUM0020:1EDD - "in my hands" awkward, idiom repeats (with :1EFB): "Leave it to me!{lf}It's a cinch…"
-- [ ] ISUM0020:2388 - overly literal (with :23AA): "So, why don't you go ahead{lf}and take it all off…"
-- [ ] ISUM0020:2481 - third-person address: "In front of you, Hayate-sama…?"
-- [ ] ISUM0020:2588/ISUM0020:25AE - "do something about changing" is vague; suggested: "First, we need to figure out" / "how to get you changed!"
-- [ ] ISUM0020:2DF2/ISUM0020:327D/ISUM0020:34E1/ISUM0020:359B - "white juban" opaque to readers; suggested: "White underrobe" / "the white underrobe?" / "…take off her white underrobe…)" / "the underrobe's off limits…"
-- [ ] ISUM0020:373C/ISUM0020:3754 - awkward word order; suggested: "The skirt…" / "I'll put it on myself…"
-- [ ] ISUM0021:F23/ISUM0021:F4B - dangling modifier (matches sleeping outdoors); suggested: "If you're camping out… um…" / "they help you grill fish…"
-- [ ] ISUM0021:28F9/ISUM0021:2917 - punchline weakened; suggested: "Besides… what's this culprit" / "even guilty of…?"
-- [ ] ISUM0021:45C0/ISUM0021:45D6 - "classic hidden trick" vague; suggested: "…Wait… is this…" / "the old hidden message trick!?"
-- [ ] ISUM0021:5D5B/ISUM0021:5D7F/ISUM0021:5DAC/ISUM0021:5DC6 - front-loaded participle: "Have you seen a little girl{lf}dressed up as{lf}the Little Match Girl{lf}around here?"
-- [ ] ISUM0021:70AC/ISUM0021:70D4 - "even more so" translated: "All the more reason to stay{lf}with you, Isumi-san."
-- [ ] ISUM0021:78FF/ISUM0021:7921 - implies deliberate summoning: "The very land here tends to{lf}draw evil spirits."
-- [ ] ISUM0021:7F23/ISUM0021:7F4B - too casual for Isumi: "In numbers, they're dangerous…{lf}I'd best exorcise it…!"
-- [ ] ISUM0021:86BA/ISUM0021:86D8 - narrator sing-song: "It hangs limply{lf}from the ceiling."
-- [ ] ISUM0021:8B69/ISUM0021:8B91 - list ends abruptly: "…I'll just stay… play games,{lf}read manga, watch anime, nap…"
-- [ ] ISUM0030:BE8 - loses sheepishness: "I ended up back here…"
-- [ ] ISUM0030:1067 / ISUM0030:108D - "chat with Nagi happily" sounds translated; suggest "I'd love to walk to school{lf}chatting away with Nagi…"
-- [ ] ISUM0030:1285 - "I've arrived" loses the joke about Isumi's navigation; suggest "I'm here already…"
-- [ ] ISUM0030:12BA / ISUM0030:12D8 - "a fun chat" + isolated "though…" stiff; suggest "But I wanted to have a nice{lf}chat with Nagi…"
-- [ ] ISUM0030:25D0 / ISUM0030:25E4 - "overflow" unnatural; suggest "the bad bacteria will{lf}take over…!!"
-- [ ] ISUM0030:280D / ISUM0030:2868 - "germs" and repeated increase dilute Nagi's punchline; suggest "You distracted me, Hayate!{lf}Now I've got 100 more…{lf}bad bacteria to deal with!"
-- [ ] ISUM0030:386E - missing article; suggest "Others look nice in a kimono…"
-- [ ] ISUM0030:422F / ISUM0030:424D - quote the excuse; suggest "…"I don't remember"…{lf}won't cut it, will it?"
-- [ ] ISUM0030:5076 - reviewer measured 31 letters; suggest "You have such a lovely nape"
-- [ ] ISUM0030:551B / ISUM0030:5541 - "Why discuss" too formal; suggest "(I meant to cheer Isumi-san{lf}on… How'd we get to her nape?)"
-- [ ] ISUM0030:6ADC / ISUM0030:6B02 - "Why touch" detached; suggest "(I meant to cheer Isumi-san{lf}on… How'd we get to her skin?)"
-- [ ] ISUM0031:394 / ISUM0031:3E7 - "This nasty feeling" hangs after the comparison; suggest "…Is it just me, or do I{lf}have an even worse feeling…{lf}…than I did yesterday…?"
-- [ ] ISUM0031:8E0 - "What's his deal" too casual for Hayate; suggest "Who could he be…?"
-- [ ] ISUM0031:12E8 / ISUM0031:130C - "you made it easy" unidiomatic; suggest "You made exorcising that evil{lf}spirit look so easy!"
-- [ ] ISUM0031:1D22 - "nothing" sounds boastful for Isumi; suggest "I can manage… this much."
-- [ ] ISUM0031:1E67 - singular "shoulder" awkward; suggest "Slip an arm around her"
-- [ ] ISUM0031:2DF1 / ISUM0031:2E19 - keep the idiom; suggest "…No… My heart mustn't race…{lf}I'd be playing into its hands…"
-- [ ] ISUM0031:5372 - "slammed in her spiritual power" unnatural; suggest "Isumi blasted it with{lf}her spiritual power!"
-- [ ] ISUM0031:61DB / ISUM0031:61FF - awkward and tentative; suggest "Sh-shall we go back…{lf}and join the others…?"
-- [ ] ISUM0031:647D / ISUM0031:649F - keep Isumi's polite personal request; suggest "Please don't ever tell Nagi{lf}what happened here…"
-- [ ] ISUM0031:7F1D / ISUM0031:7F3B - "It's not anything interesting at all" stilted; suggest "Milady, we weren't discussing{lf}anything interesting."
-- [ ] ISUM0031:92B7 - third person address unnatural; suggest "Teach you… Hayate-sama?"
-- [ ] ISUM0031:9401 / ISUM0031:9464 - suspended construction awkward; suggest "…And Isumi-san, at this rate…{lf}with rehearsals and exorcisms…" / "you're bound to collapse…"
-- [ ] ISUM0032:46B - "Start right in on" too colloquial for Isumi; suggest "…Then… let me show you{lf}how to exorcise a spirit…"
-- [ ] ISUM0032:196F - "On this big schoolyard" unidiomatic; suggest "In this big schoolyard,{lf}like so…"
-- [ ] ISUM0032:1F64 / ISUM0032:1F8C - awkward; suggest "trying to summon a spirit{lf}instead of banishing it…"
-- [ ] ISUM0032:2045 - triple ellipsis vs punctuation ruling; suggest "…Huh?"
-- [ ] ISUM0032:4E41 / ISUM0032:4E67 - "making a face that says" sounds translated; suggest "Is it just me, or do you{lf}look really worried…?"
-- [ ] ISUM0032:53E5 - undersells the romantic double meaning; suggest "I only have eyes for Isumi-san"
-- [ ] ISUM0032:56D4 / ISUM0032:56F4 - "Then, exorcising" hangs; suggest "Then, as for exorcising{lf}low-level spirits…"
-- [ ] ISUM0032:5D7F / ISUM0032:5DA7 - "Having safely learned" stiff; suggest "Now that Isumi's taught him{lf}exorcism, Hayate's fired up!"
-- [ ] ISUM0040:A17 - "the meals" odd for breakfast; suggest "get breakfast ready…"
-- [ ] ISUM0040:DEC / ISUM0040:E14 - unnatural; suggest "School… so a uniform… Oh, but{lf}Isumi-san wears kimonos…"
-- [ ] ISUM0040:1D35 / ISUM0040:1D59 - "Unlike usual" awkward; suggest "He's all flustered and jittery{lf}for once…"
-- [ ] ISUM0040:1F14 - "I have doubts" bureaucratic for Nagi; suggest "Can I allow it as his master…?"
-- [ ] ISUM0040:24B4 / ISUM0040:250B - follows Japanese syntax; suggest "Why? Well…{lf}I thought I ought to wear{lf}a uniform to school…"
-- [ ] ISUM0040:2629 - "Kimono suits you"; suggest "Kimonos suit you, but"
-- [ ] ISUM0040:2948 - "the Isumi-san here" awkward; suggest "I'm Isumi-san, aren't I…"
-- [ ] ISUM0040:2E2D / ISUM0040:2E53 - weak comic timing; suggest "For now, the two of them{lf}just laughed it off."
-- [ ] ISUM0040:37EF - singular "a match"; suggest "Please buy some matches!"
-- [ ] ISUM0040:4058 / ISUM0040:4080 - "Match Girl atmosphere going" unnatural; suggest "It's like I'm looking at{lf}the real Match Girl…!"
-- [ ] ISUM0040:4137 / ISUM0040:415D - third person detached; suggest "N-no… Hayate-sama…{lf}you're much better than I am…"
-- [ ] ISUM0040:4218 / ISUM0040:4234 - "coach my acting for me" redundant; suggest "Oh… you'll give me{lf}acting lessons?"
-- [ ] ISUM0040:4EBF/ISUM0040:4EE5 - translated, weak outburst: "Isumi, you can't… you can't{lf}possibly mean that…"
-- [ ] ISUM0040:52EB/ISUM0040:5313 - awkward: "…I don't think you can{lf}pass this off as a joke…"
-- [ ] ISUM0040:594B/ISUM0040:5973 - unnatural "only one shining": "(I thought I shouldn't keep{lf}hogging the spotlight…)"
-- [ ] ISUM0040:6E62/ISUM0040:6E8A - exorcise lacks object: "(…Can Isumi-san even exorcise{lf}spirits in my body?)"
-- [ ] ISUM0040:7773/ISUM0040:7801 - weak deadpan setup: "…Yes. I'll try." / "You'll TRY!?"
-- [ ] ISUM0040:9067 - loses polite insistence: "…I owe you an a-apology…"
-- [ ] ISUM0040:A5EE/ISUM0040:A616 - third person stiff: "But if you hadn't been with{lf}me, Hayate-sama, none of this…"
-- [ ] ISUM0040:B30F/ISUM0040:B337 - awkward connective: "Now that Butler Tiger's Den{lf}is over, a quick reminder…"
-- [ ] ISUM0050:7A6 - (7A6/7CA/7F9/81B) awkward JP word order; suggested: Right, right… guys my age / hide things under the futon… / things they can't let / anyone see…
-- [ ] ISUM0050:9B4 - (9B4/9DA) "risky books" sounds dangerous; suggested: Right… hiding racy books / between serious ones.
-- [ ] ISUM0050:DA6 - (DA6/DDF/E07) "growing bigger" sounds physical; suggested: …Isumi-san's taking up… / …more and more room / in my heart… or so it feels…
-- [ ] ISUM0050:15CC - "Such lies…" too theatrical; suggested: You fibber…
-- [ ] ISUM0050:1637 - stiff narration; suggested: As they banter…
-- [ ] ISUM0050:18FB - (18FB/1923) passive blunts escalation; suggested: She even stuffs in… / the Three Sacred Treasures!
-- [ ] ISUM0050:4502 - (4502/451E) "deeper up" unnatural; suggested: Hayate and Isumi press on / up the sacred mountain.
-- [ ] ISUM0050:6934 / ISUM0050:695C, ISUM0050:69C1 / ISUM0050:69E1, ISUM0050:6E22 / ISUM0050:6E3E - "Carp waterfall-climb training" cumbersome; suggest "Swimming up falls like a carp{lf}boosts spiritual power, right?" / "…So I'll swim up the falls{lf}like a carp…!" / "Up the falls like a carp…{lf}a total success…!"
-- [ ] ISUM0050:70E7 / ISUM0050:7109 - "Of course it does" unclear referent; suggest "…Well… that figures…{lf}Of course it builds… stamina…"
-- [ ] ISUM0050:75E4 - "Dry you off nicely" unnatural; suggest "Let me dry you off properly."
-- [ ] ISUM0050:832A - loses the spontaneous romantic beat; suggest "They find themselves{lf}gazing at each other."
-- [ ] ISUM0050:9344 / ISUM0050:936C - "nosy" understates the meddling; suggest "Hayate and Isumi will face{lf}that meddling statue soon!!"
-- [ ] ISUM0060:203 / ISUM0060:229 - "reached festival day" awkward; suggest "At last, the day of the{lf}Grand Stage Festival arrived!"
-- [ ] ISUM0060:4F1 / ISUM0060:511 - "Handheld game in your hand" redundant; suggest "…Is that a game console{lf}you're holding…?"
-- [ ] ISUM0060:E91 / ISUM0060:EA5 - "audience seats" unnatural; suggest "Then I'll go on ahead{lf}and take my seat."
-- [ ] ISUM0060:1727 / ISUM0060:1749 / ISUM0060:1782 / ISUM0060:179E - "giant-monster" overspecific; suggest "Sadly, the statue man now{lf}likes those old standbys…{lf}movies where the heroes{lf}take on a giant foe…"
-- [ ] ISUM0060:3B9E - question mark makes elapsed time sound uncertain; suggested: It's only been five minutes!
-- [ ] ISUM0060:3E56 - (3E56/3E74) awkwardly disconnected; suggested: …Well… is there… / something odd onstage…?
-- [ ] ISUM0060:473E - (473E/4762) "exorcise them well" literal; suggested: (…I must exorcise them… / without anyone noticing…)
-- [ ] ISUM0060:5D1D - (5D1D/5D3B) catchphrase weakened; suggested: Naughty children, Heaven / may forgive you, but I won't!
-- [ ] ISUM0060:6067 - (6067/608F) awkward fragment; suggested: (…I must find a way… / to keep everyone safe…)
-- [ ] ISUM0060:6FF4 - (6FF4/7016) redundant "disease-germ", loofahs = sponges; suggested: A germ yokai that infects / only loofah plants appeared.
-- [ ] ISUM0060:7607 - "Wh-what to do." unnatural; suggested: Oh… d-dear.
-- [ ] ISUM0060:7E8B - (7E8B/7EB3) fingers given agency; suggested: He'd exorcised more than / he could count on his fingers.
-- [ ] ISUM0060:814F - (814F/8171) unnatural; suggested: …An evil spirit this big… / am I strong enough to win…?
-- [ ] ISUM0060:BA7D - (BA7D/BAA1) stiff punchline; suggested: …B-but I practiced those moves / in games! How could they fail?
-- [ ] ISUM0061:2C69 - (2C69/2C8F) tag question stiff; suggested: We couldn't have done it / without your power, Isumi-san!
-- [ ] ISUM0061:3243 - (3243/326B) "our victory together" redundant; suggested: …Isumi-san… we won… / together…!!
-- [ ] ISUM0061:4274 - (4274/4290) too commanding for Isumi; suggested: …Hayate-sama… would you / help me persuade it…?
-- [ ] ISUM0061:4573 - literal; suggested: Actually… this is so awkward.
-- [ ] ISUM0061:4C52 - (4C52/4C78/4CA9/4CC1) tense switch; suggested: But the evil spirit turns / its back on Hayate and Isumi… / and slowly / leaves the auditorium…
-- [ ] ISUM0061:59A0 - (59A0/59BA) lacks enthusiasm; suggested: When all else fails, / cast a spell!
-- [ ] ISUM0061:63A9 - (63A9/63C3) "by the spell" unnatural; suggested: The spell turned / the evil spirit to dust…
-- [ ] ISUM0061:6DCC - (6DCC/6E05/6E2B) redundant; suggested: With the Grand Stage Festival{lf}safely behind them, / life returned to normal / for Hayate and his friends.
-- [ ] ISUM0061:6F64 - generic for Nagi; suggested: Now THAT was a sight!
-- [ ] ISUM0061:8322 - (8322/834A) "still, even now" repetitive; suggested: …Say, Nagi… do you still… / like Hayate-sama?
-- [ ] ISUM0061:8873 - (8873/8899) implies their only story; suggested: And so, for Isumi and Hayate… / one story comes to an end.
-- [ ] MARI0010:12D8 - "Yes, I know it" stiff; suggest "Yes, I'm familiar with it."
-- [ ] MARI0010:1548/1570 - "More than that" sounds translated; suggest "I'd much rather see{lf}Milady take part…"
-- [ ] MARI0010:22D6/22FE - "gives any real ideas" unidiomatic; suggest "nobody's pitching any ideas,{lf}so we can't agree on a thing~"
-- [ ] MARI0010:25E8/260C - "Uuu" / "such hard stuff of me" unnatural; suggest "Aww, Miki-chan, that's{lf}too hard for me~!"
-- [ ] MARI0010:30AE - "Just this once" too strict; suggest "For a change."
-- [ ] MARI0010:37DE - ついに anticipation lost; suggest "At last, a duel, Hayata-kun!"
-- [ ] MARI0010:3EF5 - flat statement blunts punchline; suggest "(She hadn't even picked one?)"
-- [ ] MARI0010:425D - "Fine, whatever" too dismissive for Hayate; suggest "Well, all right, I suppose…"
-- [ ] MARI0010:4D2D - "My rotten luck's fault!" awkward; suggest "It's my rotten luck!"
-- [ ] MARI0010:5715 - "Hoeh~" reads untranslated; suggest "Whoa~"
-- [ ] MARI0010:69DF/6A16 - "my head draws the picture" unnatural; suggest "(Even as I think that…){lf}(I'm already picturing it!)"
-- [ ] MARI0010:7639 - "Let's go home" softens Nagi; suggest "We're going home!"
-- [ ] MARI0010:7C8D/7CB5 - "A little life, quietly living" repetitive; suggest "A tiny life quietly growing{lf}in a corner of the alley…"
-- [ ] MARI0010:7FEC/8004 - needs "about"; suggest "Back in class… what were{lf}you fantasizing about?"
-- [ ] MARI0010:8A14/8A34 - "Nothing past a peek of skin" awkward; suggest "J-just a glimpse of skin!{lf}That's all you get, got it?!"
-- [ ] MARI0010:91EA - "What a fright you got" stiff; suggest "Did I startle you that much?"
-- [ ] MARI0020:6B9 - loses tentative resignation; suggest "I guess it's hopeless…)"
-- [ ] MARI0020:D7C - "A miss" unnatural; suggest "Aww, no luck…"
-- [ ] MARI0020:15B1/15D9 - "After more than the roles" blurs joke; suggest "…I get the feeling they're{lf}not all here for the casting…"
-- [ ] MARI0020:4022/404A - Japanese word order; suggest "…What's Hayate so{lf}fired up about…?"
-- [ ] MARI0020:4EAC/4ED4 - third person while addressing him; suggest "Ayasaki-kun, I just hate the{lf}idea of you catching it!"
-- [ ] MARI0020:5987 - (5987/59AB) awkward word order; suggested: …How could I, of all people, / forget something so important…
-- [ ] MARI0020:6973 - (6973/699B) sounds translated; suggested: I'll take this 100,000 yen / to the police box myself!
-- [ ] MARI0020:69D0 - (69D0/69EE) money sounds happy; suggested: And when nobody claims it, / it's all mine! Lucky me!
-- [ ] MARI0020:8225 - (8225/824B) stilted infinitive; suggested: (He'll miss me that much / when we're apart…)
-- [ ] MARI0020:84DB - (84DB/8503) unnatural; suggested: Is there anything I should / keep in mind when acting?
-- [ ] MARI0020:8649 - (8649/8667) doubled hedge; suggested: Becoming the character… / That would be my advice…
-- [ ] MARI0020:8B22 - reads unfinished; suggested: Oh, I bet I know when.
-- [ ] MARI0020:8E57 - noun stacking; suggested: A happy princess, maybe?
-- [ ] MARI0020:8F00 - stiff; suggested: As family, I mean!
-- [ ] MARI0020:8F76 - same as 8E57, sharpen contrast; suggested: An unhappy maid, maybe?
-- [ ] MARI0020:9025 - "get by" vague; suggested: An excuse to get off the hook!
-- [ ] MARI0030:6C7 - (6C7/6E5) mixed persons; suggested: All right, I'll give it / my all again today…!
-- [ ] MARI0030:16E5 - (16E5/170B) unidiomatic; suggested: give it my all and put on / a rehearsal to remember!
-- [ ] MARI0030:1C30 - (1C30/1C56) unnatural theatre term; suggested: (Now I turn to the side / and pause for effect…)
-- [ ] MARI0030:3303 - Hayate's hesitant stammer lost; suggest "Uh, r-right… I see…"
-- [ ] MARI0030:4A5F/4A85 - "Hates losing down to her bones" literal; suggest "Honestly… Hinagiku's{lf}competitive to the core."
-- [ ] MARI0030:549E - "How unpleasant" too cold for Maria; suggest "…Oh, really now."
-- [ ] MARI0030:5719/5741 - fragment awkward for Klaus; suggest "Hayate Ayasaki is to appear{lf}in the festival play, I hear…"
-- [ ] MARI0030:69ED - detached "Tama…"; suggest "What do you think, Tama…?"
-- [ ] MARI0030:82AE/82D6 - dangling modifier; suggest "He's a boy, yet I don't see{lf}anything suspicious at all."
-- [ ] MARI0030:8444/846C - "Honestly, me…" unnatural; suggest "Sigh… What on earth{lf}am I thinking…?"
-- [ ] MARI0031:319/33F - awkward question; suggest "What's all the yelling about?{lf}And those exclamation marks?"
-- [ ] MARI0031:68E - "What, let's see…" awkward; suggest "Oh, fine. Let's see…"
-- [ ] MARI0031:995/10C6/136C/1A75/3F5C - repeated ellipses, use a single one; suggest "…Listen." / "…Oh?" / "…Ah!!" / "…Huh?" / "…Huh?"
-- [ ] MARI0031:1473 - "My, careful" unnatural; suggest "Oh my, careful there!"
-- [ ] MARI0031:1918 - "That was bad" wooden; suggest "You know better than that!"
-- [ ] MARI0031:30B9/30DF/311C - first-time revelation stated twice; suggest "Wow… A trading card" / "that actually shines…" / "I've never seen one before!"
-- [ ] MARI0031:3FC3/3FE9/4024 - weak mock-dramatic delivery; suggest "Now, water guaranteed" / "to stain designer clothes" / "bears down on Maria…!"
-- [ ] MARI0031:4C2E/4C54 - stammer and urgency lost; suggest "O-oh no! She's completely" / "confused!"
-- [ ] MARI0031:5ABA/5ADA - "Some neighborhood man" unnatural; suggest "some guy from the neighborhood" / "sprinkling the street…?"
-- [ ] MARI0031:6475/649D - assumption turned into certainty; suggest "We're rehearsing, so we" / "should have towels handy."
-- [ ] MARI0031:6746/676A - drops "or more"; suggest "Or did you take three minutes" / "or more to advance the text…?"
-- [ ] MARI0031:6F8F - "a towel or so" unidiomatic; suggested: Do you have a towel, perhaps?
-- [ ] MARI0031:70D3 - statement softens the tease; suggested: Aren't you a bit too excited?
-- [ ] MARI0031:71C8 - (71C8/71E6) mechanical, weakens joke; suggested: But surely a little / fan service wouldn't hurt…
-- [ ] MARI0031:7A65 - (7A65/7A89) loses shoulders detail; suggested: Hayate slipped his jacket / over Maria's shoulders.
-- [ ] MARI0040:1218 - (1218/123E) invitation became an assumption; suggested: Mm. It's nice out. Let's ask{lf}Isumi to eat outside with us.
-- [ ] MARI0040:261C - (261C/2655/267D) stiff, weakens Nagi's bossiness; suggested: Fine. Only one thing to do.{lf}We're going home for the day!
-- [ ] MARI0040:2793 - reviewer counts 34 letters (choice limit is 34x1, so it fits); suggested: And get cafeteria takeout
-- [ ] MARI0040:281B - reviewer counts 32 letters (fits 34x1); suggested: And fetch it from the mansion
-- [ ] MARI0040:5390 - (5390/53A6) loses "unusually"; suggested: Yeah, you hardly ever see her{lf}that flustered.
-- [ ] MARI0040:5CE8 - double ellipsis against the punctuation ruling; suggested "Ah…"
-- [ ] MARI0040:61AD - "the stage" reads as the physical stage; suggested "Hayate-kun, about the play…"
-- [ ] MARI0040:676B - "a weak Hinagiku" sounds stiff; suggested "don't want to see you so{lf}weak, Hinagiku. That's all." (676B/678D)
-- [ ] MARI0040:6ACB - unnatural phrasing; suggested "Since when did we have such{lf}a cutie at our school…?!" (6ACB/6AE9)
-- [ ] MARI0040:6C53 - "standing out terribly" awkward; suggested "(Oh dear… I really do stand{lf}out like a sore thumb…)" (6C53/6C79)
-- [ ] MARI0040:70AC - asks whether the student knows where Nagi is, keep Maria's formality; suggested "Might you know where she is?"
-- [ ] MARI0040:762B - normalize doubled ellipses; suggested "…So what's with that?{lf}…Cosplay?" (762B/7649)
-- [ ] MARI0041:F07 - "*Thud.*" implies impact, decorative asterisks; suggested "Slump!"
-- [ ] MARI0041:1519 - choice is 32 letters; suggested "It has to be you, Milady…"
-- [ ] MARI0041:19D0 - "image-wise" literal; suggested "W-well… I think she'd fit{lf}the part perfectly…" (19D0/19F4)
-- [ ] MARI0041:1D77 - normalize the doubled ellipsis in 1D99; suggested "U-um, you don't have to{lf}look so grossed out…" (1D77/1D99)
-- [ ] MARI0041:2098 - too formal for Izumi; suggested "Count me in too~!"
-- [ ] MARI0041:2AA7 - normalize ellipsis, emphatic ending; suggested "Hmmm…!"
-- [ ] MARI0041:34C8 - "Wai…" looks like a typo; suggested "Wait…"
-- [ ] MARI0041:5228/MARI0041:524A/MARI0041:5281/MARI0041:52A5 - repeated "chance" and dangling "isn't it" read awkwardly; suggest "(Could it be… Has God{lf}given me…)" / "(…a second chance…?){lf}[blank]"
-- [ ] MARI0041:5337/MARI0041:535D - "Then I could" turns her hopeful question into an assertion; suggest "(Could I finally put that{lf}shameful dark past behind me?)"
-- [ ] MARI0041:5DD9 - "works double" sounds unnatural; suggest "If Maria-san does double duty!"
-- [ ] MARI0042:2EBB/MARI0042:2EDF - "was safely found" is literal for 無事に; suggest "And so, the search for a{lf}stand-in Mermaid was over…"
-- [ ] MARI0042:3120/MARI0042:3142 - "rejoiced" loses 歓喜に震え; suggest "A mysterious voice quivered{lf}with joy in the schoolyard…"
-- [ ] MARI0042:4BA4/MARI0042:4BCA - "the mansion work" sounds unnatural; suggest "we'll have even less time{lf}for our household duties."
-- [ ] MARI0042:56FA/MARI0042:571E - "this air, bursting with anxiety" is literal; suggest "Wh-why is the air so thick{lf}with dread in here…?"
-- [ ] MARI0042:5EA3/MARI0042:5EC5 - cumbersome dangling relative clause; suggest "Hayate happened to glance{lf}out the window…"
-- [ ] MARI0042:63B1 - "Wait, surely not" loses the playful self-correction of なーんて; suggest "Just kidding! As if…"
-- [ ] MARI0042:73E1/MARI0042:7407 - "Today as it was" sounds awkward; suggest "Maria-san, you were wonderful{lf}at rehearsal today!"
-- [ ] MARI0042:92DB/MARI0042:9303 - "Staying calm in this" is unnatural; suggest "(How am I supposed to stay{lf}calm like this…?)"
-- [ ] MARI0042:9EA9/MARI0042:9ECB - "Pointless things" sounds dismissive; suggest "It's like I've stopped{lf}overthinking things…"
-- [ ] MARI0042:9FA8 - singular "shoulder" unnatural; suggest "Put an arm round her shoulders"
-- [ ] MARI0050:6C9/MARI0050:6EF - drops the sense of continuing her game; suggest "Hayate, I'll be over there{lf}getting back to my adventure…"
-- [ ] MARI0050:1558/MARI0050:157E - "such a fresh look" sounds like fashion commentary; suggest "N-no, um, you look so{lf}different in gym clothes…"
-- [ ] MARI0050:23A0 - "From after that line" is awkward; suggest "…Pick it up from there."
-- [ ] MARI0050:280A - "If only you're willing" sounds wistful; suggest "Yes, if you'd like to…"
-- [ ] MARI0050:3056/MARI0050:3078 - dangling "like this" reads awkwardly; suggest "You say, \"Let's go,\" but…{lf}with your arms around me…"
-- [ ] MARI0050:3B46 - punctuation order should be !? per glossary; suggest "An ending, just like that!?"
-- [ ] MARI0050:5A51/MARI0050:5A79 - "Gave me the feel of it" is stiff; suggest "I thought I got the hang of{lf}it at rehearsal yesterday…"
-- [ ] MARI0050:5EE8/MARI0050:5F0E - "More perfect than anyone" unnatural; suggest "And you're already better{lf}than anyone else!"
-- [ ] MARI0050:60AB - "Even everyone else" is clumsy; suggest "And everyone else…"
-- [ ] MARI0050:62B2/MARI0050:62E5/MARI0050:6307 - "Kind of pause" is cumbersome; suggest "Wh-what was with that…{lf}\"Oh, you were here?\" pause{lf}just now…?"
-- [ ] MARI0050:72DD - Nagi's flustered stammer lost: "Y-yes, very well."
-- [ ] MARI0050:7D2E/7D56/7D8B/7DB1 - narrator deadpan weak: "Hayate's service as a butler{lf}was beyond reproach…{lf}It irked Nagi, but what{lf}could she complain about?"
-- [ ] MARI0050:83CC/83F4 - "Advice for me too" sounds translated: "Maria-san, could you give{lf}me some advice too…!"
-- [ ] MARI0050:9C28/9C50 - "made it through a pinch" unidiomatic: "And once again, Hayate{lf}wriggled out of trouble."
-- [ ] MARI0060:1802/1828 - Nagi needs bossiness: "Well? Out with it!{lf}Is something wrong?"
-- [ ] MARI0060:1AB5/1AD9 - unnatural: "…Don't tell me you've{lf}forgotten our time together…?"
-- [ ] MARI0060:22AF/22D7, 2D4E/2D76 - "Or … either" redundant: "(Or how I got shoved into{lf}the abyss right afterward…)"
-- [ ] MARI0060:297C/29A0 - mechanical: "It was a proper ballroom{lf}dance, and you danced with me!"
-- [ ] MARI0060:2ED1/2EF1 - lost rueful tone: "Boy, that was{lf}quite an ordeal, wasn't it?"
-- [ ] MARI0060:3992/39B2 - "danced a ballroom dance" repetitive: "We did some ballroom dancing{lf}together, Milady. Remember?"
-- [ ] MARI0060:3BB7 - awkward written stutter "Ph-phew": "(Wh-what a relief…)"
-- [ ] MARI0060:44CB/4534/455A - "tasting the fear of defeat" too literal: "So… how can I put this?" / "For the first time in my life,{lf}I'm afraid I might fail…"
-- [ ] MARI0060:4638/4660 - "elite fast track" sounds corporate: "(Spoken like someone who's{lf}had a clear path to the top…)"
-- [ ] MARI0070:4F2 - "Can you hear me?" shifts meaning to hearing: "It's me! Do you recognize me?"
-- [ ] MARI0070:22B3/22D7 - "go off playing" awkward: "How could I go off and play{lf}with my family sick in bed?"
-- [ ] MARI0070:2ABD/2ADF - passive softens Nagi: "I'll stop this carnival for{lf}two at all costs!!"
-- [ ] MARI0070:4EBD/4EE3 - "Got you blown away" ambiguous: "But that sank you last time!{lf}Are you sure it'll work?"
-- [ ] MARI0071:37D - drops shared reference to 例の: "Today we'll finally try that…"
-- [ ] MARI0071:D6A - plain "What?" loses drawn-out delivery: "Whaaat?!"
-- [ ] MARI0071:1F8F/1FA5 - identical wording undersells second beat: "Thank goodness…{lf}Oh, thank goodness…!"
-- [ ] MARI0071:2F8F/2FB5 - cumbersome punchline: "Hayate never realized{lf}he had the option to say no."
-- [ ] MARI0071:3B0F - may sound sarcastic: "Wow, you really surprised me!"
-- [ ] MARI0071:4EDF - leading lone question mark awkward: "Hm? What is it?"
-- [ ] MARI0071:5475/5497 - "a normal kind of happy" unnatural, "okay?" defensive: "would make anyone happy.{lf}That's all I meant, really!"
-- [ ] MARI0071:5515/5537 - "Totally!" too casual for Hayate: "Oh, y-yes, of course!{lf}I understand! I do!"
-- [ ] MARI0071:5838/585E - "keep at the game order" awkward: "she said she'd go finish{lf}ordering games in her room…"
-- [ ] MARI0071:58C9 - incomplete without object: "and I haven't seen her since."
-- [ ] MARI0071:5FDF - "You hopeless guy" sounds translated: "Heh. You're hopeless."
-- [ ] MARI0071:6BB7/6BDF, 6E40/6E68, 711C/7144 - comma splice and stiff "Now, next is…" (keep repetition for the running gag): "I see. I'll go with this one.{lf}Now, what's next…"
-- [ ] MARI0072:1215/1252/126A - awkward split after "you know?": "Hey, Debt Butler, ya know{lf}what kinda guy{lf}Maria-san goes for?"
-- [ ] MARI0072:2D5F - "called" suggests a phone call: "So I thought I'd check on you."
-- [ ] MARI0072:2ED8 - unidiomatic: "You don't look fine to me."
-- [ ] MARI0072:4664/468C - "Even on a stand, the ceiling's so high" awkward: "Even on a stool, I can't{lf}reach the ceiling… Hup!"
-- [ ] MARI0072:49B8/49DE - "half an hour" adds precision for 数十分: "After wrestling with the{lf}giant chandelier for ages…"
-- [ ] MARI0072:6671 - comma before ellipsis looks accidental: "Stop… Ah…"
-- [ ] MARI0072:8495 - "But not the reverse" mechanical: "It only works one way… Ha ha."
-- [ ] MARI0072:8D0C/8D34 - "being wiped" clinical: "Well, I can hardly feel{lf}the towel on my back…"
-- [ ] MARI0072:8F14/8F38 - capitalized "THAT" too emphatic for Maria: "(He needn't be quite so{lf}shy about it…)"
-- [ ] MARI0072:9B09/9B2D - "I think, ah" translated and repeats next line: "Oh, Maria-san really is{lf}just a normal girl after all."
-- [ ] MARI0072:B3DB/MARI0072:B3FD - "all along" reads retrospective, not persistent thoughts; suggest "can't seem to stop{lf}thinking about Hayate-kun…"
-- [ ] MARI0080:3DE/MARI0080:404 - doubled "but" across the next box weakens timing; suggest "…It sounds nothing like{lf}preparations…"
-- [ ] MARI0080:C75/MARI0080:C9D - "The ideal helper for us" sounds translated; suggest "We've found the perfect{lf}person to help us!"
-- [ ] MARI0080:1597 - "Who are you explaining to?" sounds incomplete; suggest "Who are you talking to?"
-- [ ] MARI0080:225A - "mystery blue tarp" awkward, drops stage location; suggest "Hayate spots a strange blue{lf}tarp in a corner of the stage."
-- [ ] MARI0080:3381/MARI0080:33A9 - "wipe away that incident" unnatural; suggest "(…No… I wanted to put{lf}that whole ordeal behind me…)"
-- [ ] MARI0080:4B5D - "Like I said" too brusque for Maria; suggest "…What I'm trying to say…!!"
-- [ ] MARI0080:5A72/MARI0080:5A8C - "now that" leaves a dangling clause before the full stop; suggest "Okay then~, the set's{lf}all ready~."
-- [ ] MARI0080:6E72/MARI0080:6E98 - "keeps" and "again and again" redundant; suggest "Maria keeps a wary eye{lf}on Makimura."
-- [ ] MARI0080:790F/MARI0080:794A/MARI0080:7962 - "accident coverage" then "insurance" sounds repetitive; suggest "and we'll pay for any damage!{lf}I even took out{lf}insurance!"
-- [ ] MARI0080:7E00 - "No explosion punchline?" clipped; suggest "The punchline isn't 'Boom!'?"
-- [ ] MARI0080:81EA/MARI0080:820C - "every cute moment of you" unidiomatic; suggest "I'll get you looking your{lf}cutest, Mari-pon~!"
-- [ ] MARI0080:C35C - "that's a weird spot" loses the physical action; suggest "No… don't bump me there…!"
-- [ ] MARI0080:C714 - "I'll rescue you right…" sounds unnaturally truncated; suggest "I'll save you right n…!!"
-- [ ] MARI0081:23CC - "quietly getting into the role" understates the narrator's amusement; suggest "Turns out Hayate's really{lf}getting into it, too."
-- [ ] MARI0081:353C/MARI0081:355E - "Well" obscures his negative answer; suggest "No… I spotted something{lf}that looked like it, but…"
-- [ ] MARI0081:462F - "Naive… so naive!" stiff as a combat taunt; suggest "Heh heh… Too easy! Too easy!"
-- [ ] MARI0081:498C - keep consistent with the earlier taunt; suggest "Too easy!"
-- [ ] MARI0081:533B - supplying "save me" weakens the unfinished sleep-talk; suggest "…I know he'll… he'll…"
-- [ ] MARI0081:65FC/MARI0081:661C - past tense breaks the present-tense action narration; suggest "Hayate hits Deka-Eight with{lf}the Crotch Buzzer!"
-- [ ] MARI0081:6847/MARI0081:686B - "Good kids out there" sounds translated; suggest "…H-hey, kids…{lf}…don't try this… at home…"
-- [ ] MARI0081:6DDA/MARI0081:6DF2 - "plain as day" dilutes the smell exaggeration; suggest "This guy just plain{lf}reeks of death!"
-- [ ] MARI0081:7D2F/MARI0081:7D4F - "right down to the brain" anatomically awkward; suggest "The pain's so bad even{lf}my brain's gone numb!"
-- [ ] MARI0081:8288/MARI0081:82A8 - "with it any stronger" awkward; suggest "…What do you plan to do{lf}once it's even stronger…?"
-- [ ] MARI0081:95B2 - third person makes Shiori's accusation less immediate; suggest "All your fault, Ayasaki-kun…"
-- [ ] MARI0081:9B25 - "destiny" adds romantic fatalism; suggest "It's mandatory, right?"
-- [ ] MARI0081:9BCD/MARI0081:9BF3 - "leans to Maria" unidiomatic; suggest "Hayate holds the antidote in{lf}his mouth and leans closer."
-- [ ] MARI0081:A0FC/MARI0081:A122 - loses the nervous stammer; suggest "(No… but… n-now that I've{lf}come this far…)"
-- [ ] MARI0081:B070/MARI0081:B0A5/MARI0081:B0C9 - "this deeply unsatisfied feeling of mine" stiff; suggest "(…What is this feeling…?) / (Why do I feel so utterly{lf}cheated…?)"
-- [ ] MARI0081:DD10/MARI0081:DD28 - repeated vocative "Maria-san" unnatural; suggest "For you, Maria-san…{lf}and for your memories…"
-- [ ] MARI0090:316/MARI0090:338 - "Held every eye in awe" awkward; suggest "was a triumph. The audience{lf}couldn't look away."
-- [ ] MARI0090:4D0/MARI0090:4F4 - "Safely out of the hospital" ominous, tense shift; suggest "Hinagiku, out of the hospital,{lf}watched from the audience."
-- [ ] MARI0090:E04/MARI0090:E2C - dangling "my eyes caught"; suggest "Blind to the truth, I saw{lf}only what was before me…"
-- [ ] MARI0090:13F9/MARI0090:1421 - "A girl rises in Hayate's mind" too literal; suggest "At those words, Hayate{lf}pictures a certain girl."
-- [ ] MARI0090:1647 - "The Sanzenin" needs plural or household noun; suggest "a home with the Sanzenins…)"
-- [ ] MARI0090:188A/MARI0090:18C7/MARI0090:18EB - "both precious" syntax awkward; suggest "…You mean a great deal to me…{lf}and so, of course…{lf}does the princess."
-- [ ] MARI0090:1BE5 - "The script line" mechanical; suggest "(…Oh, that's in the script.)"
-- [ ] MARI0090:1CAB - "What a mixed feeling" unidiomatic; suggest "(…I don't know how to feel.)"
-- [ ] MARI0090:1DEA/MARI0090:1E12 - "Giving … as a present" redundant; suggest "(Giving Maria-san a memory{lf}she'll treasure…)"
-- [ ] MARI0090:2533/MARI0090:254D - trailing "maybe, but" indecisive for Nagi; suggest "…Well, you're still no match{lf}for me, of course…"
-- [ ] MARI0090:4377 - "That figure from behind" reads like a stage direction; suggest "I know that silhouette…"
-- [ ] MARI0090:4BA6/MARI0090:4BBA - "Maybe it was even more" unclear referent; suggest "…Actually…{lf}perhaps I gained even more…"
-- [ ] MARI0090:5329/MARI0090:533D/MARI0090:5376/MARI0090:5396 - reversal clumsy; suggest "At what sounded almost{lf}like a confession of love…{lf}the two grew much closer…{lf}Or so you'd think."
-- [ ] MARI0090:56C7/MARI0090:56E3 - "Skips a beat a little" unidiomatic; suggest "(but now I just feel{lf}a little flutter…)"
-- [ ] MARI0090:6000/MARI0090:60D7 - awkward inversion, tense shift; suggest "There in the corner stands{lf}the Hakuo statue."
-- [ ] MARI0090:634A/MARI0090:6372 - "since a long, long time ago" sounds translated; suggest "Yes. Apparently, it's been{lf}here for a very long time."
-- [ ] MARI0090:68FA/MARI0090:691A - "FLASH! and glows" awkward; suggest "Then the statue lights up{lf}with a blinding FLASH!"
-- [ ] MARI0090:6CCF - past tense breaks present-tense narration; suggest "The Hakuo statue speaks."
-- [ ] MARI0090:79E3/MARI0090:7A0B/MARI0090:7A4A - "Just, her partner being…" cumbersome; suggest "…Only one thing bugged me.{lf}Your partner was that{lf}beansprout instead of me…"
-- [ ] MARI0090:8973 - "Of course it'd be that" unnatural; suggest "I suppose I should've known…"
-- [ ] MARI0090:993A/MARI0090:9950 - object of "chat with" unclear; suggest "I could chat with it{lf}when I have time to spare."
-- [ ] NAGI0001:C98/NAGI0001:CBE - "heavy abridgment" too academic; suggest "…You left quite a bit out,{lf}but that's the gist, yes."
-- [ ] NAGI0001:12B5/NAGI0001:130C - "of course" makes Nagi too certain; suggest "(At the very end…{lf}a k-kiss scene…)" / "(Would they really have one?)"
-- [ ] NAGI0001:1A7D/NAGI0001:1A8F - "Even if you ask us that" literal; suggest "Well,{lf}what do you want us to say?"
-- [ ] NAGI0001:404D - trailing "indeed" sounds tacked on; suggest "That had escaped me entirely."
-- [ ] NAGI0001:4BEA - "lay carelessly" gives the statue intent; suggest "The statue lay on its side,{lf}as if tossed aside."
-- [ ] NAGI0001:5460 - "Ah, that's right, that event" awkward; suggest "I'd almost forgotten about it."
-- [ ] NAGI0001:5C04/NAGI0001:5C2A - "the Prince role" unnatural; suggest "Only if Hayate plays{lf}the Prince, got it?"
-- [ ] NAGI0002:775/NAGI0002:7B0 - "By lottery, the play is" stilted; suggest "…And the draw gives us…{lf}"Cinderella"!"
-- [ ] NAGI0002:19D7/NAGI0002:19FD, NAGI0002:21E2/NAGI0002:220A - "in a wild direction" awkward; suggest "snagged a bouquet that had{lf}sailed way off course!"
-- [ ] NAGI0002:2D95/NAGI0002:3C9E - "cast in a role" redundant; suggest "Who would you like to cast?"
-- [ ] NAGI0002:329D/NAGI0002:32C1 - "the Prince hasn't even been decided" unnatural; suggest "H-Hayate… we haven't even{lf}picked a Prince yet…!"
-- [ ] NAGI0002:33BF - "Uh, huh…?" can read as agreement; suggest "H-huh…?"
-- [ ] NAGI0002:3BC0 - "Okay, okay!" sounds impatient for eager volunteering; suggest "Ooh, me, me!"
-- [ ] NAGI0002:4737 - "the partner" impersonal; suggest "Well, I don't have to be{lf}the one playing opposite her…"
-- [ ] NAGI0002:4D39/NAGI0002:4D78/NAGI0002:4DA0 - stacked qualifiers bury the fourth-wall aside; suggest "…All I did was follow{lf}that voice's advice,{lf}and it looks like Milady's{lf}back in a good mood."
-- [ ] NAGI0003:2119/NAGI0003:2139 - "Like they say" invents a proverb; suggest "I suppose at times{lf}like this…"
-- [ ] NAGI0003:21BD/NAGI0003:2239 - レレレ catchphrase shortened differently each time; use the same form both times, e.g. "Sweepity-sweep-sweep"
-- [ ] NAGI0003:270C/NAGI0003:2732/NAGI0003:276D - third person "Hayate has a thing" reads as monologue; suggest "I-I see… so you've got{lf}a thing for heroines who{lf}fall from the sky too…"
-- [ ] NAGI0003:2DEF/NAGI0003:2E0F - "Below is no good" literal; suggest "From below won't work.{lf}From above is more mystical."
-- [ ] NAGI0003:34B1 - "belongs in the sky" misses the falling-heroine trope; suggest "Heroines fall from the sky!"
-- [ ] NAGI0003:38DE/NAGI0003:3902 - inserted "the hook" makes the lecture cumbersome; suggest "The first five minutes have{lf}to hook the audience!"
-- [ ] NAGI0003:46B4/NAGI0003:46D6 - "lacking something fun" sounds translated; suggest "I just think it's still{lf}missing that spark…"
-- [ ] NAGI0003:5DB7/NAGI0003:5DD5 - "enough lovey-dovey" uses the adjective as a noun; suggest "This isn't nearly{lf}lovey-dovey enough!"
-- [ ] NAGI00031:86A/NAGI00031:890 - unneeded comma; suggest "toils for his cute young lady{lf}in this adventure game."
-- [ ] NAGI00031:C46/NAGI00031:C6E - "and into wanting to kill him" weakens the punchline; suggest "He's so dense I'm past fed up.{lf}Now I just want to kill him!"
-- [ ] NAGI00031:E49/NAGI00031:E6B - "whisper thoughts into this hero" unnatural; suggest "When I whisper an idea{lf}in the hero's ear…"
-- [ ] NAGI00031:F6D/NAGI00031:F95 - "pitiful" can sound contemptuous from Hayate; suggest "I feel kind of sorry{lf}for the hero."
-- [ ] NAGI00031:1991 - punctuation order vs glossary (!?); suggest "Whoaaa!?"
-- [ ] NAGI00031:393B - "you're resetting it" implies Hayate holds the console; suggest "Huh? You want me to reset it?"
-- [ ] NAGI00031:3C95 - "and go" sounds like an extra instruction; suggest "All right… Reset… There."
-- [ ] NAGI00031:3E37/NAGI00031:3E5B - "this kind of turn" awkward; suggest "Why do I have such a bad{lf}feeling about this…?"
-- [ ] NAGI0004:85C/NAGI0004:86E - "So, with that" too formal; suggest "Well, that's settled.{lf}I'm going back to bed."
-- [ ] NAGI0004:1234 - period after "but" makes the trail-off abrupt; suggest "W-well… Yes, but…"
-- [ ] NAGI0004:1341/NAGI0004:1367 - awkward structure; suggest "I'm so tired, my legs are{lf}as stiff as sticks."
-- [ ] NAGI0004:1DE9/NAGI0004:1E0F - stacked noun phrases sound mechanical; suggest "…I'd rather you carried me{lf}like a princess…"
-- [ ] NAGI0004:2FD3/NAGI0004:2FFB - "picking choices" redundant; suggest "Geez… If you don't think of{lf}me when you make a choice,"
-- [ ] NAGI0004:3B0E/NAGI0004:3B24 - "this much is only natural" translated-sounding; suggest "Oh, it's nothing.{lf}It's all part of my duties."
-- [ ] NAGI0004:3B5F/NAGI0004:3B83/NAGI0004:3BC2 - "a massage or two… I'll gladly give one" disconnected; suggest "If you'd like a massage{lf}or two, Milady…" / "I'd gladly oblige anytime."
-- [ ] NAGI0004:4D0F/NAGI0004:4D37 - "worn out" spot unnatural; suggest "Pretty sore around here,{lf}wouldn't you say?"
-- [ ] NAGI0004:5852 - "Kneaded by Life's Waves" sounds awkward; suggested: Life Rubs Me the Wrong Way End
-- [ ] NAGI00041:302 - awkward questioning cadence; suggested: I think it's much better.
-- [ ] NAGI00041:3AF/NAGI00041:3D5 - "Then now" redundant; suggested: …Thank goodness! Now / we can go to school!
-- [ ] NAGI00041:53D/NAGI00041:565 - literal wording weakens Nagi's smugness; suggested: School's only fun if you / go once in a while.
-- [ ] NAGI00041:1899 - drops "waiting"; suggested: Yes, they're waiting outside.
-- [ ] NAGI00041:1F8A - stiff, loses teasing echo; suggested: You sure kept us waiting~
-- [ ] NAGI00041:457B/NAGI00041:45A1 - "Not responding here" clinical; suggested: (I wouldn't be much of a man / if I backed out now…!!)
-- [ ] NAGI00041:4F63/NAGI00041:4F8B - "right straight" less idiomatic; suggested: Nagi lands a straight right / square in Hayate's face!
-- [ ] NAGI00042:327 - missing verb; suggested: Yes… Nagi looks so pretty…
-- [ ] NAGI00042:AE0 - "what was natural" sounds translated; suggested: I only did what anyone would.
-- [ ] NAGI00042:DDF/NAGI00042:E05 - awkward; suggested: (Hayate… There's something / different about him today…)
-- [ ] NAGI00042:1030/NAGI00042:1050 - sounds like qualified reluctance; suggested: I… don't mind a little / thing like that…
-- [ ] NAGI00042:153D/NAGI00042:1563 - "leave yourself to me" sounds translated; suggested: Don't panic… just / let me lead…
-- [ ] NAGI00042:17B0/NAGI00042:17D6 - stiff; suggested: (Wait… did I just say that? / That's so unlike me…)
-- [ ] NAGI00042:2AC8 - "wait for you" suggests the Prince arrives later; suggested: I cannot linger!
-- [ ] NAGI00042:3CD8/NAGI00042:3CFA - clauses omit objects; suggested: You… why'd you pick me up… / Ah! Don't touch me there!
-- [ ] NAGI00042:4D3F - clumsy; suggested: No, with more… passion!
-- [ ] NAGI00042:57E2/NAGI00042:580A - weakens Nagi's grumbling; suggested: I was going to take it easy / today, too… Hmph…
-- [ ] NAGI00042:5BB6/NAGI00042:5BDE - misplaced time phrase, doubled hesitation; suggested: Um, Milady… about rehearsal… / I'm terribly sorry…
-- [ ] NAGI00042:611C/NAGI00042:613E - cumbersome; suggested: Keep pulling Hayate's strings / next time, too!
-- [ ] NAGI0005:3FF/NAGI0005:427 - "I really feel" softens Nagi; suggested: I can't go on like this! / That's what I think!
-- [ ] NAGI0005:804 - stilted; suggested: What's bothering me… is…
-- [ ] NAGI0005:CF1 - stilted (same line as 804); suggested: What's bothering me… is…
-- [ ] NAGI0005:14CD/NAGI0005:14F3 - "being watched by myself" awkward; suggested: First, I'll get used to having / myself for an audience…!!
-- [ ] NAGI0005:2386/NAGI0005:23AE - "in dead earnest" stiff for Nagi; suggested: I-I was taking this / seriously, you idiot…!!
-- [ ] NAGI0005:2ADB/NAGI0005:2B03 - clumsy slogan; suggested: You'll improve much faster / if we practice together.
-- [ ] NAGI0005:3A38 - "Practice makes perfect" misses the point about getting used to an audience; suggested: The best way to learn is to / dive right in!
-- [ ] NAGI0005:561D - "The one I'm fated for" unnatural; suggested: You and I are meant to be!
-- [ ] NAGI0005:5971/NAGI0005:5999 - "calm my feelings" literal; suggested: (Calm down… I've got to / calm down!)
-- [ ] NAGI0005:5A38/NAGI0005:5A5E - "Why, she…?" awkward before the choices; suggested: So how does Nagi decide / to calm her nerves…?
-- [ ] NAGI0005:69C9 - "That just now… wasn't it" unclear; suggested: It's… not what you think!
-- [ ] NAGI0005:6DE4/NAGI0005:6E02 - "picking this choice" redundant; suggested: I admire your nerve for / choosing that option, but…
-- [ ] NAGI00051:32A/NAGI00051:352 - ドーム repeated; "stadium" vs "dome" weakens the running joke; suggested: I could even perform in / a domed stadium now!
-- [ ] NAGI00051:3E6 - same dome joke; suggested: A d-dome…?
-- [ ] NAGI00051:460/NAGI00051:486 - same dome joke; suggested: What, you think I can't / handle a dome?
-- [ ] NAGI00051:870/NAGI00051:88A - "keep you company all the way" passive; suggested: Of course! I'll run through / it with you!
-- [ ] NAGI00051:155A - awkward, blunts deadpan; suggested: Uh, what line?
-- [ ] NAGI00051:200B - unnatural; suggested: How long does this go on…?
-- [ ] NAGI00051:2F00/NAGI00051:2F20 - "away by the chest" suggests grabbing; suggested: Nagi gives Hayate a shove / in the chest.
-- [ ] NAGI00051:3172 - "going home first" literal; suggested: I'm going home without you…!!
-- [ ] NAGI0006:1D95/NAGI0006:1DBD - "dead straight" unnatural; suggested: (So much for being subtle! / I just blurted it out!)
-- [ ] NAGI0006:28BA/NAGI0006:28D8 - "romance plays" awkward; suggested: The Hakuo statue adores / romantic plays,
-- [ ] NAGI0006:290D/NAGI0006:2935 - "the romance it likes" mechanical; suggested: so it turns every play / into its kind of romance.
-- [ ] NAGI0006:32CC/NAGI0006:32E4 - "butting in" loses link to the cry; suggested: Sorry for making such / a racket again.
-- [ ] NAGI0006:4447/NAGI0006:446F - "as many eyes as possible" unnatural; suggested: I thought she'd better get / used to all eyes on her.
-- [ ] NAGI0006:5457/NAGI0006:547D - trailing "like this" weakens the beat; suggested: I'm right here / beside you.
-- [ ] NAGI0006:58FC/NAGI0006:5922 - "feel so much tenderness toward" clinical; suggested: (Why does Milady mean / so much to me…?)
-- [ ] NAGI0006:750D/NAGI0006:754C/NAGI0006:7564 - "your cool witch" / "show it" awkward; suggested: Wataru-kun, let's show / Saki-san what a cool witch / you make.
-- [ ] NAGI0006:8034/NAGI0006:8050 - awkward construction; suggested: And so, my dear child, / I bestow this upon you.
-- [ ] NAGI0006:8C0F/NAGI0006:8C35 - sounds translated; suggest "Wh-where do you think you're{lf}putting that hand…?!"
-- [ ] NAGI0006:93CA/NAGI0006:93F2 - "utterly heartless" softens Saki's indignation; suggest "How cruel… How awful…{lf}You're a monster, Hayate-san!"
-- [ ] NAGI00061:A52/NAGI00061:A72 - awkward; suggest "(Why's she mad about what{lf}I did to Saki-san…?)"
-- [ ] NAGI00061:13B8/NAGI00061:13E0 - overly literal; suggest "With each passing day,{lf}Hayate's feelings grow."
-- [ ] NAGI00061:15B8/NAGI00061:15DC/NAGI00061:1615 - inverted narration cumbersome; suggest "The lights were out.{lf}Hakuo Academy stood empty…{lf}But figures were closing in."
-- [ ] NAGI00061:1CD9/NAGI00061:1D01/NAGI00061:1D30 - reveal sounds disjointed; suggest "Yes… remember those men{lf}who raided Sakuya's ship?{lf}Well, here they are."
-- [ ] NAGI00061:24DD - "So reliable!!" unnatural; suggest "We can count on you!!"
-- [ ] NAGI00061:2BA2/NAGI00061:2BCA - may read as sparing butlers effort; suggest "we'll win before the butlers{lf}can even make a move…!!"
-- [ ] NAGI0007:1E6/NAGI0007:20C - misses temporary return; suggest "Festival preparations over,{lf}Hayate's home for a bit."
-- [ ] NAGI0007:5DA - stiff; suggest "I see. Thank you!"
-- [ ] NAGI0007:1153/NAGI0007:1177 - unnatural; suggest "(Hayate and I will be drawn…{lf}even closer together…)"
-- [ ] NAGI0007:3227/NAGI0007:3245 - hard to follow; suggest "Then… s-seal our…{lf}seal our vow with a kiss…!"
-- [ ] NAGI0007:327A/NAGI0007:329C - trails off unnaturally; suggest "(Hayate's face… It's so…{lf}so close…!)"
-- [ ] NAGI0007:3E45/NAGI0007:3E6B - suddenness omitted; suggest "…Hayate… How could he just{lf}do that out of the blue…?"
-- [ ] NAGI0007:4187/NAGI0007:41AF - "pull off the festival safely" awkward; suggest "Can Hayate and the others{lf}pull off the festival?"
-- [ ] NAGI0007:41E6/NAGI0007:420E - stiff; suggest "Just what is that shady gang{lf}plotting as they close in…?"
-- [ ] NAGI0008:652/NAGI0008:674 - dangling "together" muddles the correction; suggest "Yes! With Cinderella and me…{lf}I mean, Milady and me…"
-- [ ] NAGI0008:812 - detached; suggest "How much longer till we start?"
-- [ ] NAGI0008:1045 - "Don't we just" has no matching verb; suggest "Aren't we just~?"
-- [ ] NAGI0008:11FC/NAGI0008:121A - Japanese word order; suggest "Nagi and Hayate-sama…{lf}Today they're a bit… um…"
-- [ ] NAGI0008:2290/NAGI0008:22B4 - clinical; suggest "And so the torment{lf}of Cinderella begins."
-- [ ] NAGI0008:28F9 - unidiomatic; suggest "My fears were well founded."
-- [ ] NAGI0008:2EA5 - unnatural; suggest "Is this some kind of plot?!"
-- [ ] NAGI0008:34C0/NAGI0008:3570 - awkward fragment, more mock-pompous; suggest "Hmm… I say, this is…{lf}rather dull."
-- [ ] NAGI0008:4303/NAGI0008:4329 - gamer terminology; suggest "At this rate, I won't make{lf}the leaderboard…!"
-- [ ] NAGI0008:48DC/NAGI0008:4902 - wooden; suggest "And so Cinderella had{lf}a grand old time."
-- [ ] NAGI0008:648E/NAGI0008:64A6 - "End it on your own" reads as doing it alone; suggest "…Don't you dare{lf}end the play there!"
-- [ ] NAGI00081:56D/NAGI00081:595 - slightly clinical for tsundere embarrassment; suggest "I-idiot… You're making me{lf}blush with all that praise…"
-- [ ] NAGI00081:7C3/NAGI00081:7DF - vague about costume damage; suggest "Nagi, a seam on your costume{lf}is coming loose."
-- [ ] NAGI00081:BA8/NAGI00081:BCA - "A stage with Hayate" literal; suggest "Heh… Onstage with Hayate…{lf}I can't wait!"
-- [ ] NAGI00081:D7E - normalize repeated ellipses; suggest "Mmph…!!!"
-- [ ] NAGI00081:1377 - normalize repeated ellipses; suggest "…Milady…"
-- [ ] NAGI00081:18AB - awkward, shifts tense; suggest "And what do they find…?"
-- [ ] NAGI00081:2857 - undersells the self-correction gag; suggest "…Wait, why are we leaving?!"
-- [ ] NAGI00081:3D4D - "Is?" unnatural prompt; suggest "…And that is?"
-- [ ] NAGI00081:466E/NAGI00081:4694 - stilted; suggest "Well, if there's no prize,{lf}why even kidnap her?"
-- [ ] NAGI00081:4781/NAGI00081:47A3 - "It must be" too certain; suggest "A clock tower… Could it be{lf}the council room?"
-- [ ] NAGI00081:591E/NAGI00081:5934 - unidiomatic; suggest "Now I'm gonna{lf}demand a ransom for you."
-- [ ] NAGI00081:5CF7/NAGI00081:5D1F - ambiguous mic instruction; suggest "Everyone, join Nagi!{lf}Call out to Hayate!"
-- [ ] NAGI00081:63E9/NAGI00081:6411 - awkward comma; suggest "I knew it… Wherever I am,{lf}you'll come if I call."
-- [ ] NAGI00081:64DE/NAGI00081:6551 - third-person "Milady" distant; suggest "For you, Milady,{lf}I'd go anywhere!" / "Because, Milady…{lf}you're precious to me!"
-- [ ] NAGI00081:685D/NAGI00081:6881 - tag question ends with period; suggest "I should deal with you{lf}first, shouldn't I?"
-- [ ] NAGI00081:6C63 - "come-e-e-e" stretches a silent letter; suggest "Here I coooome!"
-- [ ] NAGI00081:6D5B - reviewer thinks it may exceed 30; suggest "Now… Sanzenin Secret Art…!!"
-- [ ] NAGI00081:7F34 - "ope-e-en" mechanical; suggest "…You're wide ooopen!!"
-- [ ] NAGI00081:870D/NAGI00081:8733 - trailing "okay?" softens her scolding; suggest "Honestly… You had me worried{lf}for a second there!"
-- [ ] NAGI00081:8FA5/NAGI00081:8FCD - "refreshing smile" literal; suggest "Hayate beams, his teeth{lf}sparkling."
-- [ ] NAGI00081:932B/NAGI00081:9353 - repeated "only" clumsy; suggest "Not at all. I was only{lf}doing my duty."
-- [ ] NAGI00081:996A - apology too deferential for Nagi; suggest "The wait's over!"
-- [ ] NAGI00082:67D/NAGI00082:69F - "to me" makes the pledge one-sided; suggest "Will you join me in a vow{lf}of eternal love…?"
-- [ ] NAGI00082:1398 - "something left over" sounds like leftovers; suggest "Was there more to it?"
-- [ ] NAGI00082:21C7 - stiff; suggest "Some big brother you are!"
-- [ ] NAGI00082:34D5 - "talk-k-k" reads as stutter; suggest "Enough taaaalk…!"
-- [ ] NAGI00082:48F8/NAGI00082:4916 - "misunderstandings breed more" sounds unfinished; suggest "was back in the mire, each{lf}mix-up spawning another."
-- [ ] PROLOGUE:1B24/PROLOGUE:1B44 - "the maid of this mansion" is stiff; suggest "She works as a maid{lf}here at the mansion."
-- [ ] PROLOGUE:3223/PROLOGUE:324B - "the world's balance will fall" unidiomatic; suggest "If Milady skips school, it'll{lf}throw the world off balance…"
-- [ ] PROLOGUE:32AC/PROLOGUE:32D4 - loses Hayate's escalating delivery; suggest "The world will split in two,{lf}and an epic war will begin!"
-- [ ] PROLOGUE:359C/PROLOGUE:35C4 - naming Haruhi outright loses the indirect wink of 団長じゃないんだから; suggest "As if I could change the world{lf}alone! I'm no Brigade Chief…"
-- [ ] PROLOGUE:3F57 - internal tilde breaks the honorific spelling; suggest "…Hayate-kun~?"
-- [ ] PROLOGUE:54FC/PROLOGUE:5524 - "Festival Hinagiku just said" awkward; suggest "So it's that Grand Stage{lf}Festival Hinagiku mentioned?"
-- [ ] PROLOGUE1:5A4/PROLOGUE1:5C2 - "unreliable-seeming" cumbersome; suggest "But as helpless as Isumi{lf}may seem, she has…"
-- [ ] PROLOGUE1:9D1/PROLOGUE1:9E9 - "which way lies her tomorrow" sounds translated; suggest "Isumi, the wandering psychic…{lf}Which way to tomorrow?!"
-- [ ] PROLOGUE1:136B/PROLOGUE1:1383 - softens the attitude Hinagiku calls out; suggest "…Fine, I'll do you a favor{lf}and listen."
-- [ ] PROLOGUE1:1DFF/PROLOGUE1:1E19 - awkward; suggest "and make sure you pick a play{lf}for the festival, okay?"
-- [ ] PROLOGUE1:2B69 - three redundant expressions; suggest "Abso-positively, my good man!"
-- [ ] PROLOGUE1:2D61/PROLOGUE1:2D7D - breaks Izumi's bubbly rhythm; suggest "Okay, let's pick a play{lf}right away~!"
-- [ ] PROLOGUE1:389D/PROLOGUE1:38C1 - too technical; suggest "Th-there's more to the story{lf}than just running, you know!"
-- [ ] PROLOGUE1:50D3/PROLOGUE1:516E - awkward tail on the sales pitch; suggest "Look how many happy couples{lf}from all over the country{lf}wrote in to say they really{lf}did get together!"
-- [ ] PROLOGUE1:64CC - unidiomatic; suggest "Repetition is Comedy 101."
-- [ ] PROLOGUE1:6D2B - disconnected from the numerical setup; suggest "…might be a stretch."
-- [ ] SAKU0010:439/SAKU0010:459 - "The Sakuya whom" stiff; suggest "And Sakuya, Hayate's pick{lf}for a comedy partner…"
-- [ ] SAKU0010:24F4/SAKU0010:250C - repeated "too" is clumsy; suggest "Was that one a bit{lf}too easy as well, huh?"
-- [ ] SAKU0010:31A1/SAKU0010:31BD - "ya're" reads awkwardly; suggest "Oho! Got ya curious{lf}now, have I?"
-- [ ] SAKU0011:63B/SAKU0011:65F - present tense jars with the narration; suggest "His curiosity piqued,{lf}Hayate peeked in."
-- [ ] SAKU0011:BDD/SAKU0011:C05 - missing closing punctuation; suggest "Don't scoff at Look That Way,{lf}Hakuo's official sport!"
-- [ ] SAKU0011:17D0/SAKU0011:17F2 - "seek revenge" overstates リベンジ; suggest "If you desire a rematch,{lf}I'll take you on anytime!"
-- [ ] SAKU0011:1860 - match the rematch offer; suggest "Request a rematch"
-- [ ] SAKU0011:1CEB/SAKU0011:1D0D/SAKU0011:1D3C/SAKU0011:1D54 - inverted construction sounds translated; suggest "I'll show you what{lf}real Look That Way is…{lf}right here,{lf}right now!"
-- [ ] SAKU0011:2B77/SAKU0011:2B95 - "Storm of gripes" awkward; suggest "If we did that,{lf}we'd be flooded with complaints."
-- [ ] SAKU0011:31CA - "Three days out" sounds like scheduling; suggest "Toward three days from now"
-- [ ] SAKU0011:3D68/SAKU0011:3D82 - "I'm choosing, on purpose" redundant; suggest "I think I'll go ahead{lf}and skip it anyway."
-- [ ] SAKU0011:44DE/SAKU0011:44FC - "What a high level" literal; suggest "…That's Milady for you.{lf}She's in a league of her own…"
-- [ ] SAKU0011:4BA1/SAKU0011:4BB3 - "Naive!" awkward taunt; suggest "Too easy!{lf}Far too easy, Hayate!"
-- [ ] SAKU0011:5429/SAKU0011:544F - "Please keep enjoying" too polite for Nagi; suggest "Now then, enjoy{lf}the rest of the story!"
-- [ ] SAKU0011:640E/SAKU0011:6430 - sharpen the closing punchline; suggest "Hayate's idea carried the day{lf}without winning anyone over."
-- [ ] SAKU0020:606/SAKU0020:624 - isolated preposition; suggest "…And the winner of{lf}the draw is…"
-- [ ] SAKU0020:1771/SAKU0020:1787 - "Really agonizing" incomplete; suggest "Wataru-kun's really{lf}agonizing over this…"
-- [ ] SAKU0020:1CA7 - doubled ellipses conflict with the punctuation ruling; suggest "…Me…?"
-- [ ] SAKU0020:232B - "Drew a ladder lottery" awkward; suggest "We ran a ladder lottery{lf}a little while ago, and…"
-- [ ] SAKU0020:2E6B - "That's her charm" restrained for Saku; suggest "Gotta love her for it, though."
-- [ ] SAKU0020:31B6 - "Buggin' me" suggests irritation; suggest "Been dyin' to know more~!"
-- [ ] SAKU0020:34AC - "Its cover name" stiff; suggest "Just an alias… The truth…!"
-- [ ] SAKU0020:40EA - "Nope!" undersells ちゃうわ!; suggest "Like heck I am!"
-- [ ] SAKU0020:45E5 - "punchline hasn't dropped" less idiomatic; suggest "No, no… The punchline{lf}hasn't landed yet…"
-- [ ] SAKU0020:66D9 - "coach yer acting" awkward; suggest "Want some actin' tips from me?"
-- [ ] SAKU0020:72C0 - menu choice reads like a fragment; suggest "Just one? Personality."
-- [ ] SAKU0020:79C6/SAKU0020:79EE - "Thoroughly learned it!" unnatural; suggest "O-of course I have!{lf}I've learned my lesson!"
-- [ ] SAKU0020:7AE5/SAKU0020:7AFF - loses her spectator role; suggest "I'll come watch rehearsals{lf}starting tomorrow~."
-- [ ] SAKU0020:982E/SAKU0020:9850 - "old-geezer gag" loses the Showa reference; suggest "What's with the Showa-era{lf}dad joke?!"
-- [ ] SAKU0020:A91A - duplicate ellipsis breaks the punctuation rule; suggested: "…It's angry."
-- [ ] SAKU0030:357/SAKU0030:37B - "lazily waited for play practice" clunky; suggested: "and took it easy until" / "rehearsals began."
-- [ ] SAKU0030:8D4/SAKU0030:8F4 - 悪霊 is "evil spirit", not "demon"; suggested: "Actually… an evil spirit's" / "loose in the old school building…"
-- [ ] SAKU0030:102E - "That's not your character" sounds translated; suggested: "That's so unlike you."
-- [ ] SAKU0030:2771/SAKU0030:2789 - "Ya get it!" reads as confirmation; suggested: "C'mon, ya know!" / "Even you oughta know that!"
-- [ ] SAKU0030:2D24 - repeated ellipses break the punctuation rule; suggested: "…Ya big DUMMY!"
-- [ ] SAKU0030:3A13 - "Uh, huh" can read affirmative; suggested: "…H-huh…?"
-- [ ] SAKU0030:3F89/SAKU0030:3FAB - ending title could use the comeback joke; suggested: "One Smack Where It Hurts," / "No Comeback End"
-- [ ] SAKU0030:598D - "sweet-talk" implies romance; suggested: "…Save the flattery, will ya?"
-- [ ] SAKU0030:70CE/SAKU0030:70F6 - repeats same idea: "…Then watch me clear it…{lf}before Nagi does!"
-- [ ] SAKU0030:7EDF/SAKU0030:7F32 - comparison split awkwardly: "You know a perfect score{lf}in a rhythm game…?{lf}I hear you get WAY more!"
-- [ ] SAKU0030:82F9/SAKU0030:8358 - "inputs it by her notes" unidiomatic: "Sakuya follows her notes…{lf}and nails the sequence,{lf}clearing the final stage!"
-- [ ] SAKU0030:95E8/SAKU0030:963F - technical wording: "Match the moves{lf}your opponent makes…{lf}and you score points!"
-- [ ] SAKU0030:B0AC/SAKU0030:B125 - cumbersome clause: "(Sakuya-san was right there{lf}in the bath…){lf}(So why did I try to{lf}go in…?)"
-- [ ] SAKU0030:BFA8 - literal, and "………" should be a single "…" per glossary: "…Hey… you…"
-- [ ] SAKU0030:C76F/SAKU0030:C78F - labored rhetorical question: "…Thanks for pointin' out{lf}the obvious…"
-- [ ] SAKU0030:CDD8 - "A little girl like me don't" leans Southern; suggested "Ya couldn't care less about{lf}a little girl like me, huh!" (CDD8/CDFE)
-- [ ] SAKU0030:E09A - tag question weakens Nagi's suspicion; suggested "…What's with you two…?{lf}You're acting weird…" (E09A/E0BA)
-- [ ] SAKU0030:F3A4 - restore polite address; suggested "Please, Sakuya-san… I'd love{lf}to share the stage with you!" (F3A4/F3BA)
-- [ ] SAKU0030:F5C5 - "safely set to join" awkward; suggested "And so, Sakuya's all set{lf}to perform at the festival." (F5C5/F5E5)
-- [ ] SAKU0040:1F9 - multiple ellipsis characters; suggested "…is over, too."
-- [ ] SAKU0050:CAB - isolated "That!" sounds translated; suggested "…a gag that'll leave me{lf}in stitches! That's it!" (CAB/CD1)
-- [ ] SAKU0050:113E - "Fire back a fierce comeback" redundant; suggested "Go big with the comeback"
-- [ ] SAKU0050:1458 - stock literal; suggested "…Well…{lf}I don't know what to say…" (1458/146E)
-- [ ] SAKU0050:2E2F - unidiomatic; suggested "Someday, someone will pass{lf}Princess Kaguya's trials." (2E2F/2E57)
-- [ ] SAKU0050:33C2/SAKU0050:33EA - awkward comma splice; suggested: "Couldn't get the treasures" / "I asked for, so they quit?"
-- [ ] SAKU0050:341B/SAKU0050:343D - "never worth much" too dismissive; suggested: "Figures. Guess that's as far" / "as their love for me goes…"
-- [ ] SAKU0050:3B96/SAKU0050:3BBE - matchmaking pun could land as a full corny one-liner; suggested: "At least say, "I'll hook ya" / "up with a real catch!""
-- [ ] SAKU0050:3CAA/SAKU0050:3CCE - "Ice cold" can read as a savage comeback; suggested: "Brr! I said it myself and" / "even I'm groanin'! Brr!"
-- [ ] SAKU0050:77F7 - double ellipsis breaks the punctuation rule; suggested: "…Did you eat it?"
-- [ ] SAKU0050:7A94/SAKU0050:7ABC - "the offering dango" unnatural; suggested: "She didn't touch the dango" / "set out as an offering…!"
-- [ ] SAKU0050:7D0F - keep the nickname unsplit; suggested: "It's your fault, Debt Butler!"
-- [ ] SAKU0050:851E/SAKU0050:8542 - "go back in time" suggests time travel; suggested: "Oh, so it'll wear off" / "after a while. What a relief~"
-- [ ] SAKU0050:9638 - "I gave you a comeback" unnatural; suggested: "I tried a comeback, but…"
-- [ ] SAKU0050:972D/SAKU0050:97AA - "throw a comeback at me" / "give ya a reaction" sound mechanical; suggest "…A comeback…{lf}…at a time like this…?" / "How'm I s'posed to react?!"
-- [ ] SAKU0050:9E2A/SAKU0050:9E50 - お嫁にいけん loses the echo with Hayate's joke at SAKU0070:27BB; suggest "What do I do… At this rate," / "I'll never be a bride…"
-- [ ] SAKU0050:A12E - 人任せやないかい punchline is weak (also doubled ellipsis); suggest "…So ya make HER do it."
-- [ ] SAKU0070:11C9 - "He gathers his memories" sounds translated; suggest "He tries to piece it together."
-- [ ] SAKU0070:1368/SAKU0070:138E - repeated "and" and "mansion work" awkward; suggest "Sakuya-san's here, and…" / "I've still got chores to do…!"
-- [ ] SAKU0070:1AF6/SAKU0070:1B14 - drops the feint surprise; suggest "They expect a nurse…" / "Bam! Lady doctor! More points!"
-- [ ] SAKU0070:22C9/SAKU0070:22EB - "this much is only natural" too formal for Saku; suggest "I'm a real sweetheart, so" / "of course I'd help ya out!"
-- [ ] SAKU0070:2728/SAKU0070:2750 - Hayate asks Sakuya directly; suggest "…Um… Sakuya-san, did you" / "take my temperature?"
-- [ ] SAKU0070:3239 - ブスッと stab gag lost; suggest "First, we stick ya with this…"
-- [ ] SAKU0070:406D/SAKU0070:408B - "Half by force" is a calque; suggest "With a firm tug," / "Sakuya pulls Hayate close"
-- [ ] SAKU0070:423E/SAKU0070:425E - "limp voice" unnatural; suggest "What's with that" / "weak little voice…?"
-- [ ] SAKU0070:43B0 - doubled ellipsis breaks the punctuation ruling; suggest "W-well… but…"
-- [ ] SAKU0070:6A46/SAKU0070:6A62 - "And then… only now" is cumbersome; suggest "Only then does Hayate realize{lf}what a pose they're in."
-- [ ] SAKU0070:78AF - 軽い風邪: "mild cold" more idiomatic; suggest "it was just a mild cold…"
-- [ ] SAKU0070:953F/SAKU0070:9567 - "The whole day today" redundant; suggest "Sakuya-san did everything{lf}for me today…"
-- [ ] SAKU0070:95A2 - "She nursed me so much" unnatural; suggest "She took such good care of me…"
-- [ ] SAKU0080:12EF/SAKU0080:130F - "Almost all ready already" awkward; suggest "Huh? Looks like everything's{lf}nearly set up already…"
-- [ ] SAKU0080:271D - inverted English sounds stiff; suggested: "Tomorrow's the big day!{lf}The Grand Stage Festival!"
-- [ ] SAKU0090:E42/SAKU0090:E66 - unidiomatic, loses Saku's casual delivery; suggested: "How 'bout you? When I say" / "Kaguya, what comes to mind?"
-- [ ] SAKU0090:1284/SAKU0090:12A2 - "The family pillar" is a calque; suggested: "Kaguya's sole provider! Food," / "clothes, a roof over her head!"
-- [ ] SAKU0090:22B2/SAKU0090:22D8 - mixed sentence constructions; suggested: "So doing a comedy routine" / "WAS a bad idea, wasn't it?!"
-- [ ] SAKU0090:3E93 - "Good work, you" is a literal Kansai 自分; suggested: "Nice work there, pal."
-- [ ] SAKU0090:4580/SAKU0090:45A8 - dangling noun phrase across boxes; suggested: "The king's never laughed…" / "Not once in his life…"
-- [ ] SAKU0090:5A6E/SAKU0090:5A96 - English lacks the trailing pause; suggest "Yes… the very box Otohime" / "gave the famous Urashima Taro…"
-- [ ] SAKU0090:61FD - "The legend every man craves" too abstract; suggest "The sword every man dreams of!"
-- [ ] SAKU0090:640E/SAKU0090:6436 - "a Yamata no Orochi" treats a name as a species, stiff for Saku; suggest "Where d'ya expect to find" / "Yamata no Orochi these days?!"
-- [ ] SAKU0090:673D/SAKU0090:6761 - 笑っていますぞっ flourish lost; suggest "The king's very first laugh!" / "He's laughing, I say!!"
-- [ ] SAKU0090:6A50 - "Keep this roll going" mixes idioms; suggest "We're on a roll! Keep it up!"
-- [ ] SAKU0090:70A2 - なんで僕まで shared predicament lost; suggest "…Why am I dressed up too…?"
-- [ ] SAKU0090:8ABA/SAKU0090:8AF9/SAKU0090:8B1D - reads awkwardly across boxes; suggest "How do I feel…? Well, I…!" / "I want to stay" / "by your side…!"
-- [ ] SAKU0090:93B3/SAKU0090:93CB - "watery punchline" strained; suggest "So the final gag was Hayate" / "getting soaked again…"
-- [ ] SAKU0090:9875 - "And bath" missing article; suggest "And a bath, laundry, cleaning…"
-- [ ] SAMPLE:1B8/SAMPLE:205/SAMPLE:252/SAMPLE:29F - "Yes, indeed" too formal for Nagi; suggest "Yeah, that's right."
-- [ ] TOEND:8F5 - "After a touch" unnatural; suggested "Tap to end the game~"
-- [ ] ZMINIGAME:12B7 - Raoh parody too casual; suggested "I, Raoh, need no man's help{lf}to ascend to the heavens!" (12B7/12CD)
-- [ ] ZMINIGAME:12F1 - weakens the iconic line; suggested "I have not a single regret!!"
-- [ ] `DEMO:175E` - A deliberately mangled variation on the preceding futon pun. - The current 32-character choice exceeds the limit. Give the lamb pun a recognizable setup. - `My bed went baa! Bed-lamb!`
-- [ ] `PROLOGUE:4344` - The bad ending named after Hayate's exact answer. - Restoring the wording from `2A5B`, `3BC1` and `3CB3` makes the repeated joke more immediate. - `No Real Reason Bad End`
-- [ ] `PROLOGUE:502E–5056` - Hinagiku announces the festival. - “Is open!” sounds as though the performance has already begun, although selecting the play comes next. - `Hakuo Academy will host the{lf}Grand Stage Festival!`
-- [ ] `PROLOGUE1:5A4–5C2` - Even seemingly unreliable Isumi has another side. - “Unreliable-seeming” interrupts the narrator's otherwise smooth, deadpan buildup to her exorcism. - `But as lost as she seems…{lf}even Isumi has…`
-- [ ] `PROLOGUE1:1701` - A man never goes back on his word. - The 32-character choice exceeds the limit. Keep the exaggerated masculine resolve. - `A man keeps his word!`
-- [ ] `PROLOGUE1:64CC` - Repetition is a basic principle of comedy. - “Repetition is comedy basics” sounds unnatural and weakens the narrator's deliberately pedantic comeback to Saku. - `Repetition is Comedy 101.`
-- [ ] `NAGI0006:32CC–32E4` - The narrator apologizes for the usual noise after the sad cry. - “Sorry for butting in” disconnects the apology from the preceding sound gag. - `Sorry about all the noise` / `as usual.`
-- [ ] `NAGI0007:3227–3245` - Nagi nervously repeats the Prince's invitation to seal their vow. - “With me… a v-vow…” makes the romantic exchange unnecessarily difficult to follow. - `Let's s-seal our…` / `seal our vow with a kiss…!`
-- [ ] `NAGI0008:28F9` - The narrator's earlier bad feeling proves correct. - “The bad feeling was right” loses the personal, deadpan callback to `2673–269B`. - `I hate being right.`
-- [ ] `NAGI0008:3702–3728` - Miki finishes Risa's complaint about the play. - “There's no way… Neither we nor the audience” breaks their shared sentence. Pair with the Risa revision above. - `…satisfy us or the audience,` / `now could it?`
-- [ ] `NAGI0001:64F8–6520` - The festival legend says the leads always become a couple - The narrator states this as fact immediately before questioning whether the legend is true. Preserve the uncertainty established by Maria. - `They say Hakuo Academy's` / `festival leads always pair up!`
-- [ ] `NAGI0002:2D56` - Hinagiku catches herself addressing Hayate familiarly during the assembly - Western name order makes her correction less apparent because both attempts begin the same way. Let her nearly finish the familiar address. - `Hayate-ku… ahem,{lf}Hayate Ayasaki-kun.`
-- [ ] `NAGI0003:21BD–2257` - Hayate and Nagi repeat the same peculiar sweeping refrain - Progressively shortening “Sweepity-sweep-sweep” weakens the comic repetition. - `That "Sweepity-sweep-sweep"?` / `No, "Sweepity-sweep-sweep"` / `is fine, but…`
-- [ ] `NAGI0003:5DB7–5DD5` - The statue wants more romance between the leads - “Enough lovey-dovey” sounds awkward and dulls the narrator's closing punchline. - `Those two need to get` / `a lot more lovey-dovey!`
-- [ ] `NAGI00031:C46–C6E` - Nagi's frustration with the oblivious protagonist escalates into murderous irritation - “Past fed up and into wanting” makes the escalation cumbersome. - `He's so dense, I'm past` / `annoyed. I want to kill him!`
-- [ ] `NAGI00031:3EFD` - Everything should be fine provided the game was saved - “As long as I saved” narrows the reassurance to Nagi's handheld game, weakening the double meaning immediately before the player's Forced Reset End. - `It's fine if the game's saved.`
-- [ ] `NAGI00041:4466–448A` - Nagi trails off twice imagining that she might accept a kiss from Hayate. - “I'd let him…” resolves the thought more decisively than her flustered repetition suggests. - `(B-but… if it's Hayate…{lf}If it's Hayate, I…)`
-- [ ] `NAGI0005:493` - Nagi thinks taking rehearsal seriously is out of character. - The choice loses the emphasis on *serious* practice, which sets up her indignation at `2386` when Hayate fails to recognize her efforts. - `Me? Take rehearsal seriously?`
-- [ ] `NAGI0005:3A38` - Hayate proposes getting accustomed to an audience through direct experience. - “Practice makes perfect!” loses the specific connection to overcoming stage fright and his later explanation at `NAGI00051:2D63`. - `Best way to get used to it!`
-- [ ] `NAGI00051:155A` - Nagi immediately rejects Hayate's invented showdown dialogue. - “I don't know any line” sounds like she's forgotten her script, weakening her deadpan comeback. - `Uh, what line?`
-- [ ] `NAGI00081:4DA8–4DCE` - The Boss awaits good news when his radio sounds - The dangling modifier makes the radio sound like it's awaiting news, weakening the narrator's transition. - `In the council room, the Boss` / `gets a radio call.`
-- [ ] `NAGI00081:7616–7634` - Nagi knew Hayate would rescue her - Switching to third person immediately after “I believed in you” distances her from Hayate during their reunion. - `I knew you'd come` / `to save me, Hayate…!`
-- [ ] `NAGI00081:932B–9353` - Hayate modestly dismisses her thanks - The doubled “only” makes his normally effortless politeness sound awkward. - `Not at all. I simply did` / `what came naturally.`
-- [ ] `NAGI00082:1398` - Hayate innocently believes the performance is finished - “Something left over” makes his misunderstanding sound unnatural and weakens the setup for Nagi's embarrassed request. - `Didn't we finish the play?`
-- [ ] `ISUM0010:3A95` - Isumi supplies the correct proverb ending - “In life, kindness” shortens the answer established at `2EB7` and repeated at `33C7`, weakening the karuta callback - `"In life, you need kindness."`
-- [ ] `ISUM0010:9907` - Isumi sincerely admires Nagi's increasingly absurd manga plot - “That's Nagi for you” can sound dismissive, weakening the contrast with Hayate's awkward laughter - `That's brilliant, Nagi.`
-- [ ] `ISUM0011:424C` - Hayate politely declines because of work - “No can do” sounds unusually flippant for Hayate addressing a nervous Isumi - `I'm sorry, I have to work.`
-- [ ] `ISUM0020:2840–28BE` - Isumi indirectly asks a favour, leaving Hayate to work out what she means - “Please… help me” makes his subsequent repeated questions feel redundant and slightly weakens her embarrassed hesitation - `If you would… please.` / `Um… if I would…?`
-- [ ] `ISUM0032:848` - Draw a magic circle at his feet - The choice exceeds the stated limit at 31 characters. - `Draw a magic circle under me…`
-- [ ] `ISUM0032:2F62` - The increasingly ridiculous compass-direction chant - The 33-character choice exceeds the limit. Preserve the unexpected final direction. - `East West South North… Center!`
-- [ ] `ISUM0040:1F14` - Nagi worries whether her position as master permits such familiarity - “As his master, I have doubts…” sounds unusually bureaucratic for her embarrassed, childish protest. - `I'm his master, you know…`
-- [ ] `ISUM0040:6E09–6E23` - Hayate realizes the spirits still haven't disappeared - “Yep” sounds too breezy as his anxiety about Isumi builds during rehearsal. - `(…The evil spirits…` / `I can still sense them…)`
-- [ ] `ISUM0040:7773, 7801` - Isumi promises only to try to treat his body carefully - “As much as I can” makes the deadpan exchange awkward. A shorter hedge gives Hayate's alarm a sharper payoff. - `…I'll try.` / `You'll TRY?!`
-- [ ] `ISUM0030:2831` - Nagi complains that another hundred bad bacteria have appeared - Switching to “bad germs” weakens the repeated good bacteria/bad bacteria terminology of her absurd game. - `100 more bad bacteria…`
-- [ ] `ISUM0030:422F–424D` - Hayate tentatively offers amnesia as an excuse - The current wording briefly sounds like genuine memory loss, weakening the comic backpedaling. - `…I don't suppose` / `"I don't remember" would work?`
-- [ ] `ISUM0030:5076` - Compliment Isumi's nape - The choice exceeds the 30-character limit by one. - `You have such a lovely nape`
-- [ ] `ISUM0030:50FE` - Compliment Isumi's translucent skin - The choice exceeds the limit by one. - `Your skin's almost translucent`
-- [ ] `ISUM0031:12E8–130C` - Hayate marvels at Isumi's effortless exorcism - “You made it easy” weakens his admiration immediately before Isumi admits the growing strain. - `Even with a spirit like that,` / `you made it look so easy!`
-- [ ] `ISUM0031:954C–9574` - Hayate asks to learn enough to exorcise low-level spirits - “Weak spirits” misses the terminology Isumi taught him at `ISUM0021:816D`, a small opportunity to show he was listening. - `…Even a simple way to exorcise` / `low-level spirits would do!`
-- [ ] **ISUM0050:7A6–81B** - Hayate unwittingly agrees with the narrator about hiding embarrassing things - The inverted “keep under their futons… stuff” interrupts the rhythm of his accidental admission. - Suggested EN: `Right, right… guys my age` / `hide stuff under the futon…` / `stuff they can't show` / `anyone…`
-- [ ] **ISUM0060:1C9C** - Isumi worries that the spirit is beyond Hayate's abilities - “Hardly something you could handle” sounds dismissive for someone increasingly concerned about his safety. - Suggested EN: `Hayate-sama… I'm afraid{lf}it may be too much for you…`
-- [ ] **ISUM0061:5EDE** - Hayate skips the remainder of the spell - Echoing Isumi's earlier shortcut at `ISUM0060:70EB` verbatim would strengthen the running joke and its unexpected payoff. - Suggested EN: `…I'll skip the rest!!`
-- [ ] **ISUM0061:84F1** - Isumi is relieved that Nagi still likes Hayate - “I see… good” sounds rather detached after Isumi's earlier admission of jealousy. A softer response preserves the bittersweet ending. - Suggested EN: `I see… I'm glad.`
-- [ ] **ISUM0061:8873–8899** - One of Isumi and Hayate's stories ends - “Isumi and Hayate's… one story” sounds awkward and potentially more final than intended. - Suggested EN: `And so ends one chapter…` / `in Isumi and Hayate's story.`
-- [ ] `MARI0010:3EF5` - Hayate realizes Miki entered the contest without a proposal - The declarative thought softens his incredulous reaction after three increasingly long pauses. Suggested EN: `(She hadn't even picked one?)`
-- [ ] `MARI0020:4B26–4B4E` - Yukiji theatrically blocks Hayate's advance - “Winning streak” implies victories despite his repeated failures in the bouquet scramble. Suggested EN: `Your charge ends here…` / `Ayasaki-kun!`
-- [ ] `MARI0030:16E5–170B` - Hayate promises Nagi a spectacular rehearsal - “A wonderful practice” blunts the joke that he's treating rehearsal itself as a grand performance. Suggested EN: `show you the finest` / `rehearsal you've ever seen!`
-- [ ] `MARI0030:5C5E` - Klaus insists that finding a replacement is urgent - “We need a new butler, fast” slips out of his stiff, self-important register. Suggested EN: `We must replace him at once.`
-- [ ] `MARI0031:6F8F` - Maria asks for a towel or something similar - “A towel or so” sounds unnatural and interrupts her gentle politeness before Hayate's misunderstanding - `A towel or something, perhaps?`
-- [ ] `MARI0040:53A6` - Yukiji was unusually flustered - Dropping the contrast with her usual behavior weakens Izumi's realization that Yukiji really is worried about her sister - `she never gets that rattled.`
-- [ ] `MARI0041:5228–52A5` - Maria wonders whether God has given her a second chance - The repeated “chance” and awkward tag question disrupt her emotional turning point - `(Could it be that God` / `has given me…)` / `(…a chance to do things` / `right this time…?)`
-- [ ] **HINA0004:2D86–2DAE** - Hinagiku suddenly has Masamune in her hand. The abrupt tense change and missing article distract from the narrator's deadpan reveal. Suggested EN: `Suddenly, Hinagiku has` / `her wooden sword, Masamune.`
-- [ ] **HINA0005:44C3** - The previously locked auditorium door is now open, immediately followed by Hayate opening it. Clarify the physical sequence with `The auditorium door's ajar…`
-- [ ] **HINA0005:9204–922A** - Their hearts gradually draw closer. The names appended after “closer” interrupt the romantic narration. Suggested EN: `Bit by bit, Hayate and` / `Hinagiku grow closer.`
-- [ ] **HINA0006:6BE, 705** - Hinagiku imagines increasingly unlikely explanations for Hayate's absence. Both choices contain 33 characters against the stated 30-character limit. Suggested EN: `Caught up in something risky…` and `A side job on a tuna boat…`
-- [ ] MARI0042:7549–756F - Maria still hasn't mastered her lines - The categorical denial clashes with her earlier claim at F63–F8B that she memorized everything. The tension exists in Japanese too, but emphasizing her perfectionism would smooth it over. - `I still don't have every` / `line down cold…`
-- [ ] MARI0050:163B, MARI0050:1A71 - Maria scolds Hayate for getting distracted - Both branches use “Geez,” which sounds more like Hinagiku than Maria's customary polite exasperation. - `Now really, we're rehearsing!`
-- [ ] MARI0050:2B56 - The prince invites the Mermaid along - Switching from “fair maiden” to “young lady” weakens the consistency of Hayate's theatrical voice, particularly when slipping out of character is the joke. - `Shall we go, fair maiden?`
-- [ ] MARI0050:795A–7982 - Maria feels embarrassed by Hayate's praise - “Ticklish” sounds physical while Hayate is simultaneously massaging Nagi's shoulders, briefly confusing the staging. - `All this flattery is making` / `me blush a little…`
-- [ ] MARI0060:4F81 - Hayate discovers the courage to make a terrible play - Switching from “courage” at 4F26 to “guts” slightly weakens the repeated-word punchline. - `The courage to put on a flop!`
-- [ ] `MARI0070:452B–454F` - Hayate protests that he deliberately lost. - “I told you” implies he already admitted throwing the fight, although Nagi was the one who figured it out. - Suggested EN:
-- [ ] `Huh…? B-but I lost`
-- [ ] `on purpose…`
-- [ ] `MARI0071:541E–5497` - Maria hurriedly explains that anyone would be happy receiving such care. - “A normal kind of happy” sounds unusually childish for Maria and distracts from her embarrassed attempt to recover her composure. - Suggested EN:
-- [ ] `it's perfectly normal to feel`
-- [ ] `happy when someone takes`
-- [ ] `such good care of you…`
-- [ ] `That's all I meant, really.`
-- [ ] `MARI0072:B3DB–B3FD` - Maria realizes she keeps thinking about Hayate. - “All along” suggests a longstanding feeling, slightly undermining her subsequent admission that this feeling is new. - Suggested EN:
-- [ ] `can't seem to stop thinking`
-- [ ] `about Hayate-kun…`
-- [ ] `MARI0080:907B` - The Mecha-Fish pick up signals from the park - “It picks those up too” switches the subject from the fish to an apparent single machine, briefly confusing the malfunction setup. - `park… they pick those up too~.`
-- [ ] `MARI0081:462F, 498C` - Deka-Eight repeatedly taunts Hayate with 甘い - “Naive!” sounds unusually academic for the gruff robot during combat. Keep the repeated taunt punchy. - `Heh… Too slow… way too slow!` / `Too slow!`
-- [ ] `MARI0081:6DA7–6DF2` - Deka-Eight senses mortal danger - “This is bad news” and “plain as day” flatten his rough slang and exaggerated smell-of-death gag. - `This ain't good…` / `That guy reeks of death!` / `I can smell it from here!`
-- [ ] `MARI0081:8FB8–8FD4` - Hayate absurdly claims he's the one affected by the potion - Switching from “deathlike sleep” to “suspended animation” weakens the immediate verbal callback to Shiori's explanation. - `That's right… the one in` / `a deathlike sleep is ME!`
-- [ ] `MARI0081:BCCA–BCEE` - Hayate recognizes the inevitable explosion punchline - Reusing his exact wording from `MARI0080:7E00` would sharpen the payoff. - `…So it really does end with` / `an explosion punchline…`
-- [ ] `MARI0081:D2AD` - Maria recalls her previous festival experience - “The last festival” can suggest the immediately preceding festival, while her flashback explicitly establishes four years ago. - `…At my last festival, too…`
-- [ ] **MARI0090:1647** - Hayate remembers finding a home with the Sanzenin family - “With the Sanzenin” sounds incomplete during an otherwise heartfelt recollection. Suggested EN: `a home with the Sanzenins…)`
-- [ ] **MARI0090:1CAB** - Hayate feels conflicted after Maria interrupts his confession - “What a mixed feeling” sounds detached and unnatural for his internal voice. Suggested EN: `(…I don't know how to feel.)`
-- [ ] **MARI0090:3903** - Wataru indignantly denies staring at the stage - “Like heck I did!” responds awkwardly to Saki's negative construction, blunting his embarrassed denial. Suggested EN: `I wasn't staring!`
-- [ ] **MARI0090:56C7–56E3** - Hayate notices that his previously pounding heart now only flutters slightly - “Skips a beat a little” makes this clue to the statue's waning influence awkward. Suggested EN: `(But now, all I feel` / `is a little flutter…)`
-- [ ] **MARI0090:79E3–7A4A** - The statue resents Hayate being Maria's partner - The cumbersome sentence and switch from addressing Maria directly to calling her “her” dilute its jealous wisecracking voice. Suggested EN: `…My only gripe? You got` / `that beansprout for a partner` / `instead of yours truly…`
-- [ ] `SAKU0011:31FB` - Toward the day before yesterday - The 31-character choice exceeds the limit. Preserve the absurd time-direction pattern with `Toward two days ago`.
-- [ ] `SAKU0011:3A6B` - Izumi's sing-song continue prompt echoed by the player - Plain “Continue!” loses the playful echo of “Wanna continyuuu~?” Suggested EN `Continyuuu!`
-- [ ] `SAKU0011:4BE6` - Nagi didn't look in the direction Hayate indicated - “I wasn't looking that way!” inadvertently contradicts the winning answer, “That way.” Suggested EN `You pointed the wrong way!`
-- [ ] `SAKU0020:B81–BA9` - Bouquet recipients decide casting - The singular bouquet and unrestricted “pick the cast” make Wataru and Miki subsequently catching separate bouquets and assigning one role each confusing. Suggested EN `Catch one of these bouquets` / `and you get to cast one role.`
-- [ ] `SAKU0020:34AC` - The festival's supposed cover name and true nature - The 33-character choice exceeds the limit. Suggested EN `A cover name… Its true nature!`
-- [ ] `SAKU0030:8D4–8F4` - An evil spirit is running wild - “Demon” breaks the established supernatural terminology connecting Isumi's assignment to the statue subplot. Suggested EN — `…An evil spirit's run wild` / `in the old school building…`
-- [ ] `SAKU0050:8D9–950` - Kaguya sets conditions for prospective husbands - “I'll date ya” can sound like an offer to the bamboo cutter himself, weakening the absurdity of his later proposal. Suggested EN — `If a guy can bring me` / `what I ask for…` / `I'll date him with marriage` / `in mind, or whatever he wants.`
-- [ ] `SAKU0050:3CAA–3CCE` - Saku groans at her own terrible pun - “Ice cold” can suggest a ruthless or impressive joke in English. Make her embarrassment at its sheer corniness explicit. Suggested EN — `Brr! Even I got chills` / `from how bad that was!`
-- [ ] `SAKU0050:82E4` - Saku again ropes Hayate into denying knowledge of the statue - “Buddy” introduces an uncharacteristic address and misses the opportunity to echo their earlier denial at `SAKU0030:BA0`. Suggested EN — `What statue? Eh, Debt Butler?`
-- [ ] `ARM9:90464`, `ARM9:90BE4` - Indeed, that's the idea - “Mm” loses Risa's mock-pompous delivery. - `Indeed, that's the spirit.`
-- [ ] `ARM9:9261C`, `ARM9:9267C` - Never honest, but that's precisely the appeal - The shortened prologue callback loses some of the narrator's teasing emphasis. - `Never honest. That's the best.`
-- [ ] `ARM9:9235C` - Move now and you'll melt apart - “ya'll” suggests a Southern plural address inconsistent with Saku's established voice. - `Move now and you'll melt!`
-- [ ] `ZMINIGAME:12B7`, `ZMINIGAME:12CD` - Raoh needs no man's help returning to the heavens - The plain “go to heaven” weakens the grandiose parody and its callback to `ZMINIGAME:1167`. - `I, Raoh, shall return` / `to the heavens unaided!`
-- [ ] `AYUM0010:60ED–6107` - Hayate recalls Risa's earlier nickname - “Didn't you say” seems to address Miki, though Risa made the boast. - `Wasn't it "Demon"` / `a moment ago…?`
-- [ ] `AYUM0020:4C5–4E3` - Nagi twists Hayate's いよいよ into 嫌々 - The reluctance survives but the sound play is lost. - `"This is it"? More like` / `"This is the pits."`
-- [ ] `AYUM0020:46DD–472E` - The narrator recaps the casting - The inverted sentence is stiff before the narrator's teasing. - `Hayate's been cast as Romeo…` / `opposite Segawa` / `as Juliet.`
+- [x] ADD0000:37B/ADD0000:3A3 - dangling participial opening is awkward; suggest "He's just a college student{lf}in a run-down apartment."
+- [x] ADD0000:AE6/ADD0000:B08 - "Raise me" sounds like child-rearing; suggest "please train me to be{lf}a proper maid♪"
+- [x] ADD0000:37B7 - "It's not wrong… maybe" sounds translated; suggest "No, I got it right… I think."
+- [x] ADD0000:407A - "Strong" too literal for gaming skill; suggest "You're really good, Master!"
+- [x] ADD0000:41C2/ADD0000:41D8 - "Getting late into the night" unidiomatic; suggest "Oh, it's getting quite{lf}late, isn't it?"
+- [x] ADD0000:5290/ADD0000:52B4 - stiff backpedal; suggest "Oh, well… I was just{lf}wondering, that's all…"
+- [x] ADD0000:59B0/ADD0000:59D6 - cumbersome doubt; suggest "I really don't think{lf}it is, though…"
+- [x] ADD0000:7DE9/ADD0000:7E07 - stiff tease; suggest "But… hee hee, you looked{lf}pretty cute asleep, you know?"
+- [x] ADD0000:8439/ADD0000:845F, ADD0000:AE52/ADD0000:AE78 - "studied all sorts from" reads awkwardly; suggest "Hermione learned a lot{lf}from the maid handbook."
+- [x] ADD0000:86F0/ADD0000:8704 - "Maids don't do fighting" unnatural; suggest "Maids don't fight,{lf}do they…?"
+- [x] ADD0000:9DA8 - cut-off "ye…" looks like a typo; suggest "I haven't even brushed you…"
+- [x] ADD0000:B125/ADD0000:B149 - formal restatement too close to Hayate's slip; suggest "Um… if I may, I don't believe{lf}maids are meant to fight…" (kept: already fixed; differs from Hayate's slip)
+- [x] ADD0000:BD49/ADD0000:BD71 - overly literal, no closing punctuation; suggest "On days like this, one longs{lf}to take tea on the balcony."
+- [x] ADD0000:C0AB/ADD0000:C0D3 - "I'm the one who is cooked for" cumbersome; suggest "I'm usually the one being{lf}served, you know…"
+- [x] ADD0000:C5B8/ADD0000:C5E0 - awkward, softens smugness; suggest "As if anything I made could{lf}possibly taste bad. Ohoho…" (kept: already fixed; current line reads well)
+- [x] ADD0000:CEEC - "How indulgent you are" ambiguous; suggest "You do spoil yourself, Master!"
+- [x] ADD0000:EF71/ADD0000:EF93 - "Tell me anything you want" sounds like confiding; suggest "Master! Ask me to do{lf}anything you like!"
+- [x] ADD0000:104A9/ADD0000:104CF - "How was life with me for you?" cumbersome; suggest "Master… what was it like{lf}living with me?"
+- [x] ADD0000:106C1/ADD0000:106E9 - "Even just kinda" interrupts awkwardly; suggest "But, Master… knowing you{lf}had fun, even just "kinda"…"
+- [x] ADD0000:10A36/ADD0000:10A5E - "Please enjoy the main scenario" too literal; suggest "For that sort of thing,{lf}please play the main story!"
+- [x] ADD0000:11234/ADD0000:1125C - infinitive fragment stiff; suggest "I had to go and trip in front{lf}of you one last time, Master…"
+- [x] ADD0000:112C1 - "How embarrassing" loses the pause; suggest "I'm so… embarrassed."
+- [x] ADD1000:FB/ADD1000:123 - awkward, missing closing punctuation; suggest "It's got nothing, NOTHING{lf}to do with the main story."
+- [x] ADD1000:6DF/ADD1000:707 - "My food for the whole week" exaggerates; suggest "Those were my side dishes{lf}for the week! Now what?!" (kept: already fixed in earlier round)
+- [x] ADD1000:A77/ADD1000:A9F - fragmented self-correction; suggest "How can I feed a tiger…{lf}I mean, a cat, on my pay?!"
+- [x] ADD1000:D06/ADD1000:D28 - "With owner Hayate" reads like a caption; suggest "Tama lives with his owner,{lf}Hayate, in a studio apartment…"
+- [x] ADD1000:31F6/ADD1000:3212 - unnatural; suggest "We can barely scrape by{lf}as it is, just the two of us…"
+- [x] ADD1000:3805/ADD1000:3827 - "You broke owner" lacks bite; suggest "What, no milk, you{lf}penniless excuse for an owner?"
+- [x] ADD1000:3E61 - "Job magazine" unnatural; suggest "Hand me those job listings."
+- [x] ADD1000:5668/ADD1000:5690 - "working himself pretty late" unidiomatic; suggest "(…Man, he's still hard at it{lf}this late…)"
+- [x] ADD1000:6334 - "Now knowing Hayate's heart" overly literary; suggest "Knowing how Hayate felt…"
+- [x] ADD1000:6CF7 - awkward word order; suggest "I'm sure even we can…"
+- [x] ADD1000:7DC2-ADD1000:7E1D - repeats "days", loses the brevity; suggest "But all he can think of is…{lf}those few days he spent{lf}with Shiranui…"
+- [x] ADD1000:8BAF/ADD1000:8BCD - "I'm wishing him happiness" too formal for Tama; suggest "I just want him{lf}to be happy, is all…!"
+- [x] ADD1000:8C4E - "You go live happy" forced; suggest "You be happy now, got it?"
+- [x] ADD1000:925A/ADD1000:9282 - stilted inverted syntax; suggest "Milady and Shiranui get into{lf}the waiting Rolls-Royce."
+- [x] ADD2000:1CAC/ADD2000:1CC4 - "please try me properly" awkward; suggest "Even if it's a pain,{lf}please give me a fair trial!"
+- [x] ADD2000:25CC - "working bike deliveries" unnatural; suggest "I was making bike deliveries…"
+- [x] ADD2000:2609/ADD2000:2627 - "Got a stamp" sounds like a postage stamp; suggest "and the recipient stamped{lf}my delivery slip!"
+- [x] ADD2000:2918/ADD2000:293E - clunky, drops the bicycle; suggest "…Let's see… He really was{lf}making deliveries by bike~"
+- [x] ADD2000:368C - should follow the corrected anniversary callback (3300/331A now "anniversary of Nello's death"); suggest "On Nello's memorial day, too~"
+- [x] ADD2000:5151/ADD2000:516B - "That cheesy of a line" awkward; suggest "W-was my line really…{lf}that cheesy…?"
+- [x] ADD2000:5F21/ADD2000:5F49 - "Gazing at me so hotly" sounds translated; suggest "Such a smoldering gaze…{lf}Why, you'll make me blush."
+- [x] ADD2000:80FF/ADD2000:811F - detached names awkward; suggest "Did Hayata-kun kidnap{lf}Sanzenin-kun?"
+- [x] ADD2000:8B61/ADD2000:8B75 - "We'll consider all sorts" sounds unfinished; suggest "Oh, don't worry,{lf}we'll weigh our options."
+- [x] ADD2000:983D - "Half-hearted" suggests lack of enthusiasm; suggest "How can you be so casual?!"
+- [x] ADD2000:9E98 - "I'm truly sorry" weakens the ominous refrain; suggest "Hayata-kun… What a shame."
+- [x] ADD2000:AB88 - "Yeah, it is" lacks an antecedent; suggest "…I suppose so." (kept: already fixed; antecedent now clear)
+- [x] ADD2000:AF9F/ADD2000:AFC1 - trailing "though" redundant after "In exchange"; suggest "you'll work for the Sanzenin{lf}family as a maid."
+- [x] ADD3000:12AE - "Racking up points quietly" too literal; suggest "I'll take what I can get!"
+- [x] ADD3000:160F/ADD3000:162F - "That's your dumb reason?" too blunt for Hayate; suggest "…That's the best reason{lf}you could come up with?"
+- [x] ADD3000:2476 - "Are you actually bad?" loses tact; suggest "Sensei, are you any good?" (kept: same row fixed via P48 wording)
+- [x] ADD3000:258A/ADD3000:25A4 - repetitive; suggest "The hand ended with{lf}everyone in tenpai."
+- [x] ADD3000:467E - "It washed out" literal; suggest "Ahh, another draw."
+- [x] ADD3000:4DB5 / ADD3000:4DDB - "That 'isn't it obvious' face" reads awkwardly; suggest "Um, how can you say that{lf}with such a straight face…"
+- [x] ADD3000:5C44 - "Fresh young girl" sounds unnatural; suggest "I'm still young and gorgeous!"
+- [x] ADD3000:70DA - bare "Come…" awkward; suggest "Come on…"
+- [x] ADD3000:797D / ADD3000:7997 - sleep-talk should echo 75A1 verbatim; suggest "Mumble… I'm the ultimate{lf}mahjong player~…" (kept: already echoes 75A1 "queen of mahjong")
+- [x] ADD3000:7BC9 / ADD3000:7BED - "Sleeping so comfy" awkward; suggest "She looks so cozy napping{lf}in the middle of class~."
+- [x] ARM9:8BB04 - "Part-Time Life" obscures the job; suggest "Tama's Part-Time Job"
+- [x] ARM9:8BC94 - repeated "voices" clunky; suggest "System and unused voices added{lf}to the Gallery!"
+- [x] ARM9:8EC64 - more of Saku's comic indignation; suggest "Aw, c'mon, that's cruel~" (kept: already fixed)
+- [x] ARM9:8EDC4 - keep the stammer on the insult; suggest "Wha… i-idiot!" (kept: already fixed)
+- [x] ARM9:8F024 / ARM9:8F164 - keep the drawn-out plea; suggest "Hina-emooon!" (kept: already fixed)
+- [x] ARM9:8F034 - prompt sounds clipped; suggest "Did you use sleep mode?" (kept: already fixed)
+- [x] ARM9:8F5DC / ARM9:8F794 - "Life, see…" unnatural; suggest "See, the thing about life…" (kept: already fixed)
+- [x] ARM9:8F67C / ARM9:8F988 - "Prize money, prizes…" repetitive; suggest "Cash, prizes, that stuff…" (kept: already fixed)
+- [x] ARM9:8F6B8 / ARM9:8FA50 - avoid abbreviated "OK"; suggest "A-are you all right~…?" (kept: already fixed)
+- [x] ARM9:9011C - "Please don't mind it" sounds translated; suggest "Please don't worry about it" (kept: already fixed)
+- [x] ARM9:90400 - "As expected" detached; suggest "That's Hayate-sama for you!" (kept: already fixed)
+- [x] ARM9:905B4 - "Show Hayate-kun my best" unidiomatic; suggest "Show Hayate-kun what I can do" (kept: already fixed)
+- [x] ARM9:90854 - "This isn't my character" sounds like a casting error; suggest "That's so out of character!"
+- [x] ARM9:90B0C - "Touching me so casually…" too literal; suggest "Who said you could touch me…?"
+- [x] ARM9:90EB4 - "Touching me so casually…" too literal; suggest "Who said you could touch me…?"
+- [x] ARM9:90E3C - "this hand" sounds detached; suggest "I'll never let go of your hand"
+- [x] ARM9:91668 - could carry more of Saku's brashness; suggest "Comedy gods, ya went too far!"
+- [x] ARM9:91860 - inverted English strained; suggest "Walk through life… with me…"
+- [x] ARM9:91B38 - "stronger than now" awkward; suggest "I'll grow even stronger…"
+- [x] ARM9:91CC0 - "my luck is rock bottom" sounds translated; suggest "I'm all out of luck today"
+- [x] ARM9:91DA0 - "my luck is rock bottom" sounds translated; suggest "I'm all out of luck today"
+- [x] ARM9:91F7C - loses Saku's Kansai delivery; suggest "Stay put, ya hear? Don't move."
+- [x] ARM9:922BC - "Ask me anything" reads as questions; suggest "Anything you wish… just ask."
+- [x] ARM9:9235C - "ya'll" suggests the ruled-out Southern dialect; suggest "Move and ya melt to pieces!"
+- [x] ARM9:925DC - "I'd worry so, with just Nagi" unnatural; suggest "I'd worry if Nagi were alone."
+- [x] ARM9:9261C / ARM9:9267C - punchline weakened; suggest "Never honest. Gotta love it." (kept: matches prologue callback wording)
+- [x] AYUM0010:464 / AYUM0010:486 - keep title form from 330; suggest "It doesn't have to be{lf}The Town Musicians of Bremen…" (kept: 486 kept; 330 matched to prologue title)
+- [x] AYUM0010:70C / AYUM0010:734 - "in question herself" awkward; suggest "Meanwhile, the girl they{lf}keep calling "Hamster"…"
+- [x] AYUM0010:103A / AYUM0010:1060 / AYUM0010:109B - stiff jab; suggest "Wait a minute. Why are you{lf}taking a bath when everyone" / "else is still at school?"
+- [x] AYUM0010:3476 / AYUM0010:3FD0 / AYUM0010:4981 / AYUM0010:55D5 - "Okay, measuring" mechanical; suggest "Okay, let's measure it~!"
+- [x] AYUM0010:3B64 / AYUM0010:3B84 - "Flying it negative" unidiomatic; suggest "It's even harder to get{lf}a negative score!"
+- [x] AYUM0010:4276 / AYUM0010:4298 - too literal; suggest "Well… what do butlers have{lf}to do with paper planes…?"
+- [x] AYUM0020:1ED / AYUM0020:20B - nested "day" repeated; suggest "and the festival play{lf}was about to be chosen."
+- [x] AYUM0020:4C5 / AYUM0020:4E3 - "this is a drag, for me" forced; suggest ""This is it"? I'm only here{lf}because I have to be." (kept: used P1217 pun version instead)
+- [x] AYUM0020:1A59 / AYUM0020:1A7D - fragments read like labels; suggest "Katsura-san's bouquet is mine!{lf}All mine!"
+- [x] AYUM0020:2EB0 - "Nice to work with you" stiff; suggest "Can't wait to work with you~!"
+- [x] AYUM0020:3206 / AYUM0020:322E - "at rehearsals from tomorrow" awkward; suggest "Rehearsals start tomorrow.{lf}Give it your all, everyone!"
+- [x] AYUM0020:3A4F / AYUM0020:3A6B - restore Nagi's stammer; suggest "(H-how can he act out{lf}a play like that?!)"
+- [x] AYUM0020:46DD / AYUM0020:472E - unnatural word order; suggest "Segawa's co-star…{lf}in Romeo and Juliet…{lf}is none other than Hayate."
+- [x] AYUM0020:4ABE / AYUM0020:4B3A - "Where is Ayumu's tomorrow?" translated-sounding; suggest "…Which way to Ayumu's future?{lf}Straight ahead, thank you!"
+- [x] AYUM0030:2F6 / AYUM0030:31A - "Starting today… begin" redundant; suggest "Today we start rehearsing{lf}for the festival."
+- [x] AYUM0030:F29 / AYUM0030:FD6 - question restarts and comma splice; suggest "…How about we practice{lf}the scene where Juliet falls{lf}off the balcony and Romeo{lf}swoops in to save her~?"
+- [x] AYUM0030:12A3/AYUM0030:12C5 - direct address makes the shift to monologue abrupt; suggest "I wonder where Segawa-san{lf}will land first…?"
+- [x] AYUM0030:3A78/AYUM0030:3A98 - isolated name after full stop stiff for Izumi; suggest "Ooh~, that's my Hayata-kun!{lf}[blank]"
+- [x] AYUM0030:4B17/AYUM0030:4B3F - "meaningful practice" too academic; suggest "…But did any of that{lf}actually help…?"
+- [x] AYUM0030:502C - "thank you for your work" too formal; suggest "Thanks for today, everyone!"
+- [x] AYUM0030:50E4/AYUM0030:5106 - dangling "Tomorrow~." fragment; suggest "Well, Hayata-kun,{lf}see you tomorrow~!"
+- [x] AYUM0040:2DB/AYUM0040:2FF - passive "a figure is seen" clinical; suggest "Hayate spots someone{lf}coming his way."
+- [x] AYUM0040:129A/AYUM0040:12C0 - "this, that" unfinished, weak irritation; suggest "What, Hayate? How many times{lf}must I hear "since we're out"?"
+- [x] AYUM0040:1EAF/AYUM0040:1ED1 - "standing tall like a statue" loses the confrontational stance; suggest "Muttering to themselves,{lf}feet planted wide apart…"
+- [x] AYUM0040:207C - "Hear Nishizawa-san's inner voice" cumbersome; suggest "Hear Nishizawa-san's thoughts" (kept: used P13 wording for both choices)
+- [x] AYUM0040:22F5/AYUM0040:231D - "Talk to her carelessly" unnatural; suggest "Startle her and she'll lose{lf}focus. Then we're doomed!"
+- [x] AYUM0040:41D3 - "You don't need to" loses Nagi's smug certainty; suggest "I already know!"
+- [x] AYUM0040:4D63/AYUM0040:4D89 - awkward "either way" placement; suggest "(Either way, as long as{lf}Sanzenin-chan's around…)"
+- [x] AYUM0040:4E43/AYUM0040:4F20 - fragmented plan hard to follow; suggest "(Maybe I should back off…){lf}(When Hayate-kun's alone…)" / "(I could try crashing into{lf}him again then… right?)"
+- [x] AYUM0040:7167/AYUM0040:718F - "Fix your lack of exercise" mechanical; suggest "you'd get some much-needed{lf}exercise too, Milady."
+- [x] AYUM0050:A92/AYUM0050:AF7 - comma makes Sanzenin-chan sound addressed; suggest "(Wait… Does Sanzenin-chan…)" / "(only know bowling from{lf}video games…?)"
+- [x] AYUM0050:F1E/AYUM0050:F46 - "No, they won't" doesn't answer "they're fine"; suggest "No, they're not! They're{lf}way too big on you!"
+- [x] AYUM0050:1679 - "How is it unlike other balls?" stiff for Nagi; suggest "How's this ball different?"
+- [x] AYUM0050:321B / AYUM0050:323F - "overcome a path" awkward; suggest "a path of trials I must{lf}walk sooner or later…!"
+- [x] AYUM0050:3361 - "First ball: released!" mechanical; suggest "Nagi lets her first ball fly!"
+- [x] AYUM0050:375B / AYUM0050:377F - colon loses indignant demand; suggest "All the pins in one throw!{lf}That's a strike, isn't it?!"
+- [x] AYUM0050:38FD / AYUM0050:3911 - "Even if you ask me why…" stiff; suggest "Well, Milady…{lf}how do I put this…?"
+- [x] AYUM0050:426F - "Totally half-hearted" awkward as a choice; suggest "Barely try"
+- [x] AYUM0050:45FB / AYUM0050:461B - "actually, it is" vague referent; suggest "Oh, I'm not that…{lf}Actually, I AM that good!"
+- [x] AYUM0050:7241 / AYUM0050:7265 - "scores ordinary" unidiomatic; suggest "An ordinary girl like you{lf}gets an ordinary score. So?"
+- [x] AYUM0050:77CC / AYUM0050:77F2 - "A little clumsy, ordinary ME" awkward; suggest "Who gets the prince?{lf}Plain, slightly clumsy ME!"
+- [x] AYUM0050:785D / AYUM0050:7885 - calls Nagi a role; suggest "Your bit part as my rival{lf}ends right here!"
+- [x] AYUM0050:8C8C / AYUM0050:8CB4 - dangling "yet" sounds translated; suggest "In a game, I could bowl{lf}a perfect 300 in my sleep…!"
+- [x] AYUM0050:937A / AYUM0050:93A2 - makes the spares themselves miss; suggest "No gutter balls, but Ayumu{lf}keeps just missing the spare."
+- [x] AYUM0050:93DF / AYUM0050:9405 - "contest for rankings" bureaucratic; suggest "By now, no one cared{lf}who was beating whom…"
+- [x] AYUM0050:A959 / AYUM0050:A97D - participial fragment dilutes the reaction; suggest "Such a sensible conclusion…{lf}from you, Milady…?"
+- [x] AYUM0050:AB28 / AYUM0050:AB4C - unnatural word order; suggest "I'm getting pretty used to{lf}the weight of the ball."
+- [x] AYUM0050:AFD9 / AYUM0050:AFF7 - overly literal narration; suggest "For all her enthusiasm,{lf}Ayumu had mixed feelings."
+- [x] AYUM0050:B2A6 / AYUM0050:B2CE - cumbersome; suggest "(pretty much a third wheel{lf}here…?)"
+- [x] AYUM0050:B596 / AYUM0050:B5BE - "release point a bit earlier" mechanical; suggest "Hmm, maybe you should let go{lf}a little sooner…"
+- [x] AYUM0050:E8BC / AYUM0050:E8E2 - "hugging it" / "swing it big" awkward; suggest "Cradle it from underneath,{lf}then give it a big swing…"
+- [x] AYUM0050:EC45 / AYUM0050:EC6D - "you'll throw steady" awkward; suggest "You don't need much strength{lf}to keep it steady this way."
+- [x] AYUM0050:F318 / AYUM0050:F32E - "Is this the feel?" unnatural; suggest "Like this…?{lf}Is this how it should feel…?"
+- [x] AYUM0050:FF4B / AYUM0050:FF71 - awkward inverted word order; suggest "(Milady really ought to{lf}thank Nishizawa-san…)"
+- [x] AYUM0050:104E4 / AYUM0050:1050C - indirect wording softens the admonition; suggest "You really ought to thank{lf}Nishizawa-san properly."
+- [x] AYUM0050:10AD7 / AYUM0050:10AFF - "picking on the language" unnatural; suggest "Please don't pick a fight{lf}with the dictionary!"
+- [x] AYUM0050:12E51 / AYUM0050:12E75 - "Virtual-world bowling" cumbersome; suggest "Heh heh… Nobody beats me{lf}at virtual bowling!"
+- [x] AYUM0050:14EE5 / AYUM0050:14F05 - "hardly comes up" weakens the fourth-wall jab; suggest "…What's any of this got to do{lf}with the Grand Stage Festival?"
+- [x] AYUM0060:2AA / AYUM0060:2D2 - "heirs" implies inheritance; suggest "Hakuo Academy, where all{lf}the rich kids go to school."
+- [x] AYUM0060:853 / AYUM0060:879 - "we two" too formal for Ayumu; suggest "…And if I'm lucky… m-maybe{lf}we could go out together…"
+- [x] AYUM0060:8EB..AYUM0060:960 - "If you want to retort" mechanical; suggest "…"That's a good reason?"{lf}If that's what you're thinking…" / "Take it up with her,{lf}not me."
+- [x] AYUM0060:1125/114D - "blew a chance" slightly unnatural; suggest `…You missed your chance,{lf}Nishizawa-san.`
+- [x] AYUM0060:16AC - "Whatever" too casual for Risa; suggest `No matter.`
+- [x] AYUM0060:190A/1930 - "Quite the keen insight" awkward; suggest `Oho! Most perceptive{lf}of you, I must say.`
+- [x] AYUM0060:202F/2051 - mock-formal question sharpens Risa's deadpan; suggest `A pain indeed.{lf}Shall we flee?`
+- [x] AYUM0060:2EE8/2F06 - vocative interrupts Ayumu's rhythm; suggest `But I bet you'd be great,{lf}Hayate-kun!`
+- [x] AYUM0060:37CF/37F5 - "fall into a fiery love" unidiomatic; suggest `(Romeo and Juliet…{lf}…fall madly in love…)`
+- [x] AYUM0060:3B28/3B3C - past tense breaks present-tense narration; suggest `Without thinking,{lf}she blurts it out.`
+- [x] AYUM0060:4282/42E5 - "As if" sarcastic, "I could never, after all" stiff; suggest `(…Me? Hayate-kun's Juliet…)` / `(…I guess I can't, huh?)`
+- [x] AYUM0060:4B7B/4BA1 - awkward double possessive; suggest `Call it women's intuition.{lf}Suddenly, it hits Segawa!`
+- [x] AYUM0060:53B5/53D7 - "clamps her mouth shut" loses the gesture; suggest `She covers her mouth,{lf}but it's too late.`
+- [x] AYUM0060:5730/5750 - fragment sounds stiff; suggest `Besides, you can't just{lf}decide that on the spot…!`
+- [x] AYUM0060:69C9/69E5 - "Pleased to work with you" unnatural; suggest `Oh, I-I look forward to{lf}working with you!`
+- [x] AYUM0060:8203 - stammer lost; suggest "O-oh no…!"
+- [x] AYUM0060:8BAD/AYUM0060:8BCB - flat; suggest "Leave it to me!{lf}I've got it all covered~!"
+- [x] AYUM0060:8D47/AYUM0060:8D6F - "heroine's seat" too literal; suggest "And so, Ayumu has landed{lf}the part of the heroine."
+- [x] AYUM0070:1E4/AYUM0070:20A - opening strained; suggest "Hayate and company rehearse{lf}in the park for a change."
+- [x] AYUM0070:C64/AYUM0070:C80 - translationese; suggest "And so, another day{lf}of practice begins."
+- [x] AYUM0070:EBA - unnatural; suggest "What are we practicing today?"
+- [x] AYUM0070:130A/AYUM0070:1326 - "start orthodox" unidiomatic; suggest "let's start with a staple…{lf}tongue twisters."
+- [x] AYUM0070:2717/AYUM0070:273B - "no naming sense" literal; suggest "Pixie Pyre-Summons… you sure{lf}can't name things… pfft…"
+- [x] AYUM0070:3392/AYUM0070:33B6 - inverted phrasing; suggest "Am I the only one who feels{lf}so empty inside?!"
+- [x] AYUM0070:472D/AYUM0070:4755 - awkward; suggest "And to you, dull Hayata-kun,{lf}I hereby award 100 points!"
+- [x] AYUM0070:55AE-5633 - inverted English cumbersome for a straight-man retort; suggest `But did that even count` / `as practice…?` / `That's what I'd like to know…` (kept: already fixed)
+- [x] AYUM0070:5F1D/5F33 - colon makes the festival read like a heading; suggest `Do give it your all at the{lf}Grand Stage Festival!` (kept: already fixed)
+- [x] AYUM0070:6B89/6BAD - possessive awkward across lines; suggest `It's… um… my little brother{lf}K-Kazuki's birthday soon!` (kept: already fixed)
+- [x] AYUM0070:7D9F - direct address gives the romantic choice more impact; suggest `Time with you, Nishizawa-san` (kept: already fixed)
+- [x] AYUM0070:85B8 - "Isn't it?" unnatural for そうですか？; suggest `Really?` (kept: already fixed)
+- [x] AYUM0070:8D1E - "Isn't it?" unnatural for そうですか？; suggest `Really?` (kept: already fixed)
+- [x] AYUM0070:868D-873C - topic-first construction awkward; suggest `I don't know many shops` / `that sell stuff boys like…` / `And it's kind of awkward` / `going in all by myself…` (kept: already fixed)
+- [x] AYUM0070:8DF3-8EA2 - same as 868D branch; suggest `I don't know many shops` / `that sell stuff boys like…` / `And it's kind of awkward` / `going in all by myself…` (kept: already fixed)
+- [x] AYUM0070:9AF7-9BA6 - same as 868D branch; suggest `I don't know many shops` / `that sell stuff boys like…` / `And it's kind of awkward` / `going in all by myself…` (kept: already fixed)
+- [x] AYUM0070:8AFD - "too blunt" awkward for money; suggest `Cash is a bit too real, huh?` (kept: already fixed)
+- [x] AYUM0070:9E31-9EA4 - "neighborhood and such" unnatural; suggest `I'd often see boys my age` / `in my neighborhood…` / `playing with their dads` / `and things like that…` (kept: already fixed)
+- [x] AYUM0071:74C/AYUM0071:774 - awkward construction; suggest "(…But if I'm showing it to{lf}Hayate-kun… but, but, but…!)" (kept: current order matches the Japanese)
+- [x] AYUM0071:B78/AYUM0071:BA0 - "forcing myself into" suggests fit; suggest "(I don't want to try too hard{lf}to look grown-up, either…)" (kept: already fixed)
+- [x] AYUM0071:2697/AYUM0071:26BF - "poke at that part" literal; suggest "It's okay, Hayate-kun.{lf}I'll let that one slide…" (kept: already fixed)
+- [x] AYUM0071:3688/AYUM0071:36B0 - "a micro brief" awkward; suggest "a mannequin in tiny briefs{lf}stood tall and proud." (kept: already fixed)
+- [x] AYUM0071:3D82/AYUM0071:3DE7/AYUM0071:3E0D - comma splice/fragment; suggest "women's swimwear section." / "I can't relax. One wrong look{lf}and I'll get arrested…" (kept: already fixed; second box reads fine)
+- [x] AYUM0071:4912/AYUM0071:4938, AYUM0071:55A6/AYUM0071:55CC - double negative; suggest "Every guy loves seeing his{lf}girlfriend in a swimsuit!" (kept: already fixed)
+- [x] AYUM0071:615F/AYUM0071:6175 - doubled intensifier; suggest "Nishizawa-san, it suits you{lf}so well…" (kept: already fixed)
+- [x] AYUM0071:6BEC/AYUM0071:6C14 - unnatural; suggest "W-well… um… I get embarrassed{lf}when you look at me that long…" (kept: already fixed)
+- [x] AYUM0071:70F5/AYUM0071:7117 - awkward; suggest "No, really, Nishizawa-san.{lf}In that swimsuit, you look…" (kept: current reads fine; suggestion clashes with next box)
+- [x] AYUM0071:725A/AYUM0071:7282 - incomplete comparative; suggest "Like… the more I look,{lf}the more my temperature rises…"
+- [x] AYUM0071:7D15/AYUM0071:7D35 - dull joke; suggest "Or a romance manga where{lf}the couple gets nowhere…!" (kept: already fixed)
+- [x] AYUM0071:8408 - loses apology; suggest "Sorry I made you tag along." (kept: already fixed)
+- [x] AYUM0071:8705/AYUM0071:8729 - sounds translated; suggest "Wow… so this is how{lf}women shop…" (kept: current natural and keeps すごい)
+- [x] AYUM0071:94BE/AYUM0071:94E6 - "try-it-out corner" awkward; suggest "Oh! We can try it out{lf}over here!" (kept: already fixed)
+- [x] AYUM0071:9B0D - stiff; suggest "No fair! Why's it always me?" (kept: already fixed)
+- [x] AYUM0071:A0C5/AYUM0071:A0E7 - literal topic fragment; suggest "Do you happen to know{lf}which club Kazuki-kun likes…?" (kept: already fixed)
+- [x] AYUM0071:B194/AYUM0071:B1B0, AYUM0071:B553/AYUM0071:B575, AYUM0071:B92A/AYUM0071:B944 - "I suppose, after all" unnatural; suggest "A date…{lf}I guess." / "A moe event…{lf}I guess." / "Boring…{lf}I guess." (kept: already fixed)
+- [x] AYUM0071:C428 - too defiant; suggest "I went ahead and took it…" (kept: already fixed)
+- [x] AYUM0071:CFB9 - stiff; suggest "I'll be there to watch, too!" (kept: already fixed)
+- [x] AYUM0080:F0C/F2C - "It's true I got to meet you" too conversational for the theatrical lines; suggest `…Yet it was that very star…{lf}that brought me to you…` (kept: already fixed)
+- [x] AYUM0080:3194/31BA - "I'm a capable girl" stiff for Ayumu's inner voice; suggest `(And show Hayate-kun{lf}what I can do…)` (kept: already fixed)
+- [x] AYUM0080:35CA - "Instant memory" unnatural; suggest `Heh heh… It's a recall test.` (kept: already fixed)
+- [x] AYUM0080:4C01/4C23 - "Instant memory stuff" repeats awkward term; suggest `Well… I'm pretty good at{lf}quick recall and all that.` (kept: already fixed)
+- [x] AYUM0080:53B6/53DA - "Don't sweat the details" softens Miki's smug game-themed dismissal; suggest `Question it and you lose,{lf}Hayata-kun.` (kept: already fixed)
+- [x] AYUM0080:66B0/66C8 - consecutive "but… But" awkward, she addresses Hayate directly; suggest `when I heard you were in it,{lf}Hayate-kun…` (kept: already fixed)
+- [x] AYUM0080:6F5B/6F83 - third person while addressing Ayumu sounds unnatural; suggest `I want you to enjoy the play{lf}to the fullest, Nishizawa-san.` (kept: already fixed)
+- [x] AYUM0080:70AF-710A - repeated "But… but…" awkward; suggest `(…But that's only because…){lf}(…Hayate-kun is Romeo…){lf}[blank]`
+- [x] AYUM0080:72BB/72E1 - restore reciprocal "too" and hesitation; suggest `I'd like to practice too,{lf}Nishizawa-san… just us two…`
+- [x] AYUM0080:7757/777F - two participial phrases leave narration hanging; suggest `As quietly as he can,{lf}he melts into the night…`
+- [x] AYUM0080:85EE/860E - "a bit more of a gentle step" cumbersome; suggest `…Try taking that step{lf}a little more gently…`
+- [x] AYUM0080:8868 - "Huh-uh?" reads as a negative; suggest `Huh… Wait, what?!`
+- [x] AYUM0080:891B/8943 - "Do it the way you feel" awkward, keep Ayumu's echo; suggest `…Take it slow. Just do{lf}what feels right to you.`
+- [x] AYUM0080:89BB - echo of the above; suggest `…What feels… right to me…`
+- [x] AYUM0080:977A - third person feels distant; suggest `…Thanks to you, Hayate-kun…` (kept: already fixed)
+- [x] AYUM0080:A0F4/A10C - direct address conveys the realization better; suggest `…Hayate-kun… you feel{lf}the same way I do…`
+- [x] AYUM0080:A6F1/A713 - loses emphasis on their time together; suggest `Hayate and Ayumu quietly{lf}savored their time together.`
+- [x] AYUM0090:306 - sung line sounds forced; suggest `Oh, what fun~ Tomorrow's the{lf}Grand Stage Festival~♪`
+- [x] AYUM0090:818 - too literal, misses alarm; suggest `(Yikes… Dad looks scary.)`
+- [x] AYUM0090:12D4/12FC - use "Sanzenin mansion" consistently; suggest `At the Sanzenin mansion,{lf}Hayate was getting ready.`
+- [x] AYUM0090:14BA/14D0 - clunky; suggest `Time sure flew by… and yet{lf}it feels like it's been ages…`
+- [x] AYUM0090:1B35 - "Take me and run away" too literal; suggest `…Run away… with me!!`
+- [x] AYUM0090:2090 - "Take me and run away" too literal; suggest `Run away with me!!`
+- [x] AYUM0090:221A - too commanding for polite Hayate; suggest `but please tell me why later!`
+- [x] AYUM0090:26D8/AYUM0090:26FE/AYUM0090:275B/AYUM0090:2779 - inverted, hard to follow; suggest "I'm sure Dad's going to try{lf}to split me and Hayate-kun up…" / "He'll send assassins{lf}after us!!"
+- [x] AYUM0090:3100/AYUM0090:311C - loses interrupted action, past tense; suggest "Hayate is about to touch{lf}the man's shoulder…"
+- [x] AYUM0090:3A0D/AYUM0090:3A33 - stiff inversion; suggest "Hayate nervously looks{lf}over at the man."
+- [x] AYUM0090:3B3F/AYUM0090:3B5D - bare "rot" blunt; suggest "…And… there's no mistaking it…{lf}…He's rotting…"
+- [x] AYUM0090:3CD4/AYUM0090:3CF4 - "Such people" formal; suggest "No, no… come on…{lf}There's no such thing as…"
+- [x] AYUM0090:3D60/AYUM0090:3D88/AYUM0090:3DBF - "leapt into Hayate's eyes" literal; suggest "But there, right before{lf}Hayate's eyes…" / "a horde of zombies."
+- [x] AYUM0090:40AC/AYUM0090:40D4 - detached third person; suggest "…Um… Nishizawa-san…{lf}…where does your father work…?"
+- [x] AYUM0090:53B1/AYUM0090:53D3/AYUM0090:543A - false start weakens; suggest "…Hayate-kun… I just wanted us{lf}to play Romeo and Juliet…" / "…That's all I wanted…"
+- [x] AYUM0090:680E - sounds resigned; suggest "Let's make the festival a hit!"
+- [x] AYUM0100:313/AYUM0100:33B - "show my face" implies shame; suggest "Sorry I couldn't make it{lf}to rehearsals, everyone…"
+- [x] AYUM0100:37A/AYUM0100:3A2/AYUM0100:3CD/AYUM0100:3E3 - stiff pep talk; suggest "You've all practiced so hard…{lf}Today's your chance…" / "to show us everything{lf}you've got!"
+- [x] AYUM0100:941/AYUM0100:95B - redundant, soft; suggest "Hey, Ayumu.{lf}Let me finish!!"
+- [x] AYUM0100:F93/AYUM0100:FB7 - third-person address; suggest "…Hayate-kun, the way you said{lf}that tells me plenty."
+- [x] AYUM0100:10ED/AYUM0100:1111 - sounds like travel update; suggest "Anyway, we made it to the{lf}festival in one piece…"
+- [x] AYUM0100:1BB6/AYUM0100:1BDC - "not yet seated" too broad; suggest "Guests still outside the{lf}auditorium, please hurry in."
+- [x] AYUM0100:1EF2/AYUM0100:1F16 - misreading across break; suggest "The festival curtain rises{lf}on Romeo and Juliet."
+- [x] AYUM0100:20B5/20D7 - dangling modifier makes the tale sound born into the era; suggest `The tale of two lovers{lf}born into that age…`
+- [x] AYUM0100:2F37/2F55 - awkwardly reordered; suggest `(…I'm… I'm in a play…{lf}with Hayate-kun…)`
+- [x] AYUM0100:312C/3152 - inverted question sounds unnatural; suggest `And what of Nagi and company,{lf}watching Hayate onstage…?`
+- [x] AYUM0100:32C7-332C - "Nagi finds out" loses the deliberate disclosure; suggest `…Hmm… This is usually when{lf}someone tells Nagi and…{lf}…all heck breaks loose, but…`
+- [x] AYUM0100:3BC7/3BE1 - "it was" shifts tense; suggest `So smoothly it's{lf}almost scary…`
+- [x] AYUM0100:3E0C/3E34 - "a page of youth" stiff; suggest `(A moment of my youth…{lf}a gift from God just for me…)`
+- [x] AYUM0100:6933/6957 - generic "paper" loses wet washi; suggest `Wet washi paper appears{lf}and sticks to his face.`
+- [x] AYUM0100:6BBE/6BE4 - keep the same term in the retort; suggest `W-wet washi paper… That's{lf}no joke, seriously…`
+- [x] AYUM0100:7374/7390 - inverted narration unnatural; suggest `Hayate rushes over{lf}to help Ayumu.`
+- [x] AYUM0100:7491/74B9 - "shard of the potted plant" implies the plant shattered; suggest `He trips over a piece of the{lf}broken flowerpot and stumbles.`
+- [x] AYUM0100:84B3/AYUM0100:84CF - stiff for tender reunion; suggest "…And here we are…{lf}together once more."
+- [x] AYUM0100:850A/AYUM0100:8524 - cumbersome; suggest "No matter…{lf}where we may be…"
+- [x] AYUM0100:8F75/AYUM0100:8F9B - unidiomatic; suggest "(Using the play as an excuse{lf}to kiss him…)"
+- [x] AYUM0100:AC2D/AYUM0100:AC51 - unfinished, drops stammer; suggest "A-anyway, I'll go see{lf}for myself at Hakuo Academy!!"
+- [x] AYUM0100:D98F - unnatural; suggest "It's that guy from Dad's work!"
+- [x] AYUM0100:DEF3/DF0F - "another hard day of guarding" sounds laborious; suggest "Back on guard duty!{lf}I'll give it my all today!"
+- [x] AYUM0100:E79E/E80B - stiff; suggest "Ayumu never got a chance{lf}to talk to Hayate…" / "and the day of the festival{lf}came to a close."
+- [x] AYUM0100:EC1F/EC43 - "skipped the festival" implies not attending; suggest "(…Milady didn't take part{lf}in the festival, so…)" (kept: already fixed)
+- [x] AYUM0100:F64D/F667 - "made a great memory" unidiomatic; suggest "(…The festival gave me{lf}some great memories, but…)"
+- [x] AYUM0100:10040/1005A - "your help up to yesterday" mechanical; suggest "Thank you for all your help{lf}through yesterday's show."
+- [x] AYUM0100:10C70/10C98 - "dally with" has romantic connotation; suggest "No time to stand around here{lf}humoring the Hamster."
+- [x] AYUM0100:10CD7 - "Let's go home" softens Nagi; suggest "We're going home, Hayate."
+- [x] AYUM0100:10EB8/10ED4 - clipped; suggest "…Um, Milady… when will you{lf}have time for 10 games?"
+- [x] AYUM0100:1163A/1165E - closing narration awkward; suggest "Will fate let their paths{lf}cross again someday?"
+- [x] BUTLERAS0:38F/3B7 - "everyone's proper consent" bureaucratic; suggest "Of course, I'd have to get{lf}everyone's permission first…"
+- [x] BUTLERAS0:1B48 - trailing agreement ends with period; suggest "…Well… that's true, but…"
+- [x] BUTLERAS0:1D35/1D5B - "ran desperately" sounds panicked; suggest "Milady, you gave it your all{lf}to cross that finish line."
+- [x] BUTLERAS0:2137/2159 - "Your words are mysterious" suggests obscurity; suggest "…It's funny how your words{lf}make my worries melt away."
+- [x] BUTLERAS0:22EC - (to 2308) "with all my strength" sounds physical; suggest `I'll do everything I can{lf}to help you, Milady!`
+- [x] BUTLERAS1:41C - "this topic is OVER" stiff; suggest `Geez, we're DONE with this!!`
+- [x] BUTLERAS1:D3A - (to D5E) third-person address unnatural; suggest `I-I see… So that's how you{lf}feel, Hayate-kun…`
+- [x] BUTLERAS1:DB9 - (to DDF) formal, loses comic repetition; suggest `Th-that's enough of this!{lf}Let's just drop it already!`
+- [x] BUTLERAS1:E9F - (to EC7) "mom" adds gender; suggest `It's about a puppy who sets{lf}off alone to find his parents.`
+- [x] BUTLERAS1:2923 - softens 見損なったわ; suggest `…I thought better of you.` (kept: already fixed)
+- [x] BUTLERAS1:36F5 - (to 3789) quoted "try" less funny; suggest `shall I put that to the test?` / `What?{lf}A-a test…?`
+- [x] BUTLERAS1:39BF - (to 39E5) clipped command loses mock-casual tone; suggest `Hayate-kun, how about a chat{lf}in the council room later?`
+- [x] BUTLERAS2:1C2 - (to 1EA) third person awkward; suggest `I'd love to see you in{lf}Western clothes too, Isumi-san.`
+- [x] BUTLERAS2:794 - (to 7AC) capital "So" after comma, distant third person; suggest `so I think it'd be perfect{lf}for you, Isumi-san.`
+- [x] BUTLERAS2:18C6/18EE - "Practice looked so painful" obscures Hayate's concern; suggest "…Isumi-san, rehearsing after" / "exorcisms looked hard on you."
+- [x] BUTLERAS2:1B8E - missing hesitation; suggest "The Grand Stage Festival…{lf}I'll do my best."
+- [x] BUTLERAS2:1E0F/1E35 - "properly for me" sounds supervisory; suggest "…Please keep a close eye" / "on Nagi, won't you…"
+- [x] BUTLERAS2:2144 - "Uh, huh…?" may read as agreement; suggest "H-huh…?"
+- [x] BUTLERAS2:24F4 - "If that's so, then good" abrupt; suggest "…Oh… if you're sure…"
+- [x] BUTLERAS2:2C8D/2CB5/2CEC - awkwardly literal; suggest "But actually putting them on…" / "Well, that was something I…" / "had no idea about."
+- [x] BUTLERAS3:1541/2B91 - "Uh, huh?" may read as affirmative; suggest "H-huh?"
+- [x] BUTLERAS3:1F6C/1F94 - tangled; suggest "Sure, I thought Isumi-san" / "made a fine Princess Kaguya…"
+- [x] BUTLERAS3:2595 - softens Saku's warning; suggest "Don't ya forget it!"
+- [x] BUTLERAS3:2BBE/2BDE - "Lukewarm reaction?" reads like annotation; suggest "Sakuya-san… A bit lukewarm?" / "Or downright cold?"
+- [x] BUTLERAS4:87E/89E - "You and me, we match" sounds like outfits; suggest "We're a good match, I know it!{lf}You and me… We really are!!"
+- [x] BUTLERAS4:C17/C35/C6C - tangled double negative, "not into" too casual for Hayate; suggest "Of course, it's not like{lf}I have no interest in…" / "…d-dating girls…" (kept: already fixed)
+- [x] BUTLERAS4:19D1/19ED - third person sounds detached; suggest "…I see… So that's{lf}your answer, Hayate-kun…"
+- [x] BUTLERAS4:1A6B - "Uh, huh?" may read affirmative; suggest "H-huh?" (kept: already fixed)
+- [x] BUTLERAS4:34C9 - "Uh, huh?" may read affirmative; suggest "H-huh?" (kept: already fixed)
+- [x] BUTLERAS4:4EEB - "Uh, huh?" may read affirmative; suggest "H-huh?" (kept: already fixed)
+- [x] BUTLERAS4:21CD/21F5 - conflicting certainty; suggest "And as a council officer,{lf}I think she has some pull."
+- [x] BUTLERAS4:25C7/25EB/2620/2648 - awkward comparison, drops acting context; suggest "When I act with Segawa-san…{lf}Well, with you, Nishizawa-san…" / "I feel more relaxed, I guess…{lf}…more at ease…"
+- [x] BUTLERAS4:3E17 - "I'd say this is the one?" unnatural; suggest "Maybe this would do?"
+- [x] BUTLERAS4:4732/4758/4787 - "precious people" stiff; suggest "Milady and…{lf}you, Nishizawa-san…" / "both mean so much to me."
+- [x] BUTLERAS4:49EC/4A0E - mirror wording above; suggest "…Sanzenin-chan and I…{lf}We both mean so much to him…"
+- [x] BUTLERAS4:4F83/4F9B - third person weakens confrontation; suggest "…Hayate-kun, I had no idea{lf}you were like that…!" (kept: already fixed)
+- [x] BUTLERAS5:987/9A7 - "someone like Maria-san" distant; suggest "after all that, Maria-san…{lf}when you're this sad…"
+- [x] BUTLERAS5:CBA - (/CE2) "doing your own best" unidiomatic; suggest `For now, please concentrate{lf}on doing your best.`
+- [x] BUTLERAS5:1049 - (/10AC) consecutive "but" clauses; suggest `what you meant…{lf}But your feelings, Hayate-kun…`
+- [x] BUTLERAS5:16AA - (/16D2) "with a happy heart" too sentimental; suggest `to be happy about playing{lf}the heroine!`
+- [x] BUTLERAS5:18F6 - (/191C) makes Maria the problem; suggest `And Maria-san, your age{lf}isn't a problem either.`
+- [x] BUTLERAS5:2545 - "in spirit, I thought" stilted; suggest `I just meant you think{lf}like a teacher…`
+- [x] BUTLERAS5:30E5 - (/310D) "suspicious" undersells innuendo; suggest `Depending on how you take it,{lf}that sounds a bit naughty…`
+- [x] BUTLERAS5:314C - (/3172) repeated object sounds translated; suggest `But I understand how you{lf}feel, Hayate-kun.`
+- [x] BUTLERQS0:1B0 - (/1D8) "I have a bad feeling if" awkward; suggest `If this keeps up, I think{lf}I'm in trouble…`
+- [x] BUTLERQS0:A85 - (/AAB) "you were prince" incomplete; suggest `Hayate, say you're the prince{lf}and I'm not the heroine…`
+- [x] BUTLERQS0:DDB - (/DF7) passive stiff; suggest `If Hinagiku-san asked me{lf}to be in the play…`
+- [x] BUTLERQS0:F2C - (/F52) double negative weakens Nagi's boast; suggest `Hah! Once I get the hang of{lf}it, I'll improve in no time.`
+- [x] BUTLERQS0:1A9D - (/1AC5) "do kendo all cool" unnatural; suggest `I can't make kendo look cool{lf}like Hinagiku does…`
+- [x] BUTLERQS0:1AF8 - (/1B1E) passive stiff for Nagi; suggest `Even in the marathon, Hayate,{lf}you kept having to carry me…` (kept: already fixed)
+- [x] BUTLERQS1:212 - (/238) "fix Hinagiku-san's mood" awkward; suggest `I have to calm Hinagiku-san{lf}down fast…`
+- [x] BUTLERQS1:269 - (/28D) "something irreversible" clinical; suggest `or it'll be too late{lf}to make things right…!!`
+- [x] BUTLERQS1:62E/652 - stiff; suggest "Do I really have…{lf}no feminine charm?"
+- [x] BUTLERQS1:6FD/725 - trailing name sounds like direct address; suggest "Hinagiku-san sounds calm…{lf}but she's absolutely furious."
+- [x] BUTLERQS1:7DD - match the wording above; suggest "Speaking of feminine charm…"
+- [x] BUTLERQS1:AC7/AE1 - "Would I suit the prince more?" awkward; suggest "Do I suit the prince's part{lf}better than Snow White's?"
+- [x] BUTLERQS1:1338/135E - "mood needs fixing" mechanical; suggest "A-anyway, I've got to cheer{lf}Hinagiku-san up, fast!"
+- [x] BUTLERQS1:2708/2761 - unnatural word order; suggest "Hayate-kun, do you talk{lf}to other girls…" / "the way you talk to me?"
+- [x] BUTLERQS2:417/43D - lacks narrator's theatrical energy; suggest "Take over for Hayate{lf}and fire Isumi up again!"
+- [x] BUTLERQS2:A92/AB4 - "slow tempo" clinical; suggest "(Isumi-san really does{lf}take her time talking.)"
+- [x] BUTLERQS2:B9D/BBF - awkward; suggest "Why did you choose me…{lf}over Nagi… as the heroine?"
+- [x] BUTLERQS2:1186/11A6 - third-person name unnatural; suggest "Hayate-sama… it's true{lf}that you're strong…"
+- [x] BUTLERQS2:2073/209B - Isumi addresses him directly; suggest "Before you came, Hayate-sama,{lf}I was attacked several times…"
+- [x] BUTLERQS2:2739 - "Toward Isumi-san, I'd…" sounds translated - How I'd feel about Isumi-san…
+- [x] BUTLERQS3:445/BUTLERQS3:46D - tangled word order - Hayate Ayasaki! To win back{lf}Sakuya's trust…
+- [x] BUTLERQS3:FC1/BUTLERQS3:FE7 - "better off more ladylike" is awkward - I wonder if Sakuya-san{lf}should act more ladylike…
+- [x] BUTLERQS3:146A/BUTLERQS3:148C - "fix Sakuya-san's mood" unnatural - I need to cheer up{lf}Sakuya-san right now!
+- [x] BUTLERQS3:1A1B/BUTLERQS3:1A3B - awkward role question - Does Sakuya-san make{lf}a good Princess Kaguya…?
+- [x] BUTLERQS3:1CD2/BUTLERQS3:1CF6 - "a rare comedian's DVD" ambiguous - I got a DVD the other day{lf}of a comic ya hardly see~!
+- [x] BUTLERQS4:295/BUTLERQS4:2B3 - "get Nishizawa-san's good mood back" stiff - I've got to cheer up{lf}Nishizawa-san somehow…!
+- [x] BUTLERQS4:5B8/BUTLERQS4:5DE - "Hayate alone is unreliable" too categorical - I'm worried about Hayate{lf}on his own, so help him out!
+- [x] BUTLERQS4:11E6/BUTLERQS4:120E - "not as three" unidiomatic - …This time… not all three{lf}of us… just… the two of us…
+- [x] BUTLERQS4:17F8 - dangling comparison - …I've got so far to go…
+- [x] BUTLERQS4:1AAC/BUTLERQS4:1AD4 - overly formal - What should I say{lf}to her right now…?
+- [x] BUTLERQS4:230F - "what's your take?" detached - …Hayate-kun… what about you?
+- [x] BUTLERQS4:25E2/BUTLERQS4:260A - word order obscures climax - could you give up your family…{lf}everything… for me?
+- [x] BUTLERQS4:267E/BUTLERQS4:26A6 - "as Romeo and Juliet" suggests acting roles - If Nishizawa-san and I{lf}were like Romeo and Juliet…
+- [x] BUTLERQS4:299F/BUTLERQS4:29C7 - "The mood says" calque - I get the feeling I'd better{lf}smooth things over, fast!
+- [x] BUTLERQS4:2A63/BUTLERQS4:2A85 - third-person name in direct address - …Sorry, Hayate-kun, I…{lf}didn't think how you'd feel… (kept: already fixed)
+- [x] BUTLERQS4:3005/BUTLERQS4:3017 - "if it's" breaks the conditional - If it were your birthday{lf}instead, Hayate-kun…
+- [x] BUTLERQS4:36BA/36D8 - "Would… I guess?" unnatural; suggest "…Think a boy would like{lf}some sports gear?" (kept: already fixed)
+- [x] BUTLERQS5:6AF/6EC/714 - "even if you say heroine" too literal; suggest "A heroine, you say…" / "But there are so many kinds" / "of heroines, aren't there~?" (kept: already fixed)
+- [x] BUTLERQS5:876/89E/8CF/8F3 - cumbersome opening; suggest "If you don't mind, could you" / "tell me a little more…" / "What makes you think I'd be" / "right for the heroine's role?" (kept: already fixed)
+- [x] BUTLERQS5:E08/E2E/E6D - inverted construction stiff, loses teasing; suggest "Oh my… You really do care" / "about me, Hayate-kun…" / "That's quite clear to me now." (kept: already fixed)
+- [x] BUTLERQS5:12B3/12DB - "at this rate" placement interrupts; suggest "At this rate, my ending flag" / "with Maria-san…" (kept: already fixed)
+- [x] BUTLERQS5:1800/1828 - missing article in "to be heroine"; suggest "Hayate-kun, do you want me" / "to play the heroine that much?" (kept: already fixed)
+- [x] BUTLERQS5:2996/29BE - "I meant not to think" stiff; suggest "And here I thought I'd put" / "it out of my mind…" (kept: already fixed)
+- [x] DEMO:21D/243/272 - comma after "Sunday" splits subject and verb; suggest "The hit manga from Weekly" / "Shonen Sunday is finally" / "getting its very own game!" (kept: already fixed)
+- [x] DEMO:11B3/11DB - inverted opening ceremonial for Nagi; suggest "Whisper your thoughts into" / "Hayate's head and take over!" (kept: already fixed)
+- [x] HINA0001:2B4/2D8 - literal, weakens insinuation; suggest "Is that festival rumor" / "part of the appeal too~?" (kept: already fixed)
+- [x] HINA0001:1445/HINA0001:146D - "Out of my league" risks a romantic reading - I can't hold a candle to{lf}Hina-chan~! (kept: already fixed)
+- [x] HINA0001:1CE4/HINA0001:1D0A - "An awakening kiss" unnatural - woken with a kiss from Hina{lf}in the role of the prince. (kept: already fixed)
+- [x] HINA0001:2DEA - "The same goes for me" stiff - Please go easy on me, too. (kept: already fixed)
+- [x] HINA0001:3BC9/HINA0001:3BF1 - loses Risa's theatrical approval - Such quick thinking! A true{lf}Student Council President! (kept: speaker is Miki; current line is fine)
+- [x] HINA0001:48B2/HINA0001:48D6 - repetitive and passive - Now then… let's choose{lf}the festival play.
+- [x] HINA0001:4BE8/HINA0001:4C0C - inverted construction buries the reveal - This will decide which{lf}class's play we perform!
+- [x] HINA0001:5014 - "I'll draw a lot" ambiguous - Now… I'll draw the winner.
+- [x] HINA0001:5DA3/HINA0001:5DCB - "do casting" awkward - Oh, right… I caught one,{lf}so I get to cast someone.
+- [x] HINA0001:5ECC/HINA0001:5EF0 - inverted fourth-wall prompt - Whisper your thoughts{lf}into Hayate's head!
+- [x] HINA0001:7C1C/HINA0001:7C44 - passive reads like a report - Hayate happens to catch sight{lf}of Hinagiku.
+- [x] HINA0001:7E4A/HINA0001:7E60 - inverted congratulations - Congratulations on landing{lf}the role of the heroine!!
+- [x] HINA0001:7F0D/HINA0001:7F33 - missing article - But you're the one who cast{lf}me as the heroine, Hayate-kun.
+- [x] HINA0001:8043 - missing article - as the heroine…?
+- [x] HINA0001:8D4C/HINA0001:8D74 - topic-first construction weakens setup - I can't wait to see your{lf}ladylike side, Hinagiku-san.
+- [x] HINA0001:8F00/HINA0001:8F28 - "Like I said" sounds impatient - I mean… your ladylike side,{lf}Hinagiku-san…
+- [x] HINA0001:92BC - "The prince role" stiff - You'd make a great prince
+- [x] HINA0001:9BAA/HINA0001:9BCE - "Go ahead and go" repetitive - Well, Hayate, if you want to{lf}see it, go ahead.
+- [x] HINA0001:9C0D/HINA0001:9C2B - third-person address, dangling "so" - Even if you're gone, Hayate,{lf}I'll still have Maria.
+- [x] HINA0002:DB6/HINA0002:DD4 - literal stock phrase - Okay, everyone,{lf}let's make this a great show!
+- [x] HINA0002:1599/HINA0002:15BB - "wants my life" unidiomatic - …No… my stepmother{lf}wants me dead…!!
+- [x] HINA0002:186C - "with a fun feel" mechanical - Say it like you're having fun.
+- [x] HINA0002:207B/HINA0002:20A1 - trailing "already, it feels like" awkward - It already feels like she's{lf}become Snow White herself.
+- [x] HINA0002:27CF/HINA0002:27EF - comma splice - Miki and the others get bored{lf}in no time and head home.
+- [x] HINA0002:34E7/HINA0002:350D - "your own prince" sounds possessive - Any scene, Hayate-kun.{lf}How would you play the prince?
+- [x] HINA0002:358F - "The prince role" stiff - The part of the prince, right.
+- [x] HINA0002:39D5 - "My destined one" literal - the one I'm meant to be with.
+- [x] HINA0002:3EFA/HINA0002:3F20 - "winning sales smile" obscures childhood-job joke - I mastered my customer service{lf}smile when I was just a kid!!
+- [x] HINA0002:4604 - same literal "destined" phrasing - we were meant to be.
+- [x] HINA0002:53C7 - "I see your skill" stilted - Hayate-kun, you've got talent.
+- [x] HINA0002:5406/HINA0002:542E - "please join practice" formal - If you're free, why not come{lf}to rehearsal tomorrow too?
+- [x] HINA0002:5E5D/HINA0002:5E83 - "praised my acting so much" awkward - Hinagiku-san said I did{lf}such a great job acting…!
+- [x] HINA0002:66CD/HINA0002:6706/HINA0002:672E - "That you're" fragment weakens delivery - But do you realize, Hayate…{lf}you're just a practice partner?{lf}Nobody cast you as the prince!
+- [x] HINA0003:93D/HINA0003:965 - "joined school events" unidiomatic - I had to work part-time, so{lf}I missed every school event…
+- [x] HINA0003:1FB9 - "came to play practice" awkward - Hayate arrives for rehearsal.
+- [x] HINA0003:23FC/HINA0003:241A - cumbersome - it seems he can't perform{lf}at the Grand Stage Festival.
+- [x] HINA0003:3360 - current EN reported over 30 letters (check passes; verify) - So lovely today, Hinagiku-san (kept: 33 letters fits the 34-letter choice limit)
+- [x] HINA0003:4088 - "Gigolo lines" sounds translated - What are you, a gigolo?
+- [x] HINA0003:49DF - "I just." ends abruptly; Hayate trails off - …You didn't answer, so I just…
+- [x] HINA0003:507C/HINA0003:50A2 - "Which next scene" awkward prompt - So, which of these scenes{lf}came to Hayate's mind?
+- [x] HINA0003:5126 - dangling modifier - Nursing Snow White
+- [x] HINA0003:56D0 - "Faking it is plenty" unnatural - Pretending is enough, right?
+- [x] HINA0003:576A - keep Hinagiku's echo of Hayate's wording - Pretending is enough!
+- [x] HINA0003:57E4/HINA0003:580C - inverted "to Hinagiku-san" - (…What was I about to do{lf}to Hinagiku-san just now…?)
+- [x] HINA0003:6063/HINA0003:6083 - "think of you as trouble" less romantic - You could never be{lf}a burden to me!!
+- [x] HINA0003:73CE - "Yeah, right" can read sarcastic - …Uh-huh. I see.
+- [x] HINA0004:17F1/HINA0004:1815 - "almost want to scream" understates - Yes, I can barely keep{lf}myself from screaming…
+- [x] HINA0004:1921/HINA0004:1941 - third-person address to Hinagiku - Yes… With you here,{lf}Hinagiku-san, I can manage…
+- [x] HINA0004:2553 - tag question needs "?": "we're all alone, aren't we?"
+- [x] HINA0004:2D86/HINA0004:2DAE - missing determiner: "Suddenly, Hinagiku was holding{lf}Masamune, her wooden sword."
+- [x] HINA0004:3589 - stiff: "Come to think of it, why…?"
+- [x] HINA0004:4E8D/HINA0004:4EAB - redundant "that's it"/"done": "Phew… that's all my work{lf}done for today."
+- [x] HINA0004:5199/HINA0004:51D8/HINA0004:51F4 - address Hayate directly: "…Hayate-kun, why do I always{lf}end up looking so uncool{lf}in front of you…?"
+- [x] HINA0004:5496/HINA0004:54AC - sounds translated: "Wh-what are you…{lf}Don't be ridiculous!"
+- [x] HINA0004:59BC/HINA0004:59E0 - awkward order: "Or so Hinagiku thought.{lf}Just a little."
+- [x] HINA0005:1BB0/HINA0005:1BD6 - blunted reaction: "Wait, I'm already{lf}in the courtyard…"
+- [x] HINA0005:1D36/HINA0005:1D5E - disconnected notes: "Hanabishi-san said to try the{lf}council room for Hinagiku-san!"
+- [x] HINA0005:388E/HINA0005:38B6 - comma then ellipsis reads awkward; suggest "…I think I hear something…{lf}Must be my imagination."
+- [x] HINA0005:45F6 - past tense clashes with present-tense narration; suggest "And there he finds…"
+- [x] HINA0005:4D17 - "So, you were looking… why?" sounds unfinished; suggest "So… why'd you come find me?"
+- [x] HINA0005:5191 - "Go on back ahead" is redundant; suggest "Go on ahead, Hayate-kun."
+- [x] HINA0005:827B - "Go on back ahead" is redundant; suggest "Go on ahead, Hayate-kun."
+- [x] HINA0005:571E/HINA0005:573C - tag "no?" stiff for Hayate; suggest "But you'll wear the costume{lf}for the show… won't you?"
+- [x] HINA0005:5DD2 - "Your hand" sounds commanding; suggest "…Now… may I have your hand?" (kept: already fixed)
+- [x] HINA0005:6AE5 - "What a reliable prince" clinical; suggest "A prince I can count on!"
+- [x] HINA0005:784F/HINA0005:7875 - "Dating Cinderella" implies a relationship; suggest "I might be on a date{lf}with Cinderella then…"
+- [x] HINA0005:85B5 - sharpen fourth-wall joke after three identical choices; suggest "I had no choice!"
+- [x] HINA0005:871A/HINA0005:8740 - "Harmless" weakens Hinagiku's pointed repeat; suggest "So you meant no harm by{lf}helping me change, did you?"
+- [x] HINA0005:8AFC - unnatural word order; suggest "Within a kilometer? I'll go."
+- [x] HINA0005:8DF6/HINA0005:8E1E - "Just me?" sounds like polling someone; suggest "…Did my mouth just move{lf}on its own? Am I imagining it?"
+- [x] HINA0005:9204/HINA0005:922A - names awkwardly appended; suggest "Bit by bit, Hayate and{lf}Hinagiku are growing closer."
+- [x] HINA0006:6BE - choice is 33 letters (limit 34, so it fits); optional shorter "Caught up in some danger…" (kept: 33 letters fits the 34-letter choice limit)
+- [x] HINA0006:705 - choice is 33 letters (limit 34, so it fits); optional shorter "A side job on a tuna boat…" (kept: 33 letters fits the 34-letter choice limit)
+- [x] HINA0006:EE5/HINA0006:F07 - "Mansion work or some reason like that" sounds translated; suggest "(He's probably just busy{lf}with work at the mansion.)"
+- [x] HINA0006:1206/HINA0006:122E - inverted English weakens timing; suggest "And so Hinagiku wound up{lf}at the mansion after all."
+- [x] HINA0006:3880 - "twin-tailed Milady" reads as literal tails and uses an address as description; suggest "The young lady in pigtails"
+- [x] HINA0006:52B2/HINA0006:52D4 - "After being told that" too detached; suggest "(After a taunt like that,{lf}I can't back down!)"
+- [x] HINA0006:65B7/HINA0006:65DD - "Battle Nagi at games" unnatural; suggest "I didn't come here to play{lf}games with Nagi, did I?"
+- [x] HINA0006:741C/HINA0006:7440 - "In town" loses 商店街; suggest "I found a great shop in the{lf}shopping district recently~" (kept: already fixed)
+- [x] HINA0006:84EB/HINA0006:8513 - imperative "pray" too direct for Maria; suggest "Why not ask the Hakuo statue{lf}to grant you a wish…?" (kept: already fixed)
+- [x] HINA0008:13CB/HINA0008:13F3 - "Teach… a little of the work" sounds translated; suggest "Could you show Hinagiku-san{lf}how to do a few chores?" (kept: already fixed)
+- [x] HINA0008:1726/HINA0008:174E - "A mansion chore" awkward; suggest "Let me show you how we tend{lf}the trees here at the mansion." (kept: already fixed)
+- [x] HINA0008:1A81/HINA0008:1A9B - inverted comparison stiff; suggest "it's more my job{lf}than Maria-san's." (kept: already fixed)
+- [x] HINA0008:1C26/HINA0008:1C4A - passive narration blunts his speed; suggest "In a flash, Hayate trims{lf}the branches to match." (kept: already fixed)
+- [x] HINA0008:1FDD/HINA0008:201C/HINA0008:203E - "For Hayate-kun" dangles; suggest "(Time to show Hayate-kun…){lf}(just how capable I am…!!){lf}[blank]" (kept: current line no longer dangles)
+- [x] HINA0008:21AE - "How fast!" stiff; suggest "That was fast!" (kept: already fixed)
+- [x] HINA0008:2CE3/HINA0008:2D01 - "How annoying" softens her frustration; suggest "(…Ugh… It feels like I lost.{lf}I hate losing.)" (kept: Hmm fits her musing; taste only)
+- [x] HINA0008:36C4/HINA0008:36E4 - "Is this much work, huh" unnatural; suggest "Phew… I had no idea tending{lf}trees was so much work." (kept: already fixed)
+- [x] HINA0008:375E/HINA0008:3786 - "Surprisingly a lot of work" awkward; suggest "Yes, it looks easy, but it{lf}takes longer than you'd think." (kept: already fixed)
+- [x] HINA0008:4555 - "Aren't you going to work?" reproachful for Hayate; suggest "Are you sure work can wait?" (kept: already fixed)
+- [x] HINA0008:4C2C/HINA0008:4C4A - "Th-that earlier" unnatural fragment; suggest "Oh, f-forget what I said{lf}just now…!" (kept: already fixed)
+- [x] HINA0008:4D27/HINA0008:4D4B - "You're free to go" sounds formal and repeats the prior command; suggest "Hayate-kun, you can go{lf}back to Nagi now…!!" (kept: already fixed)
+- [x] HINA0009:673/HINA0009:691 - "sigh he's heaving" cumbersome for Maria; suggest "…My, that was quite{lf}a wistful sigh…" (kept: already fixed)
+- [x] HINA0009:1516/HINA0009:153C - awkward order; suggest "That's a lot of outfit changes{lf}for one day, Hinagiku-san…" (kept: already fixed)
+- [x] HINA0009:1978 - "Change clothes myself too" redundant; suggest "Get changed too" (kept: already fixed)
+- [x] HINA0009:332A/HINA0009:3352 - unnatural word order; suggest "Well, let's get back to{lf}Nagi and Maria-san." (kept: already fixed)
+- [x] HINA0009:4572/HINA0009:458C - "Did nothing really happen" stiff; suggest "…Are you sure nothing{lf}happened~?" (kept: already fixed)
+- [x] HINA0011:11C1/HINA0011:11E9 - "For Hinagiku-san too" awkward addressing her; suggest "Yes…! Hinagiku-san, I'll{lf}give it my all for both of us!" (kept: already fixed)
+- [x] HINA0011:2665 - keep the verb repetition (with :2685): "I'm not sure I understand,{lf}but I understand!" (kept: already fixed)
+- [x] HINA0011:34A0 - "which way we face" is stiff (with :34C8): "I've lost my bearings,{lf}so I can't draw a map." (kept: already fixed)
+- [x] HINA0011:3F02 - deadpan narrator contradiction: "It did." (kept: already fixed)
+- [x] HINA0011:4A5A - dangling "these classic traps" (with :4A80/:4ABB): "…How many… of these{lf}classic traps… / …did they put in here…?" (kept: already fixed)
+- [x] HINA0011:7100 - "Yes, of course not" reads contradictory: "…Of course not." (kept: already fixed)
+- [x] HINA0012:994 - "too leisurely" unnatural for Hinagiku (with :9BC): "If we get hurt, do we have{lf}time to mess with herbs?" (kept: already fixed)
+- [x] HINA0012:1662 - awkward double intro (with :167C/:16B3/:16D1): "…Oh, one more thing about{lf}knight statues… / You know that old trick{lf}they always pull~?" (kept: already fixed)
+- [x] HINA0012:3579 - third-person phrasing sounds detached (with :359B): "I'm glad I came with you,{lf}Hayate-kun." (kept: already fixed)
+- [x] HINA0012:3646 - stiff possessive (with :366E): "Without you, Hinagiku-san,{lf}I couldn't have done it." (kept: already fixed)
+- [x] HINA0012:3709 - redundant "two of us together" (with :3731): "So it took both of us…{lf}is that it?" (kept: already fixed)
+- [x] HINA0012:38EC - "with money's power" unnatural (with :3925/:394B): "I'm sure the power of money…{lf}will convince him{lf}to join us…!" (kept: already fixed)
+- [x] HINA0012:4E44 - sharper indignation: "You're charging me?!" (kept: already fixed)
+- [x] HINA0012:5EAE - could read as objecting to bribery itself (with :5ED6): "Well, we only bribed him{lf}with 12 yen. Can't blame him." (kept: already fixed)
+- [x] HINA0012:6CEA - "puffs out its mouth" awkward (with :6D0C): "The dragon tilts its head back{lf}and puffs out its cheeks." (kept: already fixed)
+- [x] HINA0012:9491 - keep the flustered break in the name: "H-Hayate-kun…" (kept: already fixed)
+- [x] HINA0012:9D5A - match present-tense narration: "The tail is made of vinyl." (kept: already fixed)
+- [x] HINA0012:B9DD - more natural modesty: "I still have a long way to go…" (kept: already fixed)
+- [x] HINA0012:BCD4 - "and just then." dangles (with :BCFA): "Hinagiku was about to say{lf}something when suddenly…" (kept: already fixed)
+- [x] HINA0012:C804 - misplaced vocative (with :C82A): "…Hinagiku-san, is this…{lf}the little one you meant…?" (kept: already fixed)
+- [x] HINA0012:CD8E - dangling "Even if", vague comparison (with :CDA6/:CDDD/:CDFF): "I know it was for a puppy…{lf}but this tower's much taller / than Hakuo Academy's{lf}clock tower, you know…" (kept: already fixed)
+- [x] HINA0012:D98F - "And so, safely…" unnatural (with :D9C0/:D9E8): "And so… / Hinagiku and Hayate's ordeal…{lf}ended without further mishap." (kept: already fixed)
+- [x] HINA0013:DDC - "my destined one" literal: "You are the one fate chose…" (kept: already fixed)
+- [x] HINA0013:1320 - awkward romantic line (with :1340): "…I knew it. I can feel{lf}fate drawing us together." (kept: already fixed)
+- [x] HINA0013:1D5E - tag question needs "?" (with :1D7C): "Ahaha… The curtain came{lf}down, didn't it?" (kept: already fixed)
+- [x] HINA0013:2074 - dawning realization (with :2086): "…Huh? Wait, does that mean…" / [blank] (kept: already fixed)
+- [x] HINA0013:3C0D - missing "in" (with :3C35): "Inside, there are traps and{lf}monsters just like in an RPG…" (kept: already fixed)
+- [x] HINA0013:44C5 - awkward sequence (with :44ED): "They might have to shut it / down before it even opens." (kept: already fixed)
+- [x] HINA0013:4715 - mechanically literal (with :473B): "The other looked like a butler / …of indeterminate gender…" (kept: already fixed)
+- [x] HINA0013:4ACC - "cheap" may mean inexpensive: "It looks pretty cheap, too…" (kept: already fixed)
+- [x] HINA0013:4E4D - "attraction, so!!" unnatural (with :4E75): "That place is far too / dangerous!!" (kept: already fixed)
+- [x] HINA0013:523E - sharper deadpan reversal (with :525C): "…Or is it? / Hardly." (kept: already fixed with P30 wording)
+- [x] HINA0013:59FD - stiff concession: "Well, you've got a point." (kept: already fixed)
+- [x] HINA0013:5DD5 - translationese (with :5DFD): "I just did what anyone / would've done." (kept: already fixed)
+- [x] HINA0013:6985 - "Sigh" reads like a stage direction: "…Ah… so that's all it was." (kept: already fixed)
+- [x] HINA0013:6D18 - third person sounds detached (with :6D40): "That'll teach you a lesson, / won't it, Hayate-kun?" (kept: already fixed with P31 wording)
+- [x] ISUM0010:300 - front-loaded (with :326): "Yes, I'd love to share the / stage with Isumi-san sometime." (kept: already fixed)
+- [x] ISUM0010:AF6 - unidiomatic (with :B1E): "Since you came by / at just the right time…" (kept: already fixed)
+- [x] ISUM0010:15DF - "asking opinions" unnatural: "We just wanted your opinion!" (kept: already fixed)
+- [x] ISUM0010:447F/ISUM0010:449F - "the karuta" unnatural: "But that's it for{lf}our game of karuta." (kept: already fixed)
+- [x] ISUM0010:4F3B/ISUM0010:4F5D - "come up there" spatial: "Wh-why bring my name{lf}into this?!" (kept: already fixed)
+- [x] ISUM0010:5889/ISUM0010:58AB - stiff passive (speaker is Miki, not Nagi): "Hm! You put more thought{lf}into that than I expected." (kept: already fixed)
+- [x] ISUM0010:5AFE/ISUM0010:5B26 - sounds translated: "…We just decided it{lf}like that…?" (kept: already fixed)
+- [x] ISUM0010:5C74/ISUM0010:5C9A - weak defense (speaker is Miki): "A student's free time after{lf}school is sacred, I say!" (kept: already fixed; "I say" is Risa's tic)
+- [x] ISUM0010:74B2/ISUM0010:74D8 - class proposes, not final: "Hayate's class chose to{lf}propose Red Riding Hood." (kept: already fixed)
+- [x] ISUM0010:9643/ISUM0010:966B - inverted order: "Mantis aliens from dimension{lf}eight come for Earth's oil!" (kept: already fixed)
+- [x] ISUM0010:9ABB - drops the arrival: "And then who should show up…" (kept: already fixed)
+- [x] ISUM0010:A334/ISUM0010:A35A - fronted infinitive: "That was just an excuse to{lf}walk Isumi home, right…?" (kept: already fixed)
+- [x] ISUM0011:8F6 - "with this lottery" mechanical (with :91A): "We'll draw lots to see{lf}which play we'll put on." (kept: already fixed)
+- [x] ISUM0011:BDF - "draws a lot" ambiguous (with :BFB): "Looking solemn,{lf}Hinagiku draws a slip." (kept: already fixed)
+- [x] ISUM0011:DD3 - "It's matches!" unnatural: "Matches, Milady!" (kept: no Milady in Japanese line)
+- [x] ISUM0011:1D43 - "kick move" suggests an attack: "The ultimate in footwork!" (kept: already fixed)
+- [x] ISUM0011:2244 - "somewhere far" awkward: "In a flash, you're miles away!" (kept: already fixed)
+- [x] ISUM0011:30A9 - stiff "the Match Girl role" (with :30D1): "Isumi-san, you'd be perfect{lf}as the Little Match Girl." (kept: already fixed)
+- [x] ISUM0011:3CDC - "got the heroine role" unnatural (with :3D04): "You got the lead,{lf}so why the long face…?" (kept: already fixed)
+- [x] ISUM0011:40C5 - detached reassurance: "Take it at your own pace" (kept: already fixed)
+- [x] ISUM0011:424C - "No can do" too flippant for Hayate: "I'm afraid I have to work" (kept: already fixed)
+- [x] ISUM0011:47D3 - stress Nagi's reluctant repetition (with :47E9): "Only now and then!{lf}I'll come cheer now and then." (kept: already fixed)
+- [x] ISUM0020:2DC - "Don't you care" accusatory (with :2F8): "You'd like to see how{lf}Isumi-san's doing too, right?" (kept: already fixed)
+- [x] ISUM0020:1EDD - "in my hands" awkward, idiom repeats (with :1EFB): "Leave it to me!{lf}It's a cinch…" (kept: already fixed)
+- [x] ISUM0020:2388 - overly literal (with :23AA): "So, why don't you go ahead{lf}and take it all off…" (kept: already fixed)
+- [x] ISUM0020:2481 - third-person address: "In front of you, Hayate-sama…?" (kept: already fixed)
+- [x] ISUM0020:2588/ISUM0020:25AE - "do something about changing" is vague; suggested: "First, we need to figure out" / "how to get you changed!"
+- [x] ISUM0020:2DF2/ISUM0020:327D/ISUM0020:34E1/ISUM0020:359B - "white juban" opaque to readers; suggested: "White underrobe" / "the white underrobe?" / "…take off her white underrobe…)" / "the underrobe's off limits…"
+- [x] ISUM0020:373C/ISUM0020:3754 - awkward word order; suggested: "The skirt…" / "I'll put it on myself…"
+- [x] ISUM0021:F23/ISUM0021:F4B - dangling modifier (matches sleeping outdoors); suggested: "If you're camping out… um…" / "they help you grill fish…"
+- [x] ISUM0021:28F9/ISUM0021:2917 - punchline weakened; suggested: "Besides… what's this culprit" / "even guilty of…?"
+- [x] ISUM0021:45C0/ISUM0021:45D6 - "classic hidden trick" vague; suggested: "…Wait… is this…" / "the old hidden message trick!?"
+- [x] ISUM0021:5D5B/ISUM0021:5D7F/ISUM0021:5DAC/ISUM0021:5DC6 - front-loaded participle: "Have you seen a little girl{lf}dressed up as{lf}the Little Match Girl{lf}around here?"
+- [x] ISUM0021:70AC/ISUM0021:70D4 - "even more so" translated: "All the more reason to stay{lf}with you, Isumi-san."
+- [x] ISUM0021:78FF/ISUM0021:7921 - implies deliberate summoning: "The very land here tends to{lf}draw evil spirits."
+- [x] ISUM0021:7F23/ISUM0021:7F4B - too casual for Isumi: "In numbers, they're dangerous…{lf}I'd best exorcise it…!"
+- [x] ISUM0021:86BA/ISUM0021:86D8 - narrator sing-song: "It hangs limply{lf}from the ceiling."
+- [x] ISUM0021:8B69/ISUM0021:8B91 - list ends abruptly: "…I'll just stay… play games,{lf}read manga, watch anime, nap…"
+- [x] ISUM0030:BE8 - loses sheepishness: "I ended up back here…"
+- [x] ISUM0030:1067 / ISUM0030:108D - "chat with Nagi happily" sounds translated; suggest "I'd love to walk to school{lf}chatting away with Nagi…"
+- [x] ISUM0030:1285 - "I've arrived" loses the joke about Isumi's navigation; suggest "I'm here already…"
+- [x] ISUM0030:12BA / ISUM0030:12D8 - "a fun chat" + isolated "though…" stiff; suggest "But I wanted to have a nice{lf}chat with Nagi…"
+- [x] ISUM0030:25D0 / ISUM0030:25E4 - "overflow" unnatural; suggest "the bad bacteria will{lf}take over…!!"
+- [x] ISUM0030:280D / ISUM0030:2868 - "germs" and repeated increase dilute Nagi's punchline; suggest "You distracted me, Hayate!{lf}Now I've got 100 more…{lf}bad bacteria to deal with!"
+- [x] ISUM0030:386E - missing article; suggest "Others look nice in a kimono…"
+- [x] ISUM0030:422F / ISUM0030:424D - quote the excuse; suggest "…"I don't remember"…{lf}won't cut it, will it?"
+- [x] ISUM0030:5076 - reviewer measured 31 letters; suggest "You have such a lovely nape"
+- [x] ISUM0030:551B / ISUM0030:5541 - "Why discuss" too formal; suggest "(I meant to cheer Isumi-san{lf}on… How'd we get to her nape?)"
+- [x] ISUM0030:6ADC / ISUM0030:6B02 - "Why touch" detached; suggest "(I meant to cheer Isumi-san{lf}on… How'd we get to her skin?)"
+- [x] ISUM0031:394 / ISUM0031:3E7 - "This nasty feeling" hangs after the comparison; suggest "…Is it just me, or do I{lf}have an even worse feeling…{lf}…than I did yesterday…?"
+- [x] ISUM0031:8E0 - "What's his deal" too casual for Hayate; suggest "Who could he be…?"
+- [x] ISUM0031:12E8 / ISUM0031:130C - "you made it easy" unidiomatic; suggest "You made exorcising that evil{lf}spirit look so easy!"
+- [x] ISUM0031:1D22 - "nothing" sounds boastful for Isumi; suggest "I can manage… this much."
+- [x] ISUM0031:1E67 - singular "shoulder" awkward; suggest "Slip an arm around her"
+- [x] ISUM0031:2DF1 / ISUM0031:2E19 - keep the idiom; suggest "…No… My heart mustn't race…{lf}I'd be playing into its hands…"
+- [x] ISUM0031:5372 - "slammed in her spiritual power" unnatural; suggest "Isumi blasted it with{lf}her spiritual power!"
+- [x] ISUM0031:61DB / ISUM0031:61FF - awkward and tentative; suggest "Sh-shall we go back…{lf}and join the others…?"
+- [x] ISUM0031:647D / ISUM0031:649F - keep Isumi's polite personal request; suggest "Please don't ever tell Nagi{lf}what happened here…"
+- [x] ISUM0031:7F1D / ISUM0031:7F3B - "It's not anything interesting at all" stilted; suggest "Milady, we weren't discussing{lf}anything interesting."
+- [x] ISUM0031:92B7 - third person address unnatural; suggest "Teach you… Hayate-sama?"
+- [x] ISUM0031:9401 / ISUM0031:9464 - suspended construction awkward; suggest "…And Isumi-san, at this rate…{lf}with rehearsals and exorcisms…" / "you're bound to collapse…" (kept: current line reads naturally already)
+- [x] ISUM0032:46B - "Start right in on" too colloquial for Isumi; suggest "…Then… let me show you{lf}how to exorcise a spirit…"
+- [x] ISUM0032:196F - "On this big schoolyard" unidiomatic; suggest "In this big schoolyard,{lf}like so…"
+- [x] ISUM0032:1F64 / ISUM0032:1F8C - awkward; suggest "trying to summon a spirit{lf}instead of banishing it…"
+- [x] ISUM0032:2045 - triple ellipsis vs punctuation ruling; suggest "…Huh?"
+- [x] ISUM0032:4E41 / ISUM0032:4E67 - "making a face that says" sounds translated; suggest "Is it just me, or do you{lf}look really worried…?"
+- [x] ISUM0032:53E5 - undersells the romantic double meaning; suggest "I only have eyes for Isumi-san"
+- [x] ISUM0032:56D4 / ISUM0032:56F4 - "Then, exorcising" hangs; suggest "Then, as for exorcising{lf}low-level spirits…"
+- [x] ISUM0032:5D7F / ISUM0032:5DA7 - "Having safely learned" stiff; suggest "Now that Isumi's taught him{lf}exorcism, Hayate's fired up!"
+- [x] ISUM0040:A17 - "the meals" odd for breakfast; suggest "get breakfast ready…"
+- [x] ISUM0040:DEC / ISUM0040:E14 - unnatural; suggest "School… so a uniform… Oh, but{lf}Isumi-san wears kimonos…"
+- [x] ISUM0040:1D35 / ISUM0040:1D59 - "Unlike usual" awkward; suggest "He's all flustered and jittery{lf}for once…"
+- [x] ISUM0040:1F14 - "I have doubts" bureaucratic for Nagi; suggest "Can I allow it as his master…?"
+- [x] ISUM0040:24B4 / ISUM0040:250B - follows Japanese syntax; suggest "Why? Well…{lf}I thought I ought to wear{lf}a uniform to school…"
+- [x] ISUM0040:2629 - "Kimono suits you"; suggest "Kimonos suit you, but" (kept: uncountable kimono is fine; taste)
+- [x] ISUM0040:2948 - "the Isumi-san here" awkward; suggest "I'm Isumi-san, aren't I…"
+- [x] ISUM0040:2E2D / ISUM0040:2E53 - weak comic timing; suggest "For now, the two of them{lf}just laughed it off."
+- [x] ISUM0040:37EF - singular "a match"; suggest "Please buy some matches!"
+- [x] ISUM0040:4058 / ISUM0040:4080 - "Match Girl atmosphere going" unnatural; suggest "It's like I'm looking at{lf}the real Match Girl…!"
+- [x] ISUM0040:4137 / ISUM0040:415D - third person detached; suggest "N-no… Hayate-sama…{lf}you're much better than I am…"
+- [x] ISUM0040:4218 / ISUM0040:4234 - "coach my acting for me" redundant; suggest "Oh… you'll give me{lf}acting lessons?"
+- [x] ISUM0040:4EBF/ISUM0040:4EE5 - translated, weak outburst: "Isumi, you can't… you can't{lf}possibly mean that…"
+- [x] ISUM0040:52EB/ISUM0040:5313 - awkward: "…I don't think you can{lf}pass this off as a joke…"
+- [x] ISUM0040:594B/ISUM0040:5973 - unnatural "only one shining": "(I thought I shouldn't keep{lf}hogging the spotlight…)"
+- [x] ISUM0040:6E62/ISUM0040:6E8A - exorcise lacks object: "(…Can Isumi-san even exorcise{lf}spirits in my body?)"
+- [x] ISUM0040:7773/ISUM0040:7801 - weak deadpan setup: "…Yes. I'll try." / "You'll TRY!?"
+- [x] ISUM0040:9067 - loses polite insistence: "…I owe you an a-apology…"
+- [x] ISUM0040:A5EE/ISUM0040:A616 - third person stiff: "But if you hadn't been with{lf}me, Hayate-sama, none of this…"
+- [x] ISUM0040:B30F/ISUM0040:B337 - awkward connective: "Now that Butler Tiger's Den{lf}is over, a quick reminder…"
+- [x] ISUM0050:7A6 - (7A6/7CA/7F9/81B) awkward JP word order; suggested: Right, right… guys my age / hide things under the futon… / things they can't let / anyone see…
+- [x] ISUM0050:9B4 - (9B4/9DA) "risky books" sounds dangerous; suggested: Right… hiding racy books / between serious ones.
+- [x] ISUM0050:DA6 - (DA6/DDF/E07) "growing bigger" sounds physical; suggested: …Isumi-san's taking up… / …more and more room / in my heart… or so it feels…
+- [x] ISUM0050:15CC - "Such lies…" too theatrical; suggested: You fibber…
+- [x] ISUM0050:1637 - stiff narration; suggested: As they banter…
+- [x] ISUM0050:18FB - (18FB/1923) passive blunts escalation; suggested: She even stuffs in… / the Three Sacred Treasures!
+- [x] ISUM0050:4502 - (4502/451E) "deeper up" unnatural; suggested: Hayate and Isumi press on / up the sacred mountain.
+- [x] ISUM0050:6934 / ISUM0050:695C, ISUM0050:69C1 / ISUM0050:69E1, ISUM0050:6E22 / ISUM0050:6E3E - "Carp waterfall-climb training" cumbersome; suggest "Swimming up falls like a carp{lf}boosts spiritual power, right?" / "…So I'll swim up the falls{lf}like a carp…!" / "Up the falls like a carp…{lf}a total success…!"
+- [x] ISUM0050:70E7 / ISUM0050:7109 - "Of course it does" unclear referent; suggest "…Well… that figures…{lf}Of course it builds… stamina…"
+- [x] ISUM0050:75E4 - "Dry you off nicely" unnatural; suggest "Let me dry you off properly."
+- [x] ISUM0050:832A - loses the spontaneous romantic beat; suggest "They find themselves{lf}gazing at each other."
+- [x] ISUM0050:9344 / ISUM0050:936C - "nosy" understates the meddling; suggest "Hayate and Isumi will face{lf}that meddling statue soon!!"
+- [x] ISUM0060:203 / ISUM0060:229 - "reached festival day" awkward; suggest "At last, the day of the{lf}Grand Stage Festival arrived!"
+- [x] ISUM0060:4F1 / ISUM0060:511 - "Handheld game in your hand" redundant; suggest "…Is that a game console{lf}you're holding…?"
+- [x] ISUM0060:E91 / ISUM0060:EA5 - "audience seats" unnatural; suggest "Then I'll go on ahead{lf}and take my seat."
+- [x] ISUM0060:1727 / ISUM0060:1749 / ISUM0060:1782 / ISUM0060:179E - "giant-monster" overspecific; suggest "Sadly, the statue man now{lf}likes those old standbys…{lf}movies where the heroes{lf}take on a giant foe…"
+- [x] ISUM0060:3B9E - question mark makes elapsed time sound uncertain; suggested: It's only been five minutes!
+- [x] ISUM0060:3E56 - (3E56/3E74) awkwardly disconnected; suggested: …Well… is there… / something odd onstage…?
+- [x] ISUM0060:473E - (473E/4762) "exorcise them well" literal; suggested: (…I must exorcise them… / without anyone noticing…)
+- [x] ISUM0060:5D1D - (5D1D/5D3B) catchphrase weakened; suggested: Naughty children, Heaven / may forgive you, but I won't!
+- [x] ISUM0060:6067 - (6067/608F) awkward fragment; suggested: (…I must find a way… / to keep everyone safe…)
+- [x] ISUM0060:6FF4 - (6FF4/7016) redundant "disease-germ", loofahs = sponges; suggested: A germ yokai that infects / only loofah plants appeared.
+- [x] ISUM0060:7607 - "Wh-what to do." unnatural; suggested: Oh… d-dear.
+- [x] ISUM0060:7E8B - (7E8B/7EB3) fingers given agency; suggested: He'd exorcised more than / he could count on his fingers.
+- [x] ISUM0060:814F - (814F/8171) unnatural; suggested: …An evil spirit this big… / am I strong enough to win…?
+- [x] ISUM0060:BA7D - (BA7D/BAA1) stiff punchline; suggested: …B-but I practiced those moves / in games! How could they fail?
+- [x] ISUM0061:2C69 - (2C69/2C8F) tag question stiff; suggested: We couldn't have done it / without your power, Isumi-san! (kept: already fixed)
+- [x] ISUM0061:3243 - (3243/326B) "our victory together" redundant; suggested: …Isumi-san… we won… / together…!! (kept: already fixed)
+- [x] ISUM0061:4274 - (4274/4290) too commanding for Isumi; suggested: …Hayate-sama… would you / help me persuade it…? (kept: already fixed)
+- [x] ISUM0061:4573 - literal; suggested: Actually… this is so awkward. (kept: already fixed)
+- [x] ISUM0061:4C52 - (4C52/4C78/4CA9/4CC1) tense switch; suggested: But the evil spirit turns / its back on Hayate and Isumi… / and slowly / leaves the auditorium… (kept: already fixed)
+- [x] ISUM0061:59A0 - (59A0/59BA) lacks enthusiasm; suggested: When all else fails, / cast a spell! (kept: already fixed)
+- [x] ISUM0061:63A9 - (63A9/63C3) "by the spell" unnatural; suggested: The spell turned / the evil spirit to dust… (kept: already fixed)
+- [x] ISUM0061:6DCC - (6DCC/6E05/6E2B) redundant; suggested: With the Grand Stage Festival{lf}safely behind them, / life returned to normal / for Hayate and his friends. (kept: already fixed)
+- [x] ISUM0061:6F64 - generic for Nagi; suggested: Now THAT was a sight! (kept: already fixed)
+- [x] ISUM0061:8322 - (8322/834A) "still, even now" repetitive; suggested: …Say, Nagi… do you still… / like Hayate-sama? (kept: already fixed)
+- [x] ISUM0061:8873 - (8873/8899) implies their only story; suggested: And so, for Isumi and Hayate… / one story comes to an end. (kept: already fixed with P1164 wording)
+- [x] MARI0010:12D8 - "Yes, I know it" stiff; suggest "Yes, I'm familiar with it." (kept: already fixed)
+- [x] MARI0010:1548/1570 - "More than that" sounds translated; suggest "I'd much rather see{lf}Milady take part…" (kept: already fixed)
+- [x] MARI0010:22D6/22FE - "gives any real ideas" unidiomatic; suggest "nobody's pitching any ideas,{lf}so we can't agree on a thing~" (kept: already fixed)
+- [x] MARI0010:25E8/260C - "Uuu" / "such hard stuff of me" unnatural; suggest "Aww, Miki-chan, that's{lf}too hard for me~!" (kept: already fixed)
+- [x] MARI0010:30AE - "Just this once" too strict; suggest "For a change." (kept: already fixed)
+- [x] MARI0010:37DE - ついに anticipation lost; suggest "At last, a duel, Hayata-kun!" (kept: already fixed)
+- [x] MARI0010:3EF5 - flat statement blunts punchline; suggest "(She hadn't even picked one?)" (kept: already fixed)
+- [x] MARI0010:425D - "Fine, whatever" too dismissive for Hayate; suggest "Well, all right, I suppose…" (kept: already fixed)
+- [x] MARI0010:4D2D - "My rotten luck's fault!" awkward; suggest "It's my rotten luck!" (kept: already fixed)
+- [x] MARI0010:5715 - "Hoeh~" reads untranslated; suggest "Whoa~" (kept: already fixed)
+- [x] MARI0010:69DF/6A16 - "my head draws the picture" unnatural; suggest "(Even as I think that…){lf}(I'm already picturing it!)" (kept: already fixed)
+- [x] MARI0010:7639 - "Let's go home" softens Nagi; suggest "We're going home!" (kept: already fixed)
+- [x] MARI0010:7C8D/7CB5 - "A little life, quietly living" repetitive; suggest "A tiny life quietly growing{lf}in a corner of the alley…" (kept: already fixed)
+- [x] MARI0010:7FEC/8004 - needs "about"; suggest "Back in class… what were{lf}you fantasizing about?" (kept: already fixed)
+- [x] MARI0010:8A14/8A34 - "Nothing past a peek of skin" awkward; suggest "J-just a glimpse of skin!{lf}That's all you get, got it?!" (kept: already fixed)
+- [x] MARI0010:91EA - "What a fright you got" stiff; suggest "Did I startle you that much?" (kept: already fixed)
+- [x] MARI0020:6B9 - loses tentative resignation; suggest "I guess it's hopeless…)" (kept: already fixed)
+- [x] MARI0020:D7C - "A miss" unnatural; suggest "Aww, no luck…" (kept: already fixed)
+- [x] MARI0020:15B1/15D9 - "After more than the roles" blurs joke; suggest "…I get the feeling they're{lf}not all here for the casting…" (kept: already fixed)
+- [x] MARI0020:4022/404A - Japanese word order; suggest "…What's Hayate so{lf}fired up about…?" (kept: already fixed)
+- [x] MARI0020:4EAC/4ED4 - third person while addressing him; suggest "Ayasaki-kun, I just hate the{lf}idea of you catching it!" (kept: already fixed)
+- [x] MARI0020:5987 - (5987/59AB) awkward word order; suggested: …How could I, of all people, / forget something so important… (kept: already fixed)
+- [x] MARI0020:6973 - (6973/699B) sounds translated; suggested: I'll take this 100,000 yen / to the police box myself! (kept: already fixed)
+- [x] MARI0020:69D0 - (69D0/69EE) money sounds happy; suggested: And when nobody claims it, / it's all mine! Lucky me! (kept: already fixed)
+- [x] MARI0020:8225 - (8225/824B) stilted infinitive; suggested: (He'll miss me that much / when we're apart…) (kept: already fixed)
+- [x] MARI0020:84DB - (84DB/8503) unnatural; suggested: Is there anything I should / keep in mind when acting? (kept: already fixed)
+- [x] MARI0020:8649 - (8649/8667) doubled hedge; suggested: Becoming the character… / That would be my advice… (kept: already fixed)
+- [x] MARI0020:8B22 - reads unfinished; suggested: Oh, I bet I know when. (kept: already fixed)
+- [x] MARI0020:8E57 - noun stacking; suggested: A happy princess, maybe? (kept: already fixed)
+- [x] MARI0020:8F00 - stiff; suggested: As family, I mean! (kept: already fixed)
+- [x] MARI0020:8F76 - same as 8E57, sharpen contrast; suggested: An unhappy maid, maybe? (kept: already fixed)
+- [x] MARI0020:9025 - "get by" vague; suggested: An excuse to get off the hook! (kept: already fixed)
+- [x] MARI0030:6C7 - (6C7/6E5) mixed persons; suggested: All right, I'll give it / my all again today…! (kept: already fixed)
+- [x] MARI0030:16E5 - (16E5/170B) unidiomatic; suggested: give it my all and put on / a rehearsal to remember!
+- [x] MARI0030:1C30 - (1C30/1C56) unnatural theatre term; suggested: (Now I turn to the side / and pause for effect…)
+- [x] MARI0030:3303 - Hayate's hesitant stammer lost; suggest "Uh, r-right… I see…"
+- [x] MARI0030:4A5F/4A85 - "Hates losing down to her bones" literal; suggest "Honestly… Hinagiku's{lf}competitive to the core."
+- [x] MARI0030:549E - "How unpleasant" too cold for Maria; suggest "…Oh, really now."
+- [x] MARI0030:5719/5741 - fragment awkward for Klaus; suggest "Hayate Ayasaki is to appear{lf}in the festival play, I hear…"
+- [x] MARI0030:69ED - detached "Tama…"; suggest "What do you think, Tama…?"
+- [x] MARI0030:82AE/82D6 - dangling modifier; suggest "He's a boy, yet I don't see{lf}anything suspicious at all."
+- [x] MARI0030:8444/846C - "Honestly, me…" unnatural; suggest "Sigh… What on earth{lf}am I thinking…?"
+- [x] MARI0031:319/33F - awkward question; suggest "What's all the yelling about?{lf}And those exclamation marks?"
+- [x] MARI0031:68E - "What, let's see…" awkward; suggest "Oh, fine. Let's see…"
+- [x] MARI0031:995/10C6/136C/1A75/3F5C - repeated ellipses, use a single one; suggest "…Listen." / "…Oh?" / "…Ah!!" / "…Huh?" / "…Huh?"
+- [x] MARI0031:1473 - "My, careful" unnatural; suggest "Oh my, careful there!"
+- [x] MARI0031:1918 - "That was bad" wooden; suggest "You know better than that!"
+- [x] MARI0031:30B9/30DF/311C - first-time revelation stated twice; suggest "Wow… A trading card" / "that actually shines…" / "I've never seen one before!"
+- [x] MARI0031:3FC3/3FE9/4024 - weak mock-dramatic delivery; suggest "Now, water guaranteed" / "to stain designer clothes" / "bears down on Maria…!"
+- [x] MARI0031:4C2E/4C54 - stammer and urgency lost; suggest "O-oh no! She's completely" / "confused!"
+- [x] MARI0031:5ABA/5ADA - "Some neighborhood man" unnatural; suggest "some guy from the neighborhood" / "sprinkling the street…?"
+- [x] MARI0031:6475/649D - assumption turned into certainty; suggest "We're rehearsing, so we" / "should have towels handy."
+- [x] MARI0031:6746/676A - drops "or more"; suggest "Or did you take three minutes" / "or more to advance the text…?"
+- [x] MARI0031:6F8F - "a towel or so" unidiomatic; suggested: Do you have a towel, perhaps?
+- [x] MARI0031:70D3 - statement softens the tease; suggested: Aren't you a bit too excited?
+- [x] MARI0031:71C8 - (71C8/71E6) mechanical, weakens joke; suggested: But surely a little / fan service wouldn't hurt…
+- [x] MARI0031:7A65 - (7A65/7A89) loses shoulders detail; suggested: Hayate slipped his jacket / over Maria's shoulders.
+- [x] MARI0040:1218 - (1218/123E) invitation became an assumption; suggested: Mm. It's nice out. Let's ask{lf}Isumi to eat outside with us.
+- [x] MARI0040:261C - (261C/2655/267D) stiff, weakens Nagi's bossiness; suggested: Fine. Only one thing to do.{lf}We're going home for the day!
+- [x] MARI0040:2793 - reviewer counts 34 letters (choice limit is 34x1, so it fits); suggested: And get cafeteria takeout (kept: 34 letters fits the 34x1 choice limit)
+- [x] MARI0040:281B - reviewer counts 32 letters (fits 34x1); suggested: And fetch it from the mansion (kept: 32 letters fits the 34x1 choice limit)
+- [x] MARI0040:5390 - (5390/53A6) loses "unusually"; suggested: Yeah, you hardly ever see her{lf}that flustered.
+- [x] MARI0040:5CE8 - double ellipsis against the punctuation ruling; suggested "Ah…"
+- [x] MARI0040:61AD - "the stage" reads as the physical stage; suggested "Hayate-kun, about the play…"
+- [x] MARI0040:676B - "a weak Hinagiku" sounds stiff; suggested "don't want to see you so{lf}weak, Hinagiku. That's all." (676B/678D)
+- [x] MARI0040:6ACB - unnatural phrasing; suggested "Since when did we have such{lf}a cutie at our school…?!" (6ACB/6AE9)
+- [x] MARI0040:6C53 - "standing out terribly" awkward; suggested "(Oh dear… I really do stand{lf}out like a sore thumb…)" (6C53/6C79)
+- [x] MARI0040:70AC - asks whether the student knows where Nagi is, keep Maria's formality; suggested "Might you know where she is?"
+- [x] MARI0040:762B - normalize doubled ellipses; suggested "…So what's with that?{lf}…Cosplay?" (762B/7649)
+- [x] MARI0041:F07 - "*Thud.*" implies impact, decorative asterisks; suggested "Slump!"
+- [x] MARI0041:1519 - choice is 32 letters; suggested "It has to be you, Milady…" (kept: 32 letters fits the 34x1 choice limit)
+- [x] MARI0041:19D0 - "image-wise" literal; suggested "W-well… I think she'd fit{lf}the part perfectly…" (19D0/19F4)
+- [x] MARI0041:1D77 - normalize the doubled ellipsis in 1D99; suggested "U-um, you don't have to{lf}look so grossed out…" (1D77/1D99)
+- [x] MARI0041:2098 - too formal for Izumi; suggested "Count me in too~!"
+- [x] MARI0041:2AA7 - normalize ellipsis, emphatic ending; suggested "Hmmm…!"
+- [x] MARI0041:34C8 - "Wai…" looks like a typo; suggested "Wait…"
+- [x] MARI0041:5228/MARI0041:524A/MARI0041:5281/MARI0041:52A5 - repeated "chance" and dangling "isn't it" read awkwardly; suggest "(Could it be… Has God{lf}given me…)" / "(…a second chance…?){lf}[blank]"
+- [x] MARI0041:5337/MARI0041:535D - "Then I could" turns her hopeful question into an assertion; suggest "(Could I finally put that{lf}shameful dark past behind me?)"
+- [x] MARI0041:5DD9 - "works double" sounds unnatural; suggest "If Maria-san does double duty!"
+- [x] MARI0042:2EBB/MARI0042:2EDF - "was safely found" is literal for 無事に; suggest "And so, the search for a{lf}stand-in Mermaid was over…"
+- [x] MARI0042:3120/MARI0042:3142 - "rejoiced" loses 歓喜に震え; suggest "A mysterious voice quivered{lf}with joy in the schoolyard…"
+- [x] MARI0042:4BA4/MARI0042:4BCA - "the mansion work" sounds unnatural; suggest "we'll have even less time{lf}for our household duties."
+- [x] MARI0042:56FA/MARI0042:571E - "this air, bursting with anxiety" is literal; suggest "Wh-why is the air so thick{lf}with dread in here…?"
+- [x] MARI0042:5EA3/MARI0042:5EC5 - cumbersome dangling relative clause; suggest "Hayate happened to glance{lf}out the window…"
+- [x] MARI0042:63B1 - "Wait, surely not" loses the playful self-correction of なーんて; suggest "Just kidding! As if…"
+- [x] MARI0042:73E1/MARI0042:7407 - "Today as it was" sounds awkward; suggest "Maria-san, you were wonderful{lf}at rehearsal today!"
+- [x] MARI0042:92DB/MARI0042:9303 - "Staying calm in this" is unnatural; suggest "(How am I supposed to stay{lf}calm like this…?)"
+- [x] MARI0042:9EA9/MARI0042:9ECB - "Pointless things" sounds dismissive; suggest "It's like I've stopped{lf}overthinking things…"
+- [x] MARI0042:9FA8 - singular "shoulder" unnatural; suggest "Put an arm round her shoulders"
+- [x] MARI0050:6C9/MARI0050:6EF - drops the sense of continuing her game; suggest "Hayate, I'll be over there{lf}getting back to my adventure…"
+- [x] MARI0050:1558/MARI0050:157E - "such a fresh look" sounds like fashion commentary; suggest "N-no, um, you look so{lf}different in gym clothes…"
+- [x] MARI0050:23A0 - "From after that line" is awkward; suggest "…Pick it up from there."
+- [x] MARI0050:280A - "If only you're willing" sounds wistful; suggest "Yes, if you'd like to…"
+- [x] MARI0050:3056/MARI0050:3078 - dangling "like this" reads awkwardly; suggest "You say, \"Let's go,\" but…{lf}with your arms around me…"
+- [x] MARI0050:3B46 - punctuation order should be !? per glossary; suggest "An ending, just like that!?"
+- [x] MARI0050:5A51/MARI0050:5A79 - "Gave me the feel of it" is stiff; suggest "I thought I got the hang of{lf}it at rehearsal yesterday…"
+- [x] MARI0050:5EE8/MARI0050:5F0E - "More perfect than anyone" unnatural; suggest "And you're already better{lf}than anyone else!"
+- [x] MARI0050:60AB - "Even everyone else" is clumsy; suggest "And everyone else…"
+- [x] MARI0050:62B2/MARI0050:62E5/MARI0050:6307 - "Kind of pause" is cumbersome; suggest "Wh-what was with that…{lf}\"Oh, you were here?\" pause{lf}just now…?"
+- [x] MARI0050:72DD - Nagi's flustered stammer lost: "Y-yes, very well."
+- [x] MARI0050:7D2E/7D56/7D8B/7DB1 - narrator deadpan weak: "Hayate's service as a butler{lf}was beyond reproach…{lf}It irked Nagi, but what{lf}could she complain about?"
+- [x] MARI0050:83CC/83F4 - "Advice for me too" sounds translated: "Maria-san, could you give{lf}me some advice too…!"
+- [x] MARI0050:9C28/9C50 - "made it through a pinch" unidiomatic: "And once again, Hayate{lf}wriggled out of trouble."
+- [x] MARI0060:1802/1828 - Nagi needs bossiness: "Well? Out with it!{lf}Is something wrong?"
+- [x] MARI0060:1AB5/1AD9 - unnatural: "…Don't tell me you've{lf}forgotten our time together…?"
+- [x] MARI0060:22AF/22D7, 2D4E/2D76 - "Or … either" redundant: "(Or how I got shoved into{lf}the abyss right afterward…)"
+- [x] MARI0060:297C/29A0 - mechanical: "It was a proper ballroom{lf}dance, and you danced with me!"
+- [x] MARI0060:2ED1/2EF1 - lost rueful tone: "Boy, that was{lf}quite an ordeal, wasn't it?"
+- [x] MARI0060:3992/39B2 - "danced a ballroom dance" repetitive: "We did some ballroom dancing{lf}together, Milady. Remember?"
+- [x] MARI0060:3BB7 - awkward written stutter "Ph-phew": "(Wh-what a relief…)"
+- [x] MARI0060:44CB/4534/455A - "tasting the fear of defeat" too literal: "So… how can I put this?" / "For the first time in my life,{lf}I'm afraid I might fail…"
+- [x] MARI0060:4638/4660 - "elite fast track" sounds corporate: "(Spoken like someone who's{lf}had a clear path to the top…)"
+- [x] MARI0070:4F2 - "Can you hear me?" shifts meaning to hearing: "It's me! Do you recognize me?"
+- [x] MARI0070:22B3/22D7 - "go off playing" awkward: "How could I go off and play{lf}with my family sick in bed?"
+- [x] MARI0070:2ABD/2ADF - passive softens Nagi: "I'll stop this carnival for{lf}two at all costs!!"
+- [x] MARI0070:4EBD/4EE3 - "Got you blown away" ambiguous: "But that sank you last time!{lf}Are you sure it'll work?"
+- [x] MARI0071:37D - drops shared reference to 例の: "Today we'll finally try that…"
+- [x] MARI0071:D6A - plain "What?" loses drawn-out delivery: "Whaaat?!"
+- [x] MARI0071:1F8F/1FA5 - identical wording undersells second beat: "Thank goodness…{lf}Oh, thank goodness…!"
+- [x] MARI0071:2F8F/2FB5 - cumbersome punchline: "Hayate never realized{lf}he had the option to say no."
+- [x] MARI0071:3B0F - may sound sarcastic: "Wow, you really surprised me!"
+- [x] MARI0071:4EDF - leading lone question mark awkward: "Hm? What is it?"
+- [x] MARI0071:5475/5497 - "a normal kind of happy" unnatural, "okay?" defensive: "would make anyone happy.{lf}That's all I meant, really!"
+- [x] MARI0071:5515/5537 - "Totally!" too casual for Hayate: "Oh, y-yes, of course!{lf}I understand! I do!"
+- [x] MARI0071:5838/585E - "keep at the game order" awkward: "she said she'd go finish{lf}ordering games in her room…"
+- [x] MARI0071:58C9 - incomplete without object: "and I haven't seen her since."
+- [x] MARI0071:5FDF - "You hopeless guy" sounds translated: "Heh. You're hopeless."
+- [x] MARI0071:6BB7/6BDF, 6E40/6E68, 711C/7144 - comma splice and stiff "Now, next is…" (keep repetition for the running gag): "I see. I'll go with this one.{lf}Now, what's next…"
+- [x] MARI0072:1215/1252/126A - awkward split after "you know?": "Hey, Debt Butler, ya know{lf}what kinda guy{lf}Maria-san goes for?"
+- [x] MARI0072:2D5F - "called" suggests a phone call: "So I thought I'd check on you."
+- [x] MARI0072:2ED8 - unidiomatic: "You don't look fine to me."
+- [x] MARI0072:4664/468C - "Even on a stand, the ceiling's so high" awkward: "Even on a stool, I can't{lf}reach the ceiling… Hup!"
+- [x] MARI0072:49B8/49DE - "half an hour" adds precision for 数十分: "After wrestling with the{lf}giant chandelier for ages…"
+- [x] MARI0072:6671 - comma before ellipsis looks accidental: "Stop… Ah…"
+- [x] MARI0072:8495 - "But not the reverse" mechanical: "It only works one way… Ha ha."
+- [x] MARI0072:8D0C/8D34 - "being wiped" clinical: "Well, I can hardly feel{lf}the towel on my back…"
+- [x] MARI0072:8F14/8F38 - capitalized "THAT" too emphatic for Maria: "(He needn't be quite so{lf}shy about it…)"
+- [x] MARI0072:9B09/9B2D - "I think, ah" translated and repeats next line: "Oh, Maria-san really is{lf}just a normal girl after all."
+- [x] MARI0072:B3DB/MARI0072:B3FD - "all along" reads retrospective, not persistent thoughts; suggest "can't seem to stop{lf}thinking about Hayate-kun…" (kept: already fixed)
+- [x] MARI0080:3DE/MARI0080:404 - doubled "but" across the next box weakens timing; suggest "…It sounds nothing like{lf}preparations…"
+- [x] MARI0080:C75/MARI0080:C9D - "The ideal helper for us" sounds translated; suggest "We've found the perfect{lf}person to help us!"
+- [x] MARI0080:1597 - "Who are you explaining to?" sounds incomplete; suggest "Who are you talking to?"
+- [x] MARI0080:225A - "mystery blue tarp" awkward, drops stage location; suggest "Hayate spots a strange blue{lf}tarp in a corner of the stage."
+- [x] MARI0080:3381/MARI0080:33A9 - "wipe away that incident" unnatural; suggest "(…No… I wanted to put{lf}that whole ordeal behind me…)"
+- [x] MARI0080:4B5D - "Like I said" too brusque for Maria; suggest "…What I'm trying to say…!!"
+- [x] MARI0080:5A72/MARI0080:5A8C - "now that" leaves a dangling clause before the full stop; suggest "Okay then~, the set's{lf}all ready~."
+- [x] MARI0080:6E72/MARI0080:6E98 - "keeps" and "again and again" redundant; suggest "Maria keeps a wary eye{lf}on Makimura."
+- [x] MARI0080:790F/MARI0080:794A/MARI0080:7962 - "accident coverage" then "insurance" sounds repetitive; suggest "and we'll pay for any damage!{lf}I even took out{lf}insurance!"
+- [x] MARI0080:7E00 - "No explosion punchline?" clipped; suggest "The punchline isn't 'Boom!'?"
+- [x] MARI0080:81EA/MARI0080:820C - "every cute moment of you" unidiomatic; suggest "I'll get you looking your{lf}cutest, Mari-pon~!"
+- [x] MARI0080:C35C - "that's a weird spot" loses the physical action; suggest "No… don't bump me there…!"
+- [x] MARI0080:C714 - "I'll rescue you right…" sounds unnaturally truncated; suggest "I'll save you right n…!!"
+- [x] MARI0081:23CC - "quietly getting into the role" understates the narrator's amusement; suggest "Turns out Hayate's really{lf}getting into it, too."
+- [x] MARI0081:353C/MARI0081:355E - "Well" obscures his negative answer; suggest "No… I spotted something{lf}that looked like it, but…"
+- [x] MARI0081:462F - "Naive… so naive!" stiff as a combat taunt; suggest "Heh heh… Too easy! Too easy!"
+- [x] MARI0081:498C - keep consistent with the earlier taunt; suggest "Too easy!"
+- [x] MARI0081:533B - supplying "save me" weakens the unfinished sleep-talk; suggest "…I know he'll… he'll…" (kept: already fixed, no "save me" supplied)
+- [x] MARI0081:65FC/MARI0081:661C - past tense breaks the present-tense action narration; suggest "Hayate hits Deka-Eight with{lf}the Crotch Buzzer!"
+- [x] MARI0081:6847/MARI0081:686B - "Good kids out there" sounds translated; suggest "…H-hey, kids…{lf}…don't try this… at home…"
+- [x] MARI0081:6DDA/MARI0081:6DF2 - "plain as day" dilutes the smell exaggeration; suggest "This guy just plain{lf}reeks of death!"
+- [x] MARI0081:7D2F/MARI0081:7D4F - "right down to the brain" anatomically awkward; suggest "The pain's so bad even{lf}my brain's gone numb!"
+- [x] MARI0081:8288/MARI0081:82A8 - "with it any stronger" awkward; suggest "…What do you plan to do{lf}once it's even stronger…?"
+- [x] MARI0081:95B2 - third person makes Shiori's accusation less immediate; suggest "All your fault, Ayasaki-kun…"
+- [x] MARI0081:9B25 - "destiny" adds romantic fatalism; suggest "It's mandatory, right?"
+- [x] MARI0081:9BCD/MARI0081:9BF3 - "leans to Maria" unidiomatic; suggest "Hayate holds the antidote in{lf}his mouth and leans closer."
+- [x] MARI0081:A0FC/MARI0081:A122 - loses the nervous stammer; suggest "(No… but… n-now that I've{lf}come this far…)"
+- [x] MARI0081:B070/MARI0081:B0A5/MARI0081:B0C9 - "this deeply unsatisfied feeling of mine" stiff; suggest "(…What is this feeling…?) / (Why do I feel so utterly{lf}cheated…?)"
+- [x] MARI0081:DD10/MARI0081:DD28 - repeated vocative "Maria-san" unnatural; suggest "For you, Maria-san…{lf}and for your memories…" (kept: already fixed)
+- [x] MARI0090:316/MARI0090:338 - "Held every eye in awe" awkward; suggest "was a triumph. The audience{lf}couldn't look away."
+- [x] MARI0090:4D0/MARI0090:4F4 - "Safely out of the hospital" ominous, tense shift; suggest "Hinagiku, out of the hospital,{lf}watched from the audience."
+- [x] MARI0090:E04/MARI0090:E2C - dangling "my eyes caught"; suggest "Blind to the truth, I saw{lf}only what was before me…"
+- [x] MARI0090:13F9/MARI0090:1421 - "A girl rises in Hayate's mind" too literal; suggest "At those words, Hayate{lf}pictures a certain girl."
+- [x] MARI0090:1647 - "The Sanzenin" needs plural or household noun; suggest "a home with the Sanzenins…)"
+- [x] MARI0090:188A/MARI0090:18C7/MARI0090:18EB - "both precious" syntax awkward; suggest "…You mean a great deal to me…{lf}and so, of course…{lf}does the princess."
+- [x] MARI0090:1BE5 - "The script line" mechanical; suggest "(…Oh, that's in the script.)"
+- [x] MARI0090:1CAB - "What a mixed feeling" unidiomatic; suggest "(…I don't know how to feel.)"
+- [x] MARI0090:1DEA/MARI0090:1E12 - "Giving … as a present" redundant; suggest "(Giving Maria-san a memory{lf}she'll treasure…)"
+- [x] MARI0090:2533/MARI0090:254D - trailing "maybe, but" indecisive for Nagi; suggest "…Well, you're still no match{lf}for me, of course…"
+- [x] MARI0090:4377 - "That figure from behind" reads like a stage direction; suggest "I know that silhouette…"
+- [x] MARI0090:4BA6/MARI0090:4BBA - "Maybe it was even more" unclear referent; suggest "…Actually…{lf}perhaps I gained even more…" (kept: already fixed)
+- [x] MARI0090:5329/MARI0090:533D/MARI0090:5376/MARI0090:5396 - reversal clumsy; suggest "At what sounded almost{lf}like a confession of love…{lf}the two grew much closer…{lf}Or so you'd think."
+- [x] MARI0090:56C7/MARI0090:56E3 - "Skips a beat a little" unidiomatic; suggest "(but now I just feel{lf}a little flutter…)"
+- [x] MARI0090:6000/MARI0090:60D7 - awkward inversion, tense shift; suggest "There in the corner stands{lf}the Hakuo statue."
+- [x] MARI0090:634A/MARI0090:6372 - "since a long, long time ago" sounds translated; suggest "Yes. Apparently, it's been{lf}here for a very long time."
+- [x] MARI0090:68FA/MARI0090:691A - "FLASH! and glows" awkward; suggest "Then the statue lights up{lf}with a blinding FLASH!"
+- [x] MARI0090:6CCF - past tense breaks present-tense narration; suggest "The Hakuo statue speaks."
+- [x] MARI0090:79E3/MARI0090:7A0B/MARI0090:7A4A - "Just, her partner being…" cumbersome; suggest "…Only one thing bugged me.{lf}Your partner was that{lf}beansprout instead of me…"
+- [x] MARI0090:8973 - "Of course it'd be that" unnatural; suggest "I suppose I should've known…"
+- [x] MARI0090:993A/MARI0090:9950 - object of "chat with" unclear; suggest "I could chat with it{lf}when I have time to spare."
+- [x] NAGI0001:C98/NAGI0001:CBE - "heavy abridgment" too academic; suggest "…You left quite a bit out,{lf}but that's the gist, yes."
+- [x] NAGI0001:12B5/NAGI0001:130C - "of course" makes Nagi too certain; suggest "(At the very end…{lf}a k-kiss scene…)" / "(Would they really have one?)"
+- [x] NAGI0001:1A7D/NAGI0001:1A8F - "Even if you ask us that" literal; suggest "Well,{lf}what do you want us to say?"
+- [x] NAGI0001:404D - trailing "indeed" sounds tacked on; suggest "That had escaped me entirely."
+- [x] NAGI0001:4BEA - "lay carelessly" gives the statue intent; suggest "The statue lay on its side,{lf}as if tossed aside."
+- [x] NAGI0001:5460 - "Ah, that's right, that event" awkward; suggest "I'd almost forgotten about it."
+- [x] NAGI0001:5C04/NAGI0001:5C2A - "the Prince role" unnatural; suggest "Only if Hayate plays{lf}the Prince, got it?"
+- [x] NAGI0002:775/NAGI0002:7B0 - "By lottery, the play is" stilted; suggest "…And the draw gives us…{lf}"Cinderella"!"
+- [x] NAGI0002:19D7/NAGI0002:19FD, NAGI0002:21E2/NAGI0002:220A - "in a wild direction" awkward; suggest "snagged a bouquet that had{lf}sailed way off course!"
+- [x] NAGI0002:2D95/NAGI0002:3C9E - "cast in a role" redundant; suggest "Who would you like to cast?"
+- [x] NAGI0002:329D/NAGI0002:32C1 - "the Prince hasn't even been decided" unnatural; suggest "H-Hayate… we haven't even{lf}picked a Prince yet…!"
+- [x] NAGI0002:33BF - "Uh, huh…?" can read as agreement; suggest "H-huh…?"
+- [x] NAGI0002:3BC0 - "Okay, okay!" sounds impatient for eager volunteering; suggest "Ooh, me, me!"
+- [x] NAGI0002:4737 - "the partner" impersonal; suggest "Well, I don't have to be{lf}the one playing opposite her…"
+- [x] NAGI0002:4D39/NAGI0002:4D78/NAGI0002:4DA0 - stacked qualifiers bury the fourth-wall aside; suggest "…All I did was follow{lf}that voice's advice,{lf}and it looks like Milady's{lf}back in a good mood."
+- [x] NAGI0003:2119/NAGI0003:2139 - "Like they say" invents a proverb; suggest "I suppose at times{lf}like this…"
+- [x] NAGI0003:21BD/NAGI0003:2239 - レレレ catchphrase shortened differently each time; use the same form both times, e.g. "Sweepity-sweep-sweep"
+- [x] NAGI0003:270C/NAGI0003:2732/NAGI0003:276D - third person "Hayate has a thing" reads as monologue; suggest "I-I see… so you've got{lf}a thing for heroines who{lf}fall from the sky too…"
+- [x] NAGI0003:2DEF/NAGI0003:2E0F - "Below is no good" literal; suggest "From below won't work.{lf}From above is more mystical."
+- [x] NAGI0003:34B1 - "belongs in the sky" misses the falling-heroine trope; suggest "Heroines fall from the sky!"
+- [x] NAGI0003:38DE/NAGI0003:3902 - inserted "the hook" makes the lecture cumbersome; suggest "The first five minutes have{lf}to hook the audience!"
+- [x] NAGI0003:46B4/NAGI0003:46D6 - "lacking something fun" sounds translated; suggest "I just think it's still{lf}missing that spark…"
+- [x] NAGI0003:5DB7/NAGI0003:5DD5 - "enough lovey-dovey" uses the adjective as a noun; suggest "This isn't nearly{lf}lovey-dovey enough!"
+- [x] NAGI00031:86A/NAGI00031:890 - unneeded comma; suggest "toils for his cute young lady{lf}in this adventure game."
+- [x] NAGI00031:C46/NAGI00031:C6E - "and into wanting to kill him" weakens the punchline; suggest "He's so dense I'm past fed up.{lf}Now I just want to kill him!"
+- [x] NAGI00031:E49/NAGI00031:E6B - "whisper thoughts into this hero" unnatural; suggest "When I whisper an idea{lf}in the hero's ear…"
+- [x] NAGI00031:F6D/NAGI00031:F95 - "pitiful" can sound contemptuous from Hayate; suggest "I feel kind of sorry{lf}for the hero."
+- [x] NAGI00031:1991 - punctuation order vs glossary (!?); suggest "Whoaaa!?"
+- [x] NAGI00031:393B - "you're resetting it" implies Hayate holds the console; suggest "Huh? You want me to reset it?"
+- [x] NAGI00031:3C95 - "and go" sounds like an extra instruction; suggest "All right… Reset… There."
+- [x] NAGI00031:3E37/NAGI00031:3E5B - "this kind of turn" awkward; suggest "Why do I have such a bad{lf}feeling about this…?"
+- [x] NAGI0004:85C/NAGI0004:86E - "So, with that" too formal; suggest "Well, that's settled.{lf}I'm going back to bed."
+- [x] NAGI0004:1234 - period after "but" makes the trail-off abrupt; suggest "W-well… Yes, but…"
+- [x] NAGI0004:1341/NAGI0004:1367 - awkward structure; suggest "I'm so tired, my legs are{lf}as stiff as sticks."
+- [x] NAGI0004:1DE9/NAGI0004:1E0F - stacked noun phrases sound mechanical; suggest "…I'd rather you carried me{lf}like a princess…"
+- [x] NAGI0004:2FD3/NAGI0004:2FFB - "picking choices" redundant; suggest "Geez… If you don't think of{lf}me when you make a choice,"
+- [x] NAGI0004:3B0E/NAGI0004:3B24 - "this much is only natural" translated-sounding; suggest "Oh, it's nothing.{lf}It's all part of my duties."
+- [x] NAGI0004:3B5F/NAGI0004:3B83/NAGI0004:3BC2 - "a massage or two… I'll gladly give one" disconnected; suggest "If you'd like a massage{lf}or two, Milady…" / "I'd gladly oblige anytime."
+- [x] NAGI0004:4D0F/NAGI0004:4D37 - "worn out" spot unnatural; suggest "Pretty sore around here,{lf}wouldn't you say?"
+- [x] NAGI0004:5852 - "Kneaded by Life's Waves" sounds awkward; suggested: Life Rubs Me the Wrong Way End
+- [x] NAGI00041:302 - awkward questioning cadence; suggested: I think it's much better.
+- [x] NAGI00041:3AF/NAGI00041:3D5 - "Then now" redundant; suggested: …Thank goodness! Now / we can go to school!
+- [x] NAGI00041:53D/NAGI00041:565 - literal wording weakens Nagi's smugness; suggested: School's only fun if you / go once in a while.
+- [x] NAGI00041:1899 - drops "waiting"; suggested: Yes, they're waiting outside.
+- [x] NAGI00041:1F8A - stiff, loses teasing echo; suggested: You sure kept us waiting~
+- [x] NAGI00041:457B/NAGI00041:45A1 - "Not responding here" clinical; suggested: (I wouldn't be much of a man / if I backed out now…!!)
+- [x] NAGI00041:4F63/NAGI00041:4F8B - "right straight" less idiomatic; suggested: Nagi lands a straight right / square in Hayate's face!
+- [x] NAGI00042:327 - missing verb; suggested: Yes… Nagi looks so pretty…
+- [x] NAGI00042:AE0 - "what was natural" sounds translated; suggested: I only did what anyone would.
+- [x] NAGI00042:DDF/NAGI00042:E05 - awkward; suggested: (Hayate… There's something / different about him today…)
+- [x] NAGI00042:1030/NAGI00042:1050 - sounds like qualified reluctance; suggested: I… don't mind a little / thing like that…
+- [x] NAGI00042:153D/NAGI00042:1563 - "leave yourself to me" sounds translated; suggested: Don't panic… just / let me lead…
+- [x] NAGI00042:17B0/NAGI00042:17D6 - stiff; suggested: (Wait… did I just say that? / That's so unlike me…)
+- [x] NAGI00042:2AC8 - "wait for you" suggests the Prince arrives later; suggested: I cannot linger!
+- [x] NAGI00042:3CD8/NAGI00042:3CFA - clauses omit objects; suggested: You… why'd you pick me up… / Ah! Don't touch me there!
+- [x] NAGI00042:4D3F - clumsy; suggested: No, with more… passion!
+- [x] NAGI00042:57E2/NAGI00042:580A - weakens Nagi's grumbling; suggested: I was going to take it easy / today, too… Hmph…
+- [x] NAGI00042:5BB6/NAGI00042:5BDE - misplaced time phrase, doubled hesitation; suggested: Um, Milady… about rehearsal… / I'm terribly sorry…
+- [x] NAGI00042:611C/NAGI00042:613E - cumbersome; suggested: Keep pulling Hayate's strings / next time, too!
+- [x] NAGI0005:3FF/NAGI0005:427 - "I really feel" softens Nagi; suggested: I can't go on like this! / That's what I think!
+- [x] NAGI0005:804 - stilted; suggested: What's bothering me… is…
+- [x] NAGI0005:CF1 - stilted (same line as 804); suggested: What's bothering me… is…
+- [x] NAGI0005:14CD/NAGI0005:14F3 - "being watched by myself" awkward; suggested: First, I'll get used to having / myself for an audience…!!
+- [x] NAGI0005:2386/NAGI0005:23AE - "in dead earnest" stiff for Nagi; suggested: I-I was taking this / seriously, you idiot…!!
+- [x] NAGI0005:2ADB/NAGI0005:2B03 - clumsy slogan; suggested: You'll improve much faster / if we practice together.
+- [x] NAGI0005:3A38 - "Practice makes perfect" misses the point about getting used to an audience; suggested: The best way to learn is to / dive right in!
+- [x] NAGI0005:561D - "The one I'm fated for" unnatural; suggested: You and I are meant to be!
+- [x] NAGI0005:5971/NAGI0005:5999 - "calm my feelings" literal; suggested: (Calm down… I've got to / calm down!)
+- [x] NAGI0005:5A38/NAGI0005:5A5E - "Why, she…?" awkward before the choices; suggested: So how does Nagi decide / to calm her nerves…?
+- [x] NAGI0005:69C9 - "That just now… wasn't it" unclear; suggested: It's… not what you think!
+- [x] NAGI0005:6DE4/NAGI0005:6E02 - "picking this choice" redundant; suggested: I admire your nerve for / choosing that option, but…
+- [x] NAGI00051:32A/NAGI00051:352 - ドーム repeated; "stadium" vs "dome" weakens the running joke; suggested: I could even perform in / a domed stadium now!
+- [x] NAGI00051:3E6 - same dome joke; suggested: A d-dome…?
+- [x] NAGI00051:460/NAGI00051:486 - same dome joke; suggested: What, you think I can't / handle a dome?
+- [x] NAGI00051:870/NAGI00051:88A - "keep you company all the way" passive; suggested: Of course! I'll run through / it with you!
+- [x] NAGI00051:155A - awkward, blunts deadpan; suggested: Uh, what line?
+- [x] NAGI00051:200B - unnatural; suggested: How long does this go on…?
+- [x] NAGI00051:2F00/NAGI00051:2F20 - "away by the chest" suggests grabbing; suggested: Nagi gives Hayate a shove / in the chest.
+- [x] NAGI00051:3172 - "going home first" literal; suggested: I'm going home without you…!!
+- [x] NAGI0006:1D95/NAGI0006:1DBD - "dead straight" unnatural; suggested: (So much for being subtle! / I just blurted it out!)
+- [x] NAGI0006:28BA/NAGI0006:28D8 - "romance plays" awkward; suggested: The Hakuo statue adores / romantic plays,
+- [x] NAGI0006:290D/NAGI0006:2935 - "the romance it likes" mechanical; suggested: so it turns every play / into its kind of romance.
+- [x] NAGI0006:32CC/NAGI0006:32E4 - "butting in" loses link to the cry; suggested: Sorry for making such / a racket again.
+- [x] NAGI0006:4447/NAGI0006:446F - "as many eyes as possible" unnatural; suggested: I thought she'd better get / used to all eyes on her.
+- [x] NAGI0006:5457/NAGI0006:547D - trailing "like this" weakens the beat; suggested: I'm right here / beside you.
+- [x] NAGI0006:58FC/NAGI0006:5922 - "feel so much tenderness toward" clinical; suggested: (Why does Milady mean / so much to me…?)
+- [x] NAGI0006:750D/NAGI0006:754C/NAGI0006:7564 - "your cool witch" / "show it" awkward; suggested: Wataru-kun, let's show / Saki-san what a cool witch / you make.
+- [x] NAGI0006:8034/NAGI0006:8050 - awkward construction; suggested: And so, my dear child, / I bestow this upon you.
+- [x] NAGI0006:8C0F/NAGI0006:8C35 - sounds translated; suggest "Wh-where do you think you're{lf}putting that hand…?!" (kept: current line already natural and faithful)
+- [x] NAGI0006:93CA/NAGI0006:93F2 - "utterly heartless" softens Saki's indignation; suggest "How cruel… How awful…{lf}You're a monster, Hayate-san!"
+- [x] NAGI00061:A52/NAGI00061:A72 - awkward; suggest "(Why's she mad about what{lf}I did to Saki-san…?)"
+- [x] NAGI00061:13B8/NAGI00061:13E0 - overly literal; suggest "With each passing day,{lf}Hayate's feelings grow."
+- [x] NAGI00061:15B8/NAGI00061:15DC/NAGI00061:1615 - inverted narration cumbersome; suggest "The lights were out.{lf}Hakuo Academy stood empty…{lf}But figures were closing in."
+- [x] NAGI00061:1CD9/NAGI00061:1D01/NAGI00061:1D30 - reveal sounds disjointed; suggest "Yes… remember those men{lf}who raided Sakuya's ship?{lf}Well, here they are."
+- [x] NAGI00061:24DD - "So reliable!!" unnatural; suggest "We can count on you!!"
+- [x] NAGI00061:2BA2/NAGI00061:2BCA - may read as sparing butlers effort; suggest "we'll win before the butlers{lf}can even make a move…!!"
+- [x] NAGI0007:1E6/NAGI0007:20C - misses temporary return; suggest "Festival preparations over,{lf}Hayate's home for a bit."
+- [x] NAGI0007:5DA - stiff; suggest "I see. Thank you!"
+- [x] NAGI0007:1153/NAGI0007:1177 - unnatural; suggest "(Hayate and I will be drawn…{lf}even closer together…)" (kept: current is natural and keeps "than now")
+- [x] NAGI0007:3227/NAGI0007:3245 - hard to follow; suggest "Then… s-seal our…{lf}seal our vow with a kiss…!"
+- [x] NAGI0007:327A/NAGI0007:329C - trails off unnaturally; suggest "(Hayate's face… It's so…{lf}so close…!)"
+- [x] NAGI0007:3E45/NAGI0007:3E6B - suddenness omitted; suggest "…Hayate… How could he just{lf}do that out of the blue…?" (kept: already fixed)
+- [x] NAGI0007:4187/NAGI0007:41AF - "pull off the festival safely" awkward; suggest "Can Hayate and the others{lf}pull off the festival?" (kept: already fixed)
+- [x] NAGI0007:41E6/NAGI0007:420E - stiff; suggest "Just what is that shady gang{lf}plotting as they close in…?" (kept: already fixed)
+- [x] NAGI0008:652/NAGI0008:674 - dangling "together" muddles the correction; suggest "Yes! With Cinderella and me…{lf}I mean, Milady and me…" (kept: already fixed)
+- [x] NAGI0008:812 - detached; suggest "How much longer till we start?" (kept: already fixed)
+- [x] NAGI0008:1045 - "Don't we just" has no matching verb; suggest "Aren't we just~?" (kept: already fixed)
+- [x] NAGI0008:11FC/NAGI0008:121A - Japanese word order; suggest "Nagi and Hayate-sama…{lf}Today they're a bit… um…" (kept: already fixed)
+- [x] NAGI0008:2290/NAGI0008:22B4 - clinical; suggest "And so the torment{lf}of Cinderella begins." (kept: already fixed)
+- [x] NAGI0008:28F9 - unidiomatic; suggest "My fears were well founded." (kept: current "spot on" line already idiomatic)
+- [x] NAGI0008:2EA5 - unnatural; suggest "Is this some kind of plot?!" (kept: already fixed)
+- [x] NAGI0008:34C0/NAGI0008:3570 - awkward fragment, more mock-pompous; suggest "Hmm… I say, this is…{lf}rather dull." (kept: already fixed)
+- [x] NAGI0008:4303/NAGI0008:4329 - gamer terminology; suggest "At this rate, I won't make{lf}the leaderboard…!" (kept: already fixed)
+- [x] NAGI0008:48DC/NAGI0008:4902 - wooden; suggest "And so Cinderella had{lf}a grand old time." (kept: already fixed)
+- [x] NAGI0008:648E/NAGI0008:64A6 - "End it on your own" reads as doing it alone; suggest "…Don't you dare{lf}end the play there!" (kept: already fixed)
+- [x] NAGI00081:56D/NAGI00081:595 - slightly clinical for tsundere embarrassment; suggest "I-idiot… You're making me{lf}blush with all that praise…" (kept: already fixed)
+- [x] NAGI00081:7C3/NAGI00081:7DF - vague about costume damage; suggest "Nagi, a seam on your costume{lf}is coming loose." (kept: already fixed)
+- [x] NAGI00081:BA8/NAGI00081:BCA - "A stage with Hayate" literal; suggest "Heh… Onstage with Hayate…{lf}I can't wait!" (kept: already fixed)
+- [x] NAGI00081:D7E - normalize repeated ellipses; suggest "Mmph…!!!" (kept: already fixed)
+- [x] NAGI00081:1377 - normalize repeated ellipses; suggest "…Milady…" (kept: already fixed)
+- [x] NAGI00081:18AB - awkward, shifts tense; suggest "And what do they find…?" (kept: already fixed)
+- [x] NAGI00081:2857 - undersells the self-correction gag; suggest "…Wait, why are we leaving?!" (kept: already fixed)
+- [x] NAGI00081:3D4D - "Is?" unnatural prompt; suggest "…And that is?" (kept: already fixed)
+- [x] NAGI00081:466E/NAGI00081:4694 - stilted; suggest "Well, if there's no prize,{lf}why even kidnap her?" (kept: already fixed)
+- [x] NAGI00081:4781/NAGI00081:47A3 - "It must be" too certain; suggest "A clock tower… Could it be{lf}the council room?" (kept: already fixed)
+- [x] NAGI00081:591E/NAGI00081:5934 - unidiomatic; suggest "Now I'm gonna{lf}demand a ransom for you." (kept: already fixed)
+- [x] NAGI00081:5CF7/NAGI00081:5D1F - ambiguous mic instruction; suggest "Everyone, join Nagi!{lf}Call out to Hayate!" (kept: already fixed)
+- [x] NAGI00081:63E9/NAGI00081:6411 - awkward comma; suggest "I knew it… Wherever I am,{lf}you'll come if I call." (kept: already fixed)
+- [x] NAGI00081:64DE/NAGI00081:6551 - third-person "Milady" distant; suggest "For you, Milady,{lf}I'd go anywhere!" / "Because, Milady…{lf}you're precious to me!" (kept: already fixed)
+- [x] NAGI00081:685D/NAGI00081:6881 - tag question ends with period; suggest "I should deal with you{lf}first, shouldn't I?" (kept: already fixed)
+- [x] NAGI00081:6C63 - "come-e-e-e" stretches a silent letter; suggest "Here I coooome!"
+- [x] NAGI00081:6D5B - reviewer thinks it may exceed 30; suggest "Now… Sanzenin Secret Art…!!" (kept: 33 letters, fits 34 choice limit)
+- [x] NAGI00081:7F34 - "ope-e-en" mechanical; suggest "…You're wide ooopen!!"
+- [x] NAGI00081:870D/NAGI00081:8733 - trailing "okay?" softens her scolding; suggest "Honestly… You had me worried{lf}for a second there!"
+- [x] NAGI00081:8FA5/NAGI00081:8FCD - "refreshing smile" literal; suggest "Hayate beams, his teeth{lf}sparkling."
+- [x] NAGI00081:932B/NAGI00081:9353 - repeated "only" clumsy; suggest "Not at all. I was only{lf}doing my duty." (kept: fixed via P1143 wording instead)
+- [x] NAGI00081:996A - apology too deferential for Nagi; suggest "The wait's over!"
+- [x] NAGI00082:67D/NAGI00082:69F - "to me" makes the pledge one-sided; suggest "Will you join me in a vow{lf}of eternal love…?"
+- [x] NAGI00082:1398 - "something left over" sounds like leftovers; suggest "Was there more to it?"
+- [x] NAGI00082:21C7 - stiff; suggest "Some big brother you are!"
+- [x] NAGI00082:34D5 - "talk-k-k" reads as stutter; suggest "Enough taaaalk…!"
+- [x] NAGI00082:48F8/NAGI00082:4916 - "misunderstandings breed more" sounds unfinished; suggest "was back in the mire, each{lf}mix-up spawning another."
+- [x] PROLOGUE:1B24/PROLOGUE:1B44 - "the maid of this mansion" is stiff; suggest "She works as a maid{lf}here at the mansion."
+- [x] PROLOGUE:3223/PROLOGUE:324B - "the world's balance will fall" unidiomatic; suggest "If Milady skips school, it'll{lf}throw the world off balance…"
+- [x] PROLOGUE:32AC/PROLOGUE:32D4 - loses Hayate's escalating delivery; suggest "The world will split in two,{lf}and an epic war will begin!"
+- [x] PROLOGUE:359C/PROLOGUE:35C4 - naming Haruhi outright loses the indirect wink of 団長じゃないんだから; suggest "As if I could change the world{lf}alone! I'm no Brigade Chief…"
+- [x] PROLOGUE:3F57 - internal tilde breaks the honorific spelling; suggest "…Hayate-kun~?"
+- [x] PROLOGUE:54FC/PROLOGUE:5524 - "Festival Hinagiku just said" awkward; suggest "So it's that Grand Stage{lf}Festival Hinagiku mentioned?"
+- [x] PROLOGUE1:5A4/PROLOGUE1:5C2 - "unreliable-seeming" cumbersome; suggest "But as helpless as Isumi{lf}may seem, she has…" (kept: fixed via P1124 wording instead)
+- [x] PROLOGUE1:9D1/PROLOGUE1:9E9 - "which way lies her tomorrow" sounds translated; suggest "Isumi, the wandering psychic…{lf}Which way to tomorrow?!"
+- [x] PROLOGUE1:136B/PROLOGUE1:1383 - softens the attitude Hinagiku calls out; suggest "…Fine, I'll do you a favor{lf}and listen."
+- [x] PROLOGUE1:1DFF/PROLOGUE1:1E19 - awkward; suggest "and make sure you pick a play{lf}for the festival, okay?"
+- [x] PROLOGUE1:2B69 - three redundant expressions; suggest "Abso-positively, my good man!"
+- [x] PROLOGUE1:2D61/PROLOGUE1:2D7D - breaks Izumi's bubbly rhythm; suggest "Okay, let's pick a play{lf}right away~!"
+- [x] PROLOGUE1:389D/PROLOGUE1:38C1 - too technical; suggest "Th-there's more to the story{lf}than just running, you know!"
+- [x] PROLOGUE1:50D3/PROLOGUE1:516E - awkward tail on the sales pitch; suggest "Look how many happy couples{lf}from all over the country{lf}wrote in to say they really{lf}did get together!"
+- [x] PROLOGUE1:64CC - unidiomatic; suggest "Repetition is Comedy 101."
+- [x] PROLOGUE1:6D2B - disconnected from the numerical setup; suggest "…might be a stretch."
+- [x] SAKU0010:439/SAKU0010:459 - "The Sakuya whom" stiff; suggest "And Sakuya, Hayate's pick{lf}for a comedy partner…"
+- [x] SAKU0010:24F4/SAKU0010:250C - repeated "too" is clumsy; suggest "Was that one a bit{lf}too easy as well, huh?"
+- [x] SAKU0010:31A1/SAKU0010:31BD - "ya're" reads awkwardly; suggest "Oho! Got ya curious{lf}now, have I?"
+- [x] SAKU0011:63B/SAKU0011:65F - present tense jars with the narration; suggest "His curiosity piqued,{lf}Hayate peeked in."
+- [x] SAKU0011:BDD/SAKU0011:C05 - missing closing punctuation; suggest "Don't scoff at Look That Way,{lf}Hakuo's official sport!"
+- [x] SAKU0011:17D0/SAKU0011:17F2 - "seek revenge" overstates リベンジ; suggest "If you desire a rematch,{lf}I'll take you on anytime!"
+- [x] SAKU0011:1860 - match the rematch offer; suggest "Request a rematch"
+- [x] SAKU0011:1CEB/SAKU0011:1D0D/SAKU0011:1D3C/SAKU0011:1D54 - inverted construction sounds translated; suggest "I'll show you what{lf}real Look That Way is…{lf}right here,{lf}right now!"
+- [x] SAKU0011:2B77/SAKU0011:2B95 - "Storm of gripes" awkward; suggest "If we did that,{lf}we'd be flooded with complaints."
+- [x] SAKU0011:31CA - "Three days out" sounds like scheduling; suggest "Toward three days from now"
+- [x] SAKU0011:3D68/SAKU0011:3D82 - "I'm choosing, on purpose" redundant; suggest "I think I'll go ahead{lf}and skip it anyway."
+- [x] SAKU0011:44DE/SAKU0011:44FC - "What a high level" literal; suggest "…That's Milady for you.{lf}She's in a league of her own…"
+- [x] SAKU0011:4BA1/SAKU0011:4BB3 - "Naive!" awkward taunt; suggest "Too easy!{lf}Far too easy, Hayate!"
+- [x] SAKU0011:5429/SAKU0011:544F - "Please keep enjoying" too polite for Nagi; suggest "Now then, enjoy{lf}the rest of the story!"
+- [x] SAKU0011:640E/SAKU0011:6430 - sharpen the closing punchline; suggest "Hayate's idea carried the day{lf}without winning anyone over."
+- [x] SAKU0020:606/SAKU0020:624 - isolated preposition; suggest "…And the winner of{lf}the draw is…"
+- [x] SAKU0020:1771/SAKU0020:1787 - "Really agonizing" incomplete; suggest "Wataru-kun's really{lf}agonizing over this…"
+- [x] SAKU0020:1CA7 - doubled ellipses conflict with the punctuation ruling; suggest "…Me…?"
+- [x] SAKU0020:232B - "Drew a ladder lottery" awkward; suggest "We ran a ladder lottery{lf}a little while ago, and…"
+- [x] SAKU0020:2E6B - "That's her charm" restrained for Saku; suggest "Gotta love her for it, though."
+- [x] SAKU0020:31B6 - "Buggin' me" suggests irritation; suggest "Been dyin' to know more~!"
+- [x] SAKU0020:34AC - "Its cover name" stiff; suggest "Just an alias… The truth…!" (kept: "cover name" echoed later; used P1207 wording)
+- [x] SAKU0020:40EA - "Nope!" undersells ちゃうわ!; suggest "Like heck I am!"
+- [x] SAKU0020:45E5 - "punchline hasn't dropped" less idiomatic; suggest "No, no… The punchline{lf}hasn't landed yet…"
+- [x] SAKU0020:66D9 - "coach yer acting" awkward; suggest "Want some actin' tips from me?"
+- [x] SAKU0020:72C0 - menu choice reads like a fragment; suggest "Just one? Personality."
+- [x] SAKU0020:79C6/SAKU0020:79EE - "Thoroughly learned it!" unnatural; suggest "O-of course I have!{lf}I've learned my lesson!"
+- [x] SAKU0020:7AE5/SAKU0020:7AFF - loses her spectator role; suggest "I'll come watch rehearsals{lf}starting tomorrow~."
+- [x] SAKU0020:982E/SAKU0020:9850 - "old-geezer gag" loses the Showa reference; suggest "What's with the Showa-era{lf}dad joke?!"
+- [x] SAKU0020:A91A - duplicate ellipsis breaks the punctuation rule; suggested: "…It's angry."
+- [x] SAKU0030:357/SAKU0030:37B - "lazily waited for play practice" clunky; suggested: "and took it easy until" / "rehearsals began."
+- [x] SAKU0030:8D4/SAKU0030:8F4 - 悪霊 is "evil spirit", not "demon"; suggested: "Actually… an evil spirit's" / "loose in the old school building…"
+- [x] SAKU0030:102E - "That's not your character" sounds translated; suggested: "That's so unlike you."
+- [x] SAKU0030:2771/SAKU0030:2789 - "Ya get it!" reads as confirmation; suggested: "C'mon, ya know!" / "Even you oughta know that!"
+- [x] SAKU0030:2D24 - repeated ellipses break the punctuation rule; suggested: "…Ya big DUMMY!"
+- [x] SAKU0030:3A13 - "Uh, huh" can read affirmative; suggested: "…H-huh…?"
+- [x] SAKU0030:3F89/SAKU0030:3FAB - ending title could use the comeback joke; suggested: "One Smack Where It Hurts," / "No Comeback End" (kept: current title clear; comeback pun ambiguous)
+- [x] SAKU0030:598D - "sweet-talk" implies romance; suggested: "…Save the flattery, will ya?"
+- [x] SAKU0030:70CE/SAKU0030:70F6 - repeats same idea: "…Then watch me clear it…{lf}before Nagi does!"
+- [x] SAKU0030:7EDF/SAKU0030:7F32 - comparison split awkwardly: "You know a perfect score{lf}in a rhythm game…?{lf}I hear you get WAY more!"
+- [x] SAKU0030:82F9/SAKU0030:8358 - "inputs it by her notes" unidiomatic: "Sakuya follows her notes…{lf}and nails the sequence,{lf}clearing the final stage!"
+- [x] SAKU0030:95E8/SAKU0030:963F - technical wording: "Match the moves{lf}your opponent makes…{lf}and you score points!"
+- [x] SAKU0030:B0AC/SAKU0030:B125 - cumbersome clause: "(Sakuya-san was right there{lf}in the bath…){lf}(So why did I try to{lf}go in…?)"
+- [x] SAKU0030:BFA8 - literal, and "………" should be a single "…" per glossary: "…Hey… you…"
+- [x] SAKU0030:C76F/SAKU0030:C78F - labored rhetorical question: "…Thanks for pointin' out{lf}the obvious…"
+- [x] SAKU0030:CDD8 - "A little girl like me don't" leans Southern; suggested "Ya couldn't care less about{lf}a little girl like me, huh!" (CDD8/CDFE)
+- [x] SAKU0030:E09A - tag question weakens Nagi's suspicion; suggested "…What's with you two…?{lf}You're acting weird…" (E09A/E0BA)
+- [x] SAKU0030:F3A4 - restore polite address; suggested "Please, Sakuya-san… I'd love{lf}to share the stage with you!" (F3A4/F3BA)
+- [x] SAKU0030:F5C5 - "safely set to join" awkward; suggested "And so, Sakuya's all set{lf}to perform at the festival." (F5C5/F5E5)
+- [x] SAKU0040:1F9 - multiple ellipsis characters; suggested "…is over, too."
+- [x] SAKU0050:CAB - isolated "That!" sounds translated; suggested "…a gag that'll leave me{lf}in stitches! That's it!" (CAB/CD1)
+- [x] SAKU0050:113E - "Fire back a fierce comeback" redundant; suggested "Go big with the comeback"
+- [x] SAKU0050:1458 - stock literal; suggested "…Well…{lf}I don't know what to say…" (1458/146E)
+- [x] SAKU0050:2E2F - unidiomatic; suggested "Someday, someone will pass{lf}Princess Kaguya's trials." (2E2F/2E57)
+- [x] SAKU0050:33C2/SAKU0050:33EA - awkward comma splice; suggested: "Couldn't get the treasures" / "I asked for, so they quit?"
+- [x] SAKU0050:341B/SAKU0050:343D - "never worth much" too dismissive; suggested: "Figures. Guess that's as far" / "as their love for me goes…"
+- [x] SAKU0050:3B96/SAKU0050:3BBE - matchmaking pun could land as a full corny one-liner; suggested: "At least say, "I'll hook ya" / "up with a real catch!""
+- [x] SAKU0050:3CAA/SAKU0050:3CCE - "Ice cold" can read as a savage comeback; suggested: "Brr! I said it myself and" / "even I'm groanin'! Brr!"
+- [x] SAKU0050:77F7 - double ellipsis breaks the punctuation rule; suggested: "…Did you eat it?"
+- [x] SAKU0050:7A94/SAKU0050:7ABC - "the offering dango" unnatural; suggested: "She didn't touch the dango" / "set out as an offering…!"
+- [x] SAKU0050:7D0F - keep the nickname unsplit; suggested: "It's your fault, Debt Butler!"
+- [x] SAKU0050:851E/SAKU0050:8542 - "go back in time" suggests time travel; suggested: "Oh, so it'll wear off" / "after a while. What a relief~" (kept: already fixed: "wear off after a while")
+- [x] SAKU0050:9638 - "I gave you a comeback" unnatural; suggested: "I tried a comeback, but…"
+- [x] SAKU0050:972D/SAKU0050:97AA - "throw a comeback at me" / "give ya a reaction" sound mechanical; suggest "…A comeback…{lf}…at a time like this…?" / "How'm I s'posed to react?!"
+- [x] SAKU0050:9E2A/SAKU0050:9E50 - お嫁にいけん loses the echo with Hayate's joke at SAKU0070:27BB; suggest "What do I do… At this rate," / "I'll never be a bride…"
+- [x] SAKU0050:A12E - 人任せやないかい punchline is weak (also doubled ellipsis); suggest "…So ya make HER do it."
+- [x] SAKU0070:11C9 - "He gathers his memories" sounds translated; suggest "He tries to piece it together."
+- [x] SAKU0070:1368/SAKU0070:138E - repeated "and" and "mansion work" awkward; suggest "Sakuya-san's here, and…" / "I've still got chores to do…!"
+- [x] SAKU0070:1AF6/SAKU0070:1B14 - drops the feint surprise; suggest "They expect a nurse…" / "Bam! Lady doctor! More points!" (kept: feint already conveyed by "Make 'em expect")
+- [x] SAKU0070:22C9/SAKU0070:22EB - "this much is only natural" too formal for Saku; suggest "I'm a real sweetheart, so" / "of course I'd help ya out!"
+- [x] SAKU0070:2728/SAKU0070:2750 - Hayate asks Sakuya directly; suggest "…Um… Sakuya-san, did you" / "take my temperature?"
+- [x] SAKU0070:3239 - ブスッと stab gag lost; suggest "First, we stick ya with this…"
+- [x] SAKU0070:406D/SAKU0070:408B - "Half by force" is a calque; suggest "With a firm tug," / "Sakuya pulls Hayate close"
+- [x] SAKU0070:423E/SAKU0070:425E - "limp voice" unnatural; suggest "What's with that" / "weak little voice…?"
+- [x] SAKU0070:43B0 - doubled ellipsis breaks the punctuation ruling; suggest "W-well… but…"
+- [x] SAKU0070:6A46/SAKU0070:6A62 - "And then… only now" is cumbersome; suggest "Only then does Hayate realize{lf}what a pose they're in."
+- [x] SAKU0070:78AF - 軽い風邪: "mild cold" more idiomatic; suggest "it was just a mild cold…"
+- [x] SAKU0070:953F/SAKU0070:9567 - "The whole day today" redundant; suggest "Sakuya-san did everything{lf}for me today…"
+- [x] SAKU0070:95A2 - "She nursed me so much" unnatural; suggest "She took such good care of me…"
+- [x] SAKU0080:12EF/SAKU0080:130F - "Almost all ready already" awkward; suggest "Huh? Looks like everything's{lf}nearly set up already…"
+- [x] SAKU0080:271D - inverted English sounds stiff; suggested: "Tomorrow's the big day!{lf}The Grand Stage Festival!"
+- [x] SAKU0090:E42/SAKU0090:E66 - unidiomatic, loses Saku's casual delivery; suggested: "How 'bout you? When I say" / "Kaguya, what comes to mind?"
+- [x] SAKU0090:1284/SAKU0090:12A2 - "The family pillar" is a calque; suggested: "Kaguya's sole provider! Food," / "clothes, a roof over her head!"
+- [x] SAKU0090:22B2/SAKU0090:22D8 - mixed sentence constructions; suggested: "So doing a comedy routine" / "WAS a bad idea, wasn't it?!"
+- [x] SAKU0090:3E93 - "Good work, you" is a literal Kansai 自分; suggested: "Nice work there, pal." (kept: fixed via P33: "Nice work out there!")
+- [x] SAKU0090:4580/SAKU0090:45A8 - dangling noun phrase across boxes; suggested: "The king's never laughed…" / "Not once in his life…"
+- [x] SAKU0090:5A6E/SAKU0090:5A96 - English lacks the trailing pause; suggest "Yes… the very box Otohime" / "gave the famous Urashima Taro…"
+- [x] SAKU0090:61FD - "The legend every man craves" too abstract; suggest "The sword every man dreams of!"
+- [x] SAKU0090:640E/SAKU0090:6436 - "a Yamata no Orochi" treats a name as a species, stiff for Saku; suggest "Where d'ya expect to find" / "Yamata no Orochi these days?!"
+- [x] SAKU0090:673D/SAKU0090:6761 - 笑っていますぞっ flourish lost; suggest "The king's very first laugh!" / "He's laughing, I say!!"
+- [x] SAKU0090:6A50 - "Keep this roll going" mixes idioms; suggest "We're on a roll! Keep it up!"
+- [x] SAKU0090:70A2 - なんで僕まで shared predicament lost; suggest "…Why am I dressed up too…?"
+- [x] SAKU0090:8ABA/SAKU0090:8AF9/SAKU0090:8B1D - reads awkwardly across boxes; suggest "How do I feel…? Well, I…!" / "I want to stay" / "by your side…!" (kept: already fixed; reads smoothly now)
+- [x] SAKU0090:93B3/SAKU0090:93CB - "watery punchline" strained; suggest "So the final gag was Hayate" / "getting soaked again…"
+- [x] SAKU0090:9875 - "And bath" missing article; suggest "And a bath, laundry, cleaning…"
+- [x] SAMPLE:1B8/SAMPLE:205/SAMPLE:252/SAMPLE:29F - "Yes, indeed" too formal for Nagi; suggest "Yeah, that's right."
+- [x] TOEND:8F5 - "After a touch" unnatural; suggested "Tap to end the game~"
+- [x] ZMINIGAME:12B7 - Raoh parody too casual; suggested "I, Raoh, need no man's help{lf}to ascend to the heavens!" (12B7/12CD)
+- [x] ZMINIGAME:12F1 - weakens the iconic line; suggested "I have not a single regret!!"
+- [x] `DEMO:175E` - A deliberately mangled variation on the preceding futon pun. - The current 32-character choice exceeds the limit. Give the lamb pun a recognizable setup. - `My bed went baa! Bed-lamb!` (kept: already fixed; 27 letters, pun lands)
+- [x] `PROLOGUE:4344` - The bad ending named after Hayate's exact answer. - Restoring the wording from `2A5B`, `3BC1` and `3CB3` makes the repeated joke more immediate. - `No Real Reason Bad End`
+- [x] `PROLOGUE:502E–5056` - Hinagiku announces the festival. - “Is open!” sounds as though the performance has already begun, although selecting the play comes next. - `Hakuo Academy will host the{lf}Grand Stage Festival!`
+- [x] `PROLOGUE1:5A4–5C2` - Even seemingly unreliable Isumi has another side. - “Unreliable-seeming” interrupts the narrator's otherwise smooth, deadpan buildup to her exorcism. - `But as lost as she seems…{lf}even Isumi has…`
+- [x] `PROLOGUE1:1701` - A man never goes back on his word. - The 32-character choice exceeds the limit. Keep the exaggerated masculine resolve. - `A man keeps his word!` (kept: 32 letters fits 34 choice limit)
+- [x] `PROLOGUE1:64CC` - Repetition is a basic principle of comedy. - “Repetition is comedy basics” sounds unnatural and weakens the narrator's deliberately pedantic comeback to Saku. - `Repetition is Comedy 101.`
+- [x] `NAGI0006:32CC–32E4` - The narrator apologizes for the usual noise after the sad cry. - “Sorry for butting in” disconnects the apology from the preceding sound gag. - `Sorry about all the noise` / `as usual.`
+- [x] `NAGI0007:3227–3245` - Nagi nervously repeats the Prince's invitation to seal their vow. - “With me… a v-vow…” makes the romantic exchange unnecessarily difficult to follow. - `Let's s-seal our…` / `seal our vow with a kiss…!`
+- [x] `NAGI0008:28F9` - The narrator's earlier bad feeling proves correct. - “The bad feeling was right” loses the personal, deadpan callback to `2673–269B`. - `I hate being right.` (kept: current line natural; callback still clear)
+- [x] `NAGI0008:3702–3728` - Miki finishes Risa's complaint about the play. - “There's no way… Neither we nor the audience” breaks their shared sentence. Pair with the Risa revision above. - `…satisfy us or the audience,` / `now could it?` (kept: already fixed)
+- [x] `NAGI0001:64F8–6520` - The festival legend says the leads always become a couple - The narrator states this as fact immediately before questioning whether the legend is true. Preserve the uncertainty established by Maria. - `They say Hakuo Academy's` / `festival leads always pair up!`
+- [x] `NAGI0002:2D56` - Hinagiku catches herself addressing Hayate familiarly during the assembly - Western name order makes her correction less apparent because both attempts begin the same way. Let her nearly finish the familiar address. - `Hayate-ku… ahem,{lf}Hayate Ayasaki-kun.`
+- [x] `NAGI0003:21BD–2257` - Hayate and Nagi repeat the same peculiar sweeping refrain - Progressively shortening “Sweepity-sweep-sweep” weakens the comic repetition. - `That "Sweepity-sweep-sweep"?` / `No, "Sweepity-sweep-sweep"` / `is fine, but…`
+- [x] `NAGI0003:5DB7–5DD5` - The statue wants more romance between the leads - “Enough lovey-dovey” sounds awkward and dulls the narrator's closing punchline. - `Those two need to get` / `a lot more lovey-dovey!` (kept: fixed via P886 suggestion instead)
+- [x] `NAGI00031:C46–C6E` - Nagi's frustration with the oblivious protagonist escalates into murderous irritation - “Past fed up and into wanting” makes the escalation cumbersome. - `He's so dense, I'm past` / `annoyed. I want to kill him!` (kept: fixed via P888 suggestion instead)
+- [x] `NAGI00031:3EFD` - Everything should be fine provided the game was saved - “As long as I saved” narrows the reassurance to Nagi's handheld game, weakening the double meaning immediately before the player's Forced Reset End. - `It's fine if the game's saved.`
+- [x] `NAGI00041:4466–448A` - Nagi trails off twice imagining that she might accept a kiss from Hayate. - “I'd let him…” resolves the thought more decisively than her flustered repetition suggests. - `(B-but… if it's Hayate…{lf}If it's Hayate, I…)`
+- [x] `NAGI0005:493` - Nagi thinks taking rehearsal seriously is out of character. - The choice loses the emphasis on *serious* practice, which sets up her indignation at `2386` when Hayate fails to recognize her efforts. - `Me? Take rehearsal seriously?`
+- [x] `NAGI0005:3A38` - Hayate proposes getting accustomed to an audience through direct experience. - “Practice makes perfect!” loses the specific connection to overcoming stage fright and his later explanation at `NAGI00051:2D63`. - `Best way to get used to it!`
+- [x] `NAGI00051:155A` - Nagi immediately rejects Hayate's invented showdown dialogue. - “I don't know any line” sounds like she's forgotten her script, weakening her deadpan comeback. - `Uh, what line?`
+- [x] `NAGI00081:4DA8–4DCE` - The Boss awaits good news when his radio sounds - The dangling modifier makes the radio sound like it's awaiting news, weakening the narrator's transition. - `In the council room, the Boss` / `gets a radio call.`
+- [x] `NAGI00081:7616–7634` - Nagi knew Hayate would rescue her - Switching to third person immediately after “I believed in you” distances her from Hayate during their reunion. - `I knew you'd come` / `to save me, Hayate…!`
+- [x] `NAGI00081:932B–9353` - Hayate modestly dismisses her thanks - The doubled “only” makes his normally effortless politeness sound awkward. - `Not at all. I simply did` / `what came naturally.`
+- [x] `NAGI00082:1398` - Hayate innocently believes the performance is finished - “Something left over” makes his misunderstanding sound unnatural and weakens the setup for Nagi's embarrassed request. - `Didn't we finish the play?` (kept: fixed via P1002 wording instead)
+- [x] `ISUM0010:3A95` - Isumi supplies the correct proverb ending - “In life, kindness” shortens the answer established at `2EB7` and repeated at `33C7`, weakening the karuta callback - `"In life, you need kindness."` (kept: already fixed)
+- [x] `ISUM0010:9907` - Isumi sincerely admires Nagi's increasingly absurd manga plot - “That's Nagi for you” can sound dismissive, weakening the contrast with Hayate's awkward laughter - `That's brilliant, Nagi.` (kept: already fixed)
+- [x] `ISUM0011:424C` - Hayate politely declines because of work - “No can do” sounds unusually flippant for Hayate addressing a nervous Isumi - `I'm sorry, I have to work.` (kept: already fixed)
+- [x] `ISUM0020:2840–28BE` - Isumi indirectly asks a favour, leaving Hayate to work out what she means - “Please… help me” makes his subsequent repeated questions feel redundant and slightly weakens her embarrassed hesitation - `If you would… please.` / `Um… if I would…?`
+- [x] `ISUM0032:848` - Draw a magic circle at his feet - The choice exceeds the stated limit at 31 characters. - `Draw a magic circle under me…` (kept: choice limit is 34, fits)
+- [x] `ISUM0032:2F62` - The increasingly ridiculous compass-direction chant - The 33-character choice exceeds the limit. Preserve the unexpected final direction. - `East West South North… Center!` (kept: choice limit is 34, fits)
+- [x] `ISUM0040:1F14` - Nagi worries whether her position as master permits such familiarity - “As his master, I have doubts…” sounds unusually bureaucratic for her embarrassed, childish protest. - `I'm his master, you know…`
+- [x] `ISUM0040:6E09–6E23` - Hayate realizes the spirits still haven't disappeared - “Yep” sounds too breezy as his anxiety about Isumi builds during rehearsal. - `(…The evil spirits…` / `I can still sense them…)`
+- [x] `ISUM0040:7773, 7801` - Isumi promises only to try to treat his body carefully - “As much as I can” makes the deadpan exchange awkward. A shorter hedge gives Hayate's alarm a sharper payoff. - `…I'll try.` / `You'll TRY?!`
+- [x] `ISUM0030:2831` - Nagi complains that another hundred bad bacteria have appeared - Switching to “bad germs” weakens the repeated good bacteria/bad bacteria terminology of her absurd game. - `100 more bad bacteria…`
+- [x] `ISUM0030:422F–424D` - Hayate tentatively offers amnesia as an excuse - The current wording briefly sounds like genuine memory loss, weakening the comic backpedaling. - `…I don't suppose` / `"I don't remember" would work?`
+- [x] `ISUM0030:5076` - Compliment Isumi's nape - The choice exceeds the 30-character limit by one. - `You have such a lovely nape`
+- [x] `ISUM0030:50FE` - Compliment Isumi's translucent skin - The choice exceeds the limit by one. - `Your skin's almost translucent`
+- [x] `ISUM0031:12E8–130C` - Hayate marvels at Isumi's effortless exorcism - “You made it easy” weakens his admiration immediately before Isumi admits the growing strain. - `Even with a spirit like that,` / `you made it look so easy!`
+- [x] `ISUM0031:954C–9574` - Hayate asks to learn enough to exorcise low-level spirits - “Weak spirits” misses the terminology Isumi taught him at `ISUM0021:816D`, a small opportunity to show he was listening. - `…Even a simple way to exorcise` / `low-level spirits would do!`
+- [x] **ISUM0050:7A6–81B** - Hayate unwittingly agrees with the narrator about hiding embarrassing things - The inverted “keep under their futons… stuff” interrupts the rhythm of his accidental admission. - Suggested EN: `Right, right… guys my age` / `hide stuff under the futon…` / `stuff they can't show` / `anyone…`
+- [x] **ISUM0060:1C9C** - Isumi worries that the spirit is beyond Hayate's abilities - “Hardly something you could handle” sounds dismissive for someone increasingly concerned about his safety. - Suggested EN: `Hayate-sama… I'm afraid{lf}it may be too much for you…`
+- [x] **ISUM0061:5EDE** - Hayate skips the remainder of the spell - Echoing Isumi's earlier shortcut at `ISUM0060:70EB` verbatim would strengthen the running joke and its unexpected payoff. - Suggested EN: `…I'll skip the rest!!` (kept: already fixed)
+- [x] **ISUM0061:84F1** - Isumi is relieved that Nagi still likes Hayate - “I see… good” sounds rather detached after Isumi's earlier admission of jealousy. A softer response preserves the bittersweet ending. - Suggested EN: `I see… I'm glad.` (kept: already fixed)
+- [x] **ISUM0061:8873–8899** - One of Isumi and Hayate's stories ends - “Isumi and Hayate's… one story” sounds awkward and potentially more final than intended. - Suggested EN: `And so ends one chapter…` / `in Isumi and Hayate's story.` (kept: already fixed)
+- [x] `MARI0010:3EF5` - Hayate realizes Miki entered the contest without a proposal - The declarative thought softens his incredulous reaction after three increasingly long pauses. Suggested EN: `(She hadn't even picked one?)` (kept: already fixed)
+- [x] `MARI0020:4B26–4B4E` - Yukiji theatrically blocks Hayate's advance - “Winning streak” implies victories despite his repeated failures in the bouquet scramble. Suggested EN: `Your charge ends here…` / `Ayasaki-kun!` (kept: already fixed)
+- [x] `MARI0030:16E5–170B` - Hayate promises Nagi a spectacular rehearsal - “A wonderful practice” blunts the joke that he's treating rehearsal itself as a grand performance. Suggested EN: `show you the finest` / `rehearsal you've ever seen!`
+- [x] `MARI0030:5C5E` - Klaus insists that finding a replacement is urgent - “We need a new butler, fast” slips out of his stiff, self-important register. Suggested EN: `We must replace him at once.`
+- [x] `MARI0031:6F8F` - Maria asks for a towel or something similar - “A towel or so” sounds unnatural and interrupts her gentle politeness before Hayate's misunderstanding - `A towel or something, perhaps?`
+- [x] `MARI0040:53A6` - Yukiji was unusually flustered - Dropping the contrast with her usual behavior weakens Izumi's realization that Yukiji really is worried about her sister - `she never gets that rattled.`
+- [x] `MARI0041:5228–52A5` - Maria wonders whether God has given her a second chance - The repeated “chance” and awkward tag question disrupt her emotional turning point - `(Could it be that God` / `has given me…)` / `(…a chance to do things` / `right this time…?)`
+- [x] **HINA0004:2D86–2DAE** - Hinagiku suddenly has Masamune in her hand. The abrupt tense change and missing article distract from the narrator's deadpan reveal. Suggested EN: `Suddenly, Hinagiku has` / `her wooden sword, Masamune.`
+- [x] **HINA0005:44C3** - The previously locked auditorium door is now open, immediately followed by Hayate opening it. Clarify the physical sequence with `The auditorium door's ajar…`
+- [x] **HINA0005:9204–922A** - Their hearts gradually draw closer. The names appended after “closer” interrupt the romantic narration. Suggested EN: `Bit by bit, Hayate and` / `Hinagiku grow closer.`
+- [x] **HINA0006:6BE, 705** - Hinagiku imagines increasingly unlikely explanations for Hayate's absence. Both choices contain 33 characters against the stated 30-character limit. Suggested EN: `Caught up in something risky…` and `A side job on a tuna boat…` (kept: both fit the 34-letter choice limit)
+- [x] MARI0042:7549–756F - Maria still hasn't mastered her lines - The categorical denial clashes with her earlier claim at F63–F8B that she memorized everything. The tension exists in Japanese too, but emphasizing her perfectionism would smooth it over. - `I still don't have every` / `line down cold…`
+- [x] MARI0050:163B, MARI0050:1A71 - Maria scolds Hayate for getting distracted - Both branches use “Geez,” which sounds more like Hinagiku than Maria's customary polite exasperation. - `Now really, we're rehearsing!`
+- [x] MARI0050:2B56 - The prince invites the Mermaid along - Switching from “fair maiden” to “young lady” weakens the consistency of Hayate's theatrical voice, particularly when slipping out of character is the joke. - `Shall we go, fair maiden?`
+- [x] MARI0050:795A–7982 - Maria feels embarrassed by Hayate's praise - “Ticklish” sounds physical while Hayate is simultaneously massaging Nagi's shoulders, briefly confusing the staging. - `All this flattery is making` / `me blush a little…`
+- [x] MARI0060:4F81 - Hayate discovers the courage to make a terrible play - Switching from “courage” at 4F26 to “guts” slightly weakens the repeated-word punchline. - `The courage to put on a flop!`
+- [x] `MARI0070:452B–454F` - Hayate protests that he deliberately lost. - “I told you” implies he already admitted throwing the fight, although Nagi was the one who figured it out. - Suggested EN:
+- [x] `Huh…? B-but I lost` (kept: text not found; no finding given)
+- [x] `on purpose…` (kept: no finding given; not in my batches)
+- [x] `MARI0071:541E–5497` - Maria hurriedly explains that anyone would be happy receiving such care. - “A normal kind of happy” sounds unusually childish for Maria and distracts from her embarrassed attempt to recover her composure. - Suggested EN:
+- [x] `it's perfectly normal to feel` (kept: text not found; no finding given)
+- [x] `happy when someone takes` (kept: text not found; no finding given)
+- [x] `such good care of you…` (kept: text not found; no finding given)
+- [x] `That's all I meant, really.` (kept: text not found; no finding given)
+- [x] `MARI0072:B3DB–B3FD` - Maria realizes she keeps thinking about Hayate. - “All along” suggests a longstanding feeling, slightly undermining her subsequent admission that this feeling is new. - Suggested EN: (kept: already fixed)
+- [x] `can't seem to stop thinking` (kept: in b076, not my batch; no finding)
+- [x] `about Hayate-kun…` (kept: in b076, not my batch; no finding)
+- [x] `MARI0080:907B` - The Mecha-Fish pick up signals from the park - “It picks those up too” switches the subject from the fish to an apparent single machine, briefly confusing the malfunction setup. - `park… they pick those up too~.`
+- [x] `MARI0081:462F, 498C` - Deka-Eight repeatedly taunts Hayate with 甘い - “Naive!” sounds unusually academic for the gruff robot during combat. Keep the repeated taunt punchy. - `Heh… Too slow… way too slow!` / `Too slow!` (kept: used P829 "Too easy!" taunt instead)
+- [x] `MARI0081:6DA7–6DF2` - Deka-Eight senses mortal danger - “This is bad news” and “plain as day” flatten his rough slang and exaggerated smell-of-death gag. - `This ain't good…` / `That guy reeks of death!` / `I can smell it from here!`
+- [x] `MARI0081:8FB8–8FD4` - Hayate absurdly claims he's the one affected by the potion - Switching from “deathlike sleep” to “suspended animation” weakens the immediate verbal callback to Shiori's explanation. - `That's right… the one in` / `a deathlike sleep is ME!`
+- [x] `MARI0081:BCCA–BCEE` - Hayate recognizes the inevitable explosion punchline - Reusing his exact wording from `MARI0080:7E00` would sharpen the payoff. - `…So it really does end with` / `an explosion punchline…`
+- [x] `MARI0081:D2AD` - Maria recalls her previous festival experience - “The last festival” can suggest the immediately preceding festival, while her flashback explicitly establishes four years ago. - `…At my last festival, too…`
+- [x] **MARI0090:1647** - Hayate remembers finding a home with the Sanzenin family - “With the Sanzenin” sounds incomplete during an otherwise heartfelt recollection. Suggested EN: `a home with the Sanzenins…)`
+- [x] **MARI0090:1CAB** - Hayate feels conflicted after Maria interrupts his confession - “What a mixed feeling” sounds detached and unnatural for his internal voice. Suggested EN: `(…I don't know how to feel.)`
+- [x] **MARI0090:3903** - Wataru indignantly denies staring at the stage - “Like heck I did!” responds awkwardly to Saki's negative construction, blunting his embarrassed denial. Suggested EN: `I wasn't staring!`
+- [x] **MARI0090:56C7–56E3** - Hayate notices that his previously pounding heart now only flutters slightly - “Skips a beat a little” makes this clue to the statue's waning influence awkward. Suggested EN: `(But now, all I feel` / `is a little flutter…)`
+- [x] **MARI0090:79E3–7A4A** - The statue resents Hayate being Maria's partner - The cumbersome sentence and switch from addressing Maria directly to calling her “her” dilute its jealous wisecracking voice. Suggested EN: `…My only gripe? You got` / `that beansprout for a partner` / `instead of yours truly…`
+- [x] `SAKU0011:31FB` - Toward the day before yesterday - The 31-character choice exceeds the limit. Preserve the absurd time-direction pattern with `Toward two days ago`. (kept: 31 letters fits the 34-letter choice limit)
+- [x] `SAKU0011:3A6B` - Izumi's sing-song continue prompt echoed by the player - Plain “Continue!” loses the playful echo of “Wanna continyuuu~?” Suggested EN `Continyuuu!`
+- [x] `SAKU0011:4BE6` - Nagi didn't look in the direction Hayate indicated - “I wasn't looking that way!” inadvertently contradicts the winning answer, “That way.” Suggested EN `You pointed the wrong way!` (kept: Nagi's fake claim, joke revealed after; accurate)
+- [x] `SAKU0020:B81–BA9` - Bouquet recipients decide casting - The singular bouquet and unrestricted “pick the cast” make Wataru and Miki subsequently catching separate bouquets and assigning one role each confusing. Suggested EN `Catch one of these bouquets` / `and you get to cast one role.` (kept: already fixed)
+- [x] `SAKU0020:34AC` - The festival's supposed cover name and true nature - The 33-character choice exceeds the limit. Suggested EN `A cover name… Its true nature!`
+- [x] `SAKU0030:8D4–8F4` - An evil spirit is running wild - “Demon” breaks the established supernatural terminology connecting Isumi's assignment to the statue subplot. Suggested EN — `…An evil spirit's run wild` / `in the old school building…`
+- [x] `SAKU0050:8D9–950` - Kaguya sets conditions for prospective husbands - “I'll date ya” can sound like an offer to the bamboo cutter himself, weakening the absurdity of his later proposal. Suggested EN — `If a guy can bring me` / `what I ask for…` / `I'll date him with marriage` / `in mind, or whatever he wants.` (kept: already fixed: "I'll date him")
+- [x] `SAKU0050:3CAA–3CCE` - Saku groans at her own terrible pun - “Ice cold” can suggest a ruthless or impressive joke in English. Make her embarrassment at its sheer corniness explicit. Suggested EN — `Brr! Even I got chills` / `from how bad that was!` (kept: covered by P1079 fix (groanin'))
+- [x] `SAKU0050:82E4` - Saku again ropes Hayate into denying knowledge of the statue - “Buddy” introduces an uncharacteristic address and misses the opportunity to echo their earlier denial at `SAKU0030:BA0`. Suggested EN — `What statue? Eh, Debt Butler?`
+- [x] `ARM9:90464`, `ARM9:90BE4` - Indeed, that's the idea - “Mm” loses Risa's mock-pompous delivery. - `Indeed, that's the spirit.`
+- [x] `ARM9:9261C`, `ARM9:9267C` - Never honest, but that's precisely the appeal - The shortened prologue callback loses some of the narrator's teasing emphasis. - `Never honest. That's the best.` (kept: matches prologue callback wording)
+- [x] `ARM9:9235C` - Move now and you'll melt apart - “ya'll” suggests a Southern plural address inconsistent with Saku's established voice. - `Move now and you'll melt!` (kept: resolved by P147 fix, keeps Saku's voice)
+- [x] `ZMINIGAME:12B7`, `ZMINIGAME:12CD` - Raoh needs no man's help returning to the heavens - The plain “go to heaven” weakens the grandiose parody and its callback to `ZMINIGAME:1167`. - `I, Raoh, shall return` / `to the heavens unaided!`
+- [x] `AYUM0010:60ED–6107` - Hayate recalls Risa's earlier nickname - “Didn't you say” seems to address Miki, though Risa made the boast. - `Wasn't it "Demon"` / `a moment ago…?`
+- [x] `AYUM0020:4C5–4E3` - Nagi twists Hayate's いよいよ into 嫌々 - The reluctance survives but the sound play is lost. - `"This is it"? More like` / `"This is the pits."`
+- [x] `AYUM0020:46DD–472E` - The narrator recaps the casting - The inverted sentence is stiff before the narrator's teasing. - `Hayate's been cast as Romeo…` / `opposite Segawa` / `as Juliet.` (kept: used P162 version, Juliet casting unconfirmed)

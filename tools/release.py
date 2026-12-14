@@ -74,7 +74,8 @@ def tour(scripts):
     story = ROOT / "work/qa/story/manifest.tsv"
     if story.exists() and (ROOT / "tools/batches.py").exists():  # stale parts passed 116 unreviewed rephrasings (gloria)
         for cmd in (PY + ["tools/batches.py", "chapters"],
-                    PY + [f"{scripts}/qa_gate.py", "init", str(story), "work/qa/story/chapters", "--glob", "*.txt"]):
+                    PY + ["tools/story_split.py"],  # the manifest holds the reviewer-sized parts, not the chapters
+                    PY + [f"{scripts}/qa_gate.py", "init", str(story), "work/qa/story/parts", "--glob", "*.txt"]):
             if subprocess.run(cmd, cwd=ROOT).returncode:
                 return f"regenerating the story pass parts failed: {' '.join(map(str, cmd[3:5]))}"
     for m in mans:
