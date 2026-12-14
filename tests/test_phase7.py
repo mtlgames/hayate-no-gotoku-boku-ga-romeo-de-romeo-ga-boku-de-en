@@ -142,3 +142,110 @@ def test_vacated_reader_is_caught(original):
     pos = min(texts)
     struct.pack_into("<I", arm, 0x100, 0x2000000 + pos + 2)      # a reader two bytes into a translated string
     assert any(f"points to {pos + 2:X}" in b for b in p.vacated_readers(bytes(arm)))
+
+
+# ---- phase 7 review round 2 regression tests ----
+import shutil  # noqa: E402
+
+import batches  # noqa: E402
+import jp_left  # noqa: E402
+
+
+def test_blank_rules_in_batches(tmp_path, monkeypatch):
+    entries = [
+        {"id": "ADD0000:101C", "group": "choice", "jp": "おそうじ", "en": "[blank]", "max": 34, "lines": 1},
+        {"id": "D:1", "group": "dialogue", "jp": "あ", "en": "Hello there.", "max": 30, "lines": 1, "dup": "D:1"},
+        {"id": "D:2", "group": "dialogue", "jp": "い", "en": "[blank]", "max": 30, "lines": 1, "dup": "D:1"},
+        {"id": "D:3", "group": "dialogue", "jp": "う", "en": "[blank]", "max": 30, "lines": 1, "dup": "D:3"},
+        {"id": "D:4", "group": "dialogue", "jp": "え", "en": "[blank]", "max": 30, "lines": 1, "dup": "D:3"},
+        {"id": "S:1", "group": "dialogue", "jp": "お", "en": "[blank]{lf}Hello there.", "max": 30, "lines": 2},
+        {"id": "S:2", "group": "dialogue", "jp": "か", "en": "[blank]", "max": 30, "lines": 2},
+        {"id": "S:3", "group": "dialogue", "jp": "き", "en": "[blank]{lf}[blank]", "max": 30, "lines": 2},
+        {"id": "S:4", "group": "dialogue", "jp": "く", "en": "Hi [blank]", "max": 30, "lines": 1},
+    ]
+    (tmp_path / "T.json").write_text(json.dumps({"entries": entries}), encoding="utf8")
+    monkeypatch.setattr(batches, "SCRIPT", tmp_path)
+    batches._KEY.clear(), batches._BOX.clear(), batches._EN.clear()
+    by_id = batches.index()
+    assert any("[blank]" in m for m in batches.problems(by_id["ADD0000:101C"], "[blank]", []))
+    assert batches.problems(by_id["D:2"], "[blank]", []) == []
+    assert any("[blank]" in m for m in batches.problems(by_id["D:3"], "[blank]", []))
+    assert any("[blank]" in m for m in batches.problems(by_id["D:4"], "[blank]", []))
+    assert batches.problems(by_id["S:1"], "[blank]{lf}Hello there.", []) == []
+    assert any("[blank]" in m for m in batches.problems(by_id["S:2"], "[blank]", []))
+    assert any("[blank]" in m for m in batches.problems(by_id["S:3"], "[blank]", []))
+    assert any("entire line" in m for m in batches.problems(by_id["S:4"], "Hi [blank]", []))
+
+
+@needs_rom
+def test_blank_choice_rejected_by_builder(tmp_path, monkeypatch):
+    en_dir = tmp_path / "en"
+    shutil.copytree(insert.TEXT, en_dir)
+    path = en_dir / "ADD0000.tsv"
+    lines = path.read_text(encoding="utf8").splitlines(keepends=True)
+    hit = [i for i, ln in enumerate(lines) if ln.startswith("ADD0000:101C\t")]
+    assert hit
+    lines[hit[0]] = "ADD0000:101C\t[blank]\n"
+    path.write_text("".join(lines), encoding="utf8", newline="\n")
+    monkeypatch.setattr(insert, "TEXT", en_dir)
+    with pytest.raises(insert.BuildError, match=r"ADD0000:101C.*\[blank\]"):
+        insert.build(ROM, tmp_path / "out.nds")
+
+
+@needs_rom
+def test_deleted_non_kana_translation_fails_lint_and_readback(original, tmp_path, monkeypatch):
+    _, cart = original
+    en_dir = tmp_path / "en"
+    shutil.copytree(insert.TEXT, en_dir)
+    path = en_dir / "AYUM0010.tsv"
+    lines = [ln for ln in path.read_text(encoding="utf8").splitlines(keepends=True)
+             if not ln.startswith("AYUM0010:405D\t")]
+    path.write_text("".join(lines), encoding="utf8", newline="\n")
+    monkeypatch.setattr(textcheck, "TEXT", en_dir)
+    monkeypatch.setattr(insert, "TEXT", en_dir)
+    bad = textcheck.lint(textcheck.clean_script(tmp_path), shots=False)
+    assert any("AYUM0010:405D" in m and "no English" in m for m in bad), bad
+    rb_bad = []
+    p.check_scripts(cart, cart, FakeFont({}), set(), rb_bad, {})
+    assert any("AYUM0010:405D" in m and "keep_jp.txt" in m for m in rb_bad), rb_bad
+
+
+def test_retained_entries_reach_box_gate_with_native_widths_and_digits(tmp_path):
+    rows = [
+        {"id": "ARM9:8A92C", "group": "toll", "jp": "%sＰｔｓ．", "en": ""},
+        {"id": "ARM9:8BA8C", "group": "price", "jp": "Ｐｔｓ.", "en": ""},
+        {"id": "ARM9:8B12C", "group": "locked", "jp": "？？？？？", "en": ""},
+        {"id": "ARM9:949F0", "group": "turn", "jp": "ＲＩＧＨＴ{lf}ＬＥＦＴ{lf}ＴＵＲＮ", "en": ""},
+        {"id": "MARI0010:2C1C", "group": "dialogue", "jp": "…" * 14, "en": ""},
+    ]
+    (tmp_path / "ARM9.json").write_text(json.dumps({"entries": rows}), encoding="utf8")
+    spec = boxes.read_tsv(textcheck.BOXES, 3)
+    got = textcheck.box_rows(tmp_path)
+    by_id = {r[0]: r for r in got}
+    assert boxes.longest(by_id["ARM9:8A92C"][3]) == 18
+    assert boxes.longest(by_id["ARM9:8BA8C"][3]) == 17
+    assert boxes.longest(by_id["ARM9:8B12C"][3]) == 10
+    assert boxes.longest(by_id["ARM9:949F0"][3]) == 10
+    assert boxes.longest(by_id["MARI0010:2C1C"][3]) == 28
+    assert not [b for b in boxes.problems(got, spec) if "no shot" not in b]
+    tight = [[r[0], r[1], "1" if r[0] in ("toll", "price", "locked", "turn") else r[2], *r[3:]] for r in spec]
+    errs = [b for b in boxes.problems(got, tight) if "no shot" not in b]
+    for grp in ("toll", "price", "locked", "turn"):
+        assert any(e.startswith(f"{grp}:") for e in errs), errs
+    assert boxes.cells(textcheck.native_shown("…" * 16)) == 32
+
+
+def test_arm9_requires_stored_line_breaks():
+    entry = {"id": "ARM9:8B200", "group": "help", "jp": "会話の履歴表示　　Ｘボタン{lf}会話のスキップ　　Ｙボタン{lf}",
+             "en": "", "max": 28, "lines": 3}
+    assert batches.problems(entry, "Message log:   X Button{lf}Skip text:     Y Button{lf}", []) == []
+    bad = batches.problems(entry, "Message log:   X Button{lf}Skip text:     Y Button", [])
+    assert any("line breaks" in m for m in bad), bad
+
+
+def test_jp_left_raw_sjis_covers_both_byte_phases():
+    raw = bytes.fromhex("89 93 FA 96 7B")       # 89 93 masks 93 FA 96 7B (日本) in single-phase scan
+    runs = sorted(set(jp_left.scan_sjis_phase(raw, jp_left.sjis_char, 0, len(raw), 2, 0))
+                  | set(jp_left.scan_sjis_phase(raw, jp_left.sjis_char, 0, len(raw), 2, 1)))
+    assert runs == [(1, 5)]
+    assert raw[1:5].decode("shift_jis") == "日本"

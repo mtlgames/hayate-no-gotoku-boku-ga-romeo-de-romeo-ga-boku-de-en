@@ -34,7 +34,7 @@ NFP2D.YCE	OPT_CE001	23	0,0,32,16	0	Isumi	caption	10	14		11	cm	0.75		0.4
 NFP2D.YCE	OPT_CE001	24	0,0,32,16	0	Sakuya	caption	10	14		11	cm	0.75		0.4
 NFP2D.YCE	OPT_CE001	25	0,0,32,16	0	Ayumu	caption	10	14		11	cm	0.75		0.4
 NFP2D.YCE	OPT_CE001	26	0,0,32,16	0	Maria	caption	10	14		11	cm	0.75		0.4
-NFP2D.YCE	OPT_CE001	27	0,0,32,16	0	Heaven	caption	10	14		11	cm	0.75		0.4
+NFP2D.YCE	OPT_CE001	27	0,0,32,16	0	Voice	caption	10	14		11	cm	0.75		0.4
 NFP2D.YCE	OPT_CE001	28	0,0,32,16	0	Hayate	caption	10	8		4	cm	0.75		0.4
 NFP2D.YCE	OPT_CE001	29	0,0,24,16	0	Nagi	caption	10	8		4	cm	0.75		0.4
 NFP2D.YCE	OPT_CE001	30	0,0,32,16	0	Hinagiku	caption	10	8		4	cm	0.75		0.4
@@ -42,7 +42,7 @@ NFP2D.YCE	OPT_CE001	31	0,0,32,16	0	Isumi	caption	10	8		4	cm	0.75		0.4
 NFP2D.YCE	OPT_CE001	32	0,0,32,16	0	Sakuya	caption	10	8		4	cm	0.75		0.4
 NFP2D.YCE	OPT_CE001	33	0,0,32,16	0	Ayumu	caption	10	8		4	cm	0.75		0.4
 NFP2D.YCE	OPT_CE001	34	0,0,32,16	0	Maria	caption	10	8		4	cm	0.75		0.4
-NFP2D.YCE	OPT_CE001	35	0,0,32,16	0	Heaven	caption	10	8		4	cm	0.75		0.4
+NFP2D.YCE	OPT_CE001	35	0,0,32,16	0	Voice	caption	10	8		4	cm	0.75		0.4
 NFP2D.YCE	OPT_CE002	0	0,0,160,18	0	Erased data cannot	button	12	14	11	10	cm	0.85		
 NFP2D.YCE	OPT_CE002	0	0,18,160,18	0	be restored.	button	12	14	11	10	cm	0.85		
 NFP2D.YCE	OPT_CE002	0	0,36,160,20	0	Reset the data?	button	12	14	11	10	cm	0.85		

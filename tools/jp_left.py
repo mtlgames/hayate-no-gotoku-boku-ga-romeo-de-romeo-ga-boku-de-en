@@ -195,6 +195,24 @@ def scan(b, char_at, lo, hi, min_chars):
     return runs
 
 
+def scan_sjis_phase(b, char_at, lo, hi, min_chars, phase):
+    """Scan one byte parity (0 even, 1 odd) independently so a 1-char false match at one parity cannot mask a run
+    starting at the other parity."""
+    runs, i = [], lo + ((phase - lo) & 1)
+    while i < hi:
+        n = char_at(b, i)
+        if n != 2:
+            i += 2
+            continue
+        start, count = i, 0
+        while i < hi and char_at(b, i) == 2:
+            i += 2
+            count += 1
+        if count >= min_chars:
+            runs.append((start, i))
+    return runs
+
+
 def scan_dbcs(b, char_at, reach, lo, hi, min_chars):
     """--dbcs with --slots: walk each pointed-to string from its start, 2 bytes per byte >= 0x80, so private
     2-byte codes (an English VWF packed into unused lead bytes) are never read out of step as kanji."""
@@ -299,6 +317,9 @@ def main(argv=None):
         hi = min(hi + 1, len(b))
         if a.dbcs and reach:
             runs = scan_dbcs(b, char_at, reach, lo, hi, a.min)
+        elif a.sjis and not a.halfwidth:
+            runs = sorted(set(scan_sjis_phase(b, char_at, lo, hi, a.min, 0))
+                          | set(scan_sjis_phase(b, char_at, lo, hi, a.min, 1)))
         elif a.tbl and a.le16:     # both word phases (tbl_char)
             runs = sorted(set(scan(b, char_at, lo, hi, a.min))
                           | set(scan(b, tbl_char(entries, longest, True, 1), lo, hi, a.min)))

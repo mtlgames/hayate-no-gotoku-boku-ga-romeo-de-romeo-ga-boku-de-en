@@ -70,6 +70,9 @@ def english(bank):
 
 def encode(text, pairs):
     """English to game bytes: runs of letters as pairs (an odd run padded with a space), %s and LF raw, ♪ native."""
+    for line in text.split("{lf}"):
+        if "[blank]" in line and line != "[blank]":
+            raise BuildError(f"[blank] must be the entire line: {text!r}")
     out = bytearray()
     for piece in PIECE.split(text):
         if piece == "%s":
@@ -81,6 +84,27 @@ def encode(text, pairs):
         elif piece and piece != "[blank]":
             out += pairs.encode(piece)
     return bytes(out)
+
+
+def _visible(text):
+    return bool(re.sub(r"\[blank\]|\{lf\}", "", text).strip(" \u3000"))
+
+
+def _two_line_companions(script):
+    """operand offset -> list of operand offsets sharing a two-operand MesHit/MesMon call."""
+    rows = {pos for pos, _, _ in marker.script_rows(script)}
+    companions, args = {}, []
+    for pos in sorted(script.calls | script.strings):
+        if pos in script.strings:
+            args.append(pos)
+            continue
+        call = script.calls[pos]
+        texts = [a for a in args if a in rows]
+        if call in ("MesHit", "MesMon") and len(texts) >= 2:
+            for a in texts:
+                companions[a] = texts
+        args.clear()
+    return companions
 
 
 def windows(raw):
@@ -199,6 +223,7 @@ def build(source, output, writes=None, text_map=None):
     changes = {}
     for name, data, script, rows in banks:
         en = english(name[:-4])
+        companions = _two_line_companions(script)
         edits = {}
         for pos, (key, raw) in rows.items():
             if key not in en:
@@ -212,6 +237,25 @@ def build(source, output, writes=None, text_map=None):
             lines = text.split("{lf}")
             if len(lines) > 2:
                 raise BuildError(f"{key}: more than two lines")
+            if any("[blank]" in line and line != "[blank]" for line in lines):
+                raise BuildError(f"{key}: [blank] must be the entire line")
+            if len(lines) == 1:
+                if lines[0] == "[blank]":
+                    peers = [p for p in companions.get(pos, ()) if p != pos]
+                    def peer_visible(p):
+                        pkey, praw = rows[p]
+                        if pkey in en:
+                            ptxt = en[pkey]
+                            if praw.startswith(b"c0004") and ptxt.startswith("c0004"):
+                                ptxt = ptxt[5:]
+                            return _visible(ptxt)
+                        return bool(praw.strip())
+                    if not peers or not any(peer_visible(p) for p in peers):
+                        raise BuildError(f"{key}: [blank] requires a two-line box with a visible companion")
+                elif not _visible(lines[0]):
+                    raise BuildError(f"{key}: empty rendered text")
+            elif not any(line != "[blank]" and _visible(line) for line in lines):
+                raise BuildError(f"{key}: empty rendered text")
             first = prefix + encode(lines[0], pairs)
             if len(lines) == 2:
                 edits[pos] = (first, encode(lines[1], pairs))
@@ -249,6 +293,17 @@ def build(source, output, writes=None, text_map=None):
         jp = by_pos[pos]
         if text.count("%s") != jp.count(b"%s"):
             raise BuildError(f"ARM9:{pos:X}: %s count differs from the Japanese")
+        if pos not in marker.METRICS:
+            jp_lf = jp.count(b"\n")
+            if jp_lf and (text.count("{lf}") != jp_lf or text.endswith("{lf}") != jp.endswith(b"\n")):
+                raise BuildError(f"ARM9:{pos:X}: line breaks differ from the Japanese")
+            raw_lines = text.split("{lf}")
+            if any("[blank]" in line and line != "[blank]" for line in raw_lines):
+                raise BuildError(f"ARM9:{pos:X}: [blank] must be the entire line")
+            if any(line == "[blank]" for line in raw_lines) and (len(raw_lines) < 2 or not _visible(text)):
+                raise BuildError(f"ARM9:{pos:X}: [blank] requires a two-line box with a visible companion")
+            if not _visible(text):
+                raise BuildError(f"ARM9:{pos:X}: empty rendered text")
         edits[pos] = encode(text, pairs)
         mapped.append((f"ARM9:{pos:X}", edits[pos]))
     arm_new, _ = relocate(img, bytearray(arm), residents, edits)
@@ -260,6 +315,8 @@ def build(source, output, writes=None, text_map=None):
         title = titles.get(f"BANNER:{off:X}")
         if title is None:
             continue
+        if not _visible(title):
+            raise BuildError(f"BANNER:{off:X}: empty banner title")
         raw = title.replace("{lf}", "\n").encode("utf-16le")
         if len(raw) > 254:
             raise BuildError(f"BANNER:{off:X}: {len(raw)} bytes, the slot holds 254")

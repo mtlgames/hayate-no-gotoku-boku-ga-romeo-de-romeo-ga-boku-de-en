@@ -21,7 +21,7 @@ NFP2D.YCE	MESNAME	17	10,0,37,12	15	Tama	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME	18	10,0,41,12	15	Shiranui	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME	19	10,0,37,12	15	Robot	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME	20	10,0,77,12	15	Hakuo Statue	button	9	9			cm	1.0	0.35
-NFP2D.YCE	MESNAME	21	10,0,41,12	15	Leader	button	9	9			cm	1.0	0.35
+NFP2D.YCE	MESNAME	21	10,0,41,12	15	Boss	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME	22	10,0,37,12	15	Thug	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME	23	10,0,37,12	15	Student	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME	24	10,0,41,12	15	Slime	button	9	9			cm	1.0	0.35
@@ -50,7 +50,7 @@ NFP2D.YCE	MESNAME	46	9,0,37,12	15	Tama	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME	47	9,0,41,12	15	Shiranui	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME	48	9,0,37,12	15	Robot	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME	49	9,0,77,12	15	Hakuo Statue	button	9	9			cm	1.0	0.35
-NFP2D.YCE	MESNAME	50	9,0,45,12	15	Leader	button	9	9			cm	1.0	0.35
+NFP2D.YCE	MESNAME	50	9,0,45,12	15	Boss	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME	51	9,0,37,12	15	Thug	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME	52	9,0,37,12	15	Student	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME	53	9,0,41,12	15	Slime	button	9	9			cm	1.0	0.35
@@ -83,7 +83,7 @@ NFP2D.YCE	MESNAME1	17	10,0,37,12	15	Tama	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME1	18	10,0,41,12	15	Shiranui	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME1	19	10,0,37,12	15	Robot	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME1	20	10,0,81,12	15	Hakuo Statue	button	9	9			cm	1.0	0.35
-NFP2D.YCE	MESNAME1	21	10,0,45,12	15	Leader	button	9	9			cm	1.0	0.35
+NFP2D.YCE	MESNAME1	21	10,0,45,12	15	Boss	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME1	22	10,0,37,12	15	Thug	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME1	23	10,0,37,12	15	Student	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME1	24	10,0,41,12	15	Slime	button	9	9			cm	1.0	0.35
@@ -112,7 +112,7 @@ NFP2D.YCE	MESNAME1	46	9,0,37,12	15	Tama	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME1	47	9,0,41,12	15	Shiranui	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME1	48	9,0,37,12	15	Robot	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME1	49	8,0,82,12	15	Hakuo Statue	button	9	9			cm	1.0	0.35
-NFP2D.YCE	MESNAME1	50	9,0,45,12	15	Leader	button	9	9			cm	1.0	0.35
+NFP2D.YCE	MESNAME1	50	9,0,45,12	15	Boss	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME1	51	9,0,37,12	15	Thug	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME1	52	9,0,37,12	15	Student	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME1	53	9,0,41,12	15	Slime	button	9	9			cm	1.0	0.35
@@ -145,7 +145,7 @@ NFP2D.YCE	MESNAME2	17	11,4,36,9	12	Tama	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME2	18	15,4,40,9	12	Shiranui	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME2	19	11,4,36,9	12	Robot	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME2	20	15,4,76,9	12	Hakuo Statue	button	9	9			cm	1.0	0.35
-NFP2D.YCE	MESNAME2	21	15,4,40,9	12	Leader	button	9	9			cm	1.0	0.35
+NFP2D.YCE	MESNAME2	21	15,4,40,9	12	Boss	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME2	22	11,4,36,9	12	Thug	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME2	23	11,4,36,9	12	Student	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME2	24	15,4,40,9	12	Slime	button	9	9			cm	1.0	0.35
@@ -174,7 +174,7 @@ NFP2D.YCE	MESNAME2	46	9,4,36,9	12	Tama	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME2	47	9,4,40,9	12	Shiranui	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME2	48	9,4,36,9	12	Robot	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME2	49	9,4,76,9	12	Hakuo Statue	button	9	9			cm	1.0	0.35
-NFP2D.YCE	MESNAME2	50	9,4,40,9	12	Leader	button	9	9			cm	1.0	0.35
+NFP2D.YCE	MESNAME2	50	9,4,40,9	12	Boss	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME2	51	9,4,36,9	12	Thug	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME2	52	9,4,36,9	12	Student	button	9	9			cm	1.0	0.35
 NFP2D.YCE	MESNAME2	53	9,4,40,9	12	Slime	button	9	9			cm	1.0	0.35

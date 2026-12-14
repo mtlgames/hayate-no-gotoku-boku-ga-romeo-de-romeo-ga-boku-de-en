@@ -13,10 +13,12 @@ import io
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
+import boxes  # noqa: E402
 TEXT = ROOT / "text/en"
 BOXES = ROOT / "docs/boxes.tsv"
 DIGITS = "９９９９９"                           # the game draws up to five full-width digits (marker export)
@@ -65,33 +67,65 @@ def shown(text):
     return "".join(out)
 
 
+def native_shown(text):
+    """One native Shift-JIS line sized for boxes.cells(): 2-byte CP932 glyphs whose Unicode width is ambiguous
+    (like '…', '×', '△') get a trailing space so boxes.cells() counts their actual 2-cell (12 px) width."""
+    if text.startswith("c0004"):
+        text = text[5:]
+    out = []
+    for piece in PIECE.split(text):
+        if piece == "%s":
+            out.append(piece)
+        elif piece and piece != "[blank]":
+            for ch in piece:
+                if len(ch.encode("cp932")) == 2 and unicodedata.east_asian_width(ch) not in "WF":
+                    out.append(ch + " ")
+                else:
+                    out.append(ch)
+    return "".join(out)
+
+
 def box_rows(script):
-    """[(id, group, jp, en)] as drawn, newlines as the two characters \\n; raises ValueError on an unknown %s."""
+    """[(id, group, jp, en)] as drawn (including retained native rows), newlines as \\n; raises ValueError on an
+    unknown %s or an omitted displayed group."""
     every = entries(script)
-    widest = {}
+    widest_jp, widest_en = {}, {}
     for e in every.values():
-        if e.get("en") and e.get("group") not in UNBOXED:
-            for line in e["en"].split("{lf}"):
-                g = e["group"]
-                if len(shown(line)) > len(widest.get(g, ("", ""))[1]):
-                    widest[g] = (e["jp"], shown(line))
+        g = e.get("group")
+        if g in UNBOXED:
+            continue
+        for line in e["jp"].split("{lf}"):
+            val = native_shown(line)
+            if boxes.cells(val) > boxes.cells(widest_jp.get(g, "")):
+                widest_jp[g] = val
+        drawn = [shown(x) for x in e["en"].split("{lf}")] if e.get("en") else [native_shown(x) for x in e["jp"].split("{lf}")]
+        for val in drawn:
+            if boxes.cells(val) > boxes.cells(widest_en.get(g, "")):
+                widest_en[g] = val
     rows = []
     for key, e in every.items():
         en, group = e.get("en"), e.get("group")
-        if not en or group in UNBOXED:
+        if group in UNBOXED:
             continue
-        jp_lines, en_lines = e["jp"].split("{lf}"), [shown(x) for x in en.split("{lf}")]
+        jp_lines = [native_shown(x) for x in e["jp"].split("{lf}")]
+        en_lines = [shown(x) for x in en.split("{lf}")] if en else list(jp_lines)
+        src_text = en if en else e["jp"]
         fields = SUBST.get(key, ())
-        if en.count("%s") != len(fields) and en.count("%s"):
+        if src_text.count("%s") != len(fields) and src_text.count("%s"):
             raise ValueError(f"{key}: %s with no known substitution (add it to textcheck.SUBST)")
         for field in fields:
-            jp_value, en_value = (field, field) if field == DIGITS else widest[field]
+            jp_value = field if field == DIGITS else widest_jp[field]
+            en_value = field if field == DIGITS else widest_en[field]
             en_lines = _fill(en_lines, en_value)
             jp_lines = _fill(jp_lines, jp_value)
         if group in PREFIX:
             jp_lines = [PREFIX[group] + x for x in jp_lines]
             en_lines = [PREFIX[group] + x for x in en_lines]
         rows.append((key, group, r"\n".join(jp_lines), r"\n".join(en_lines)))
+    displayed = {e["group"] for e in every.values() if e.get("group") not in UNBOXED}
+    covered = {r[1] for r in rows}
+    if displayed - covered:
+        raise ValueError(f"displayed groups omitted from box gate: {sorted(displayed - covered)}")
     return rows
 
 
@@ -106,9 +140,13 @@ def _fill(lines, value):
 
 
 def box_problems(script, shots=True):
-    import boxes
     rows = box_rows(script)
-    bad = boxes.problems(rows, boxes.read_tsv(BOXES, 3), root=str(ROOT))
+    spec = boxes.read_tsv(BOXES, 3)
+    bad = boxes.problems(rows, spec, root=str(ROOT))
+    covered = {r[1] for r in rows}
+    missing = sorted({r[0] for r in spec} - covered)
+    if missing:
+        bad.append(f"box groups never reached the gate: {', '.join(missing)}")
     if not shots:
         bad = [b for b in bad if "no shot file" not in b]
     return ["box gate: " + b for b in bad]

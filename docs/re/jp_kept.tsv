@@ -15,4 +15,5 @@ ARM9:932A0	password comparison sequence (as ARM9:93228)
 ARM9:932AA	password comparison sequence (as ARM9:93228)
 ARM9:932B4	password comparison sequence (as ARM9:93228)
 ARM9:934F4	password comparison sequence 上上下下左右左右 (as ARM9:93228)
+ARM9:934F5	not text: odd-parity overlapping reading of password comparison sequence ARM9:934F4
 BUTLER:A25	developer-only status line 工程終了 ("process finished"), docs/status.md: left native

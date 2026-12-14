@@ -30,6 +30,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TL = ROOT / "work/tl"
 SCRIPT = ROOT / "script"
+KEEP_JP = ROOT / "script/keep_jp.txt"
 GLOSSARY = ROOT / "glossary.md"
 MAX_ENTRIES = 300  # lines here are short (30 letters): 300 keeps a batch near one 3-part Read
 STUB = 6  # a multi-line entry's last line shorter than this is an orphaned word
@@ -106,10 +107,30 @@ def write_doc(path, doc):
 
 
 def needs_english(entry):
-    """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
-    already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
-    return (entry.get("group") != "data" and bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or "")))
+    """Every displayed source row with visible text needs English (or an explicit reasoned entry in script/keep_jp.txt)."""
+    return (entry.get("group") != "data"
+            and bool(TOKEN.sub("", entry.get("jp") or "").strip(BLANK))
             and not entry.get("en"))
+
+
+def read_keep_jp(path=None):
+    """Load script/keep_jp.txt (id<TAB/SPACE>reason). Returns ({id: reason}, [format_errors])."""
+    if path is None:
+        path = SCRIPT / "keep_jp.txt"
+        if not path.exists():
+            path = KEEP_JP
+    if not path.exists():
+        return {}, []
+    keep, bad = {}, []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        parts = line.split(None, 1)
+        if len(parts) == 1 or not parts[1].strip():
+            bad.append(f"keep_jp.txt: {parts[0]}: no reason")
+        else:
+            keep[parts[0]] = parts[1].strip()
+    return keep, bad
 
 
 def group_of(entry):
@@ -218,12 +239,46 @@ def glossary():
     return rows
 
 
+def _visible(text):
+    return bool(TOKEN.sub("", text.replace(NEWLINE, "\n")).strip(BLANK))
+
+
+def _blank_problems(entry, en):
+    """Limit [blank] to a whole line in a two-line box with a visible companion; reject empty rendered text."""
+    jp = entry["jp"]
+    if not TOKEN.sub("", jp).strip(BLANK):
+        return []
+    raw_lines = en.split(NEWLINE)
+    out = []
+    if any("[blank]" in line and line != "[blank]" for line in raw_lines):
+        out.append("[blank] must be the entire line")
+    has_blank = any(line == "[blank]" for line in raw_lines)
+    if entry.get("dup"):
+        parts = box_parts(entry)
+        companions = [p for p in parts if p["id"] != entry["id"]]
+        def part_visible(p):
+            e_txt = _EN.get(entry_key(p), p.get("en", ""))
+            return _visible(e_txt) if e_txt else _visible(p.get("jp", ""))
+        if has_blank:
+            if len(raw_lines) != 1 or not companions or not any(part_visible(p) for p in companions):
+                out.append("[blank] requires a two-line box with a visible companion")
+        elif not _visible(en):
+            out.append("empty rendered English")
+    else:
+        if has_blank:
+            if entry.get("lines", 1) < 2 or len(raw_lines) < 2 or not any(_visible(line) for line in raw_lines):
+                out.append("[blank] requires a two-line box with a visible companion")
+        elif not _visible(en):
+            out.append("empty rendered English")
+    return out
+
+
 def problems(entry, en, terms):
     """Every rule, on one line of English."""
     jp = entry["jp"]
     if not en.strip():
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
-    out = []
+    out = _blank_problems(entry, en)
     plain = TOKEN.sub("", en)
     if JAPANESE.search(plain):
         out.append("Japanese left in the English")
@@ -243,6 +298,9 @@ def problems(entry, en, terms):
     have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
+    if entry.get("id", "").startswith("ARM9:") and NEWLINE in jp:
+        if en.count(NEWLINE) != jp.count(NEWLINE) or en.endswith(NEWLINE) != jp.endswith(NEWLINE):
+            out.append(f"ARM9 line breaks differ: JP has {jp.count(NEWLINE)} {NEWLINE}, EN has {en.count(NEWLINE)}")
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)
     if (fmt := [c[-1] for c in PRINTF.findall(jp)]) and fmt != [c[-1] for c in PRINTF.findall(en)]:
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
@@ -275,13 +333,17 @@ _BOX = {}  # dup id -> the entries of that two-line box
 _EN = {}  # batch key -> English under check (a batch's .out.tsv), before it is merged
 
 
-def box_text(entry, en):
-    """(JP, English) of entry's whole box, its own line replaced by en."""
+def box_parts(entry):
     if not _BOX:
         for e in index().values():
             if e.get("dup"):
                 _BOX.setdefault(e["dup"], []).append(e)
-    parts = _BOX.get(entry["dup"], [entry])
+    return _BOX.get(entry["dup"], [entry])
+
+
+def box_text(entry, en):
+    """(JP, English) of entry's whole box, its own line replaced by en."""
+    parts = box_parts(entry)
     jp = " / ".join(e["jp"] for e in parts)  # has_term ignores " / "
     ens = [en if e["id"] == entry["id"] else _EN.get(entry_key(e), e.get("en", "")) for e in parts]
     return jp, " ".join(ens)
@@ -424,13 +486,18 @@ def merge(new, overwrite):
 
 
 def check_all(entries, terms, strict):
-    """All shipped English; strict (lint) also fails JP with no English unless script/keep_jp.txt lists it."""
+    """All shipped English; strict (lint) also fails displayed rows with no English unless script/keep_jp.txt lists them."""
     bad = [f"{i}: {p}: {e['en']!r}" for i, e in entries.items() if e.get("en") for p in problems(e, e["en"], terms)]
     if strict:
-        path = SCRIPT / "keep_jp.txt"
-        rows = [line.split(None, 1) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
-        keep = {r[0] for r in rows if r and not r[0].startswith("#")}
-        bad += [f"keep_jp.txt: {r[0]}: no reason" for r in rows if len(r) == 1 and not r[0].startswith("#")]
+        keep, kbad = read_keep_jp()
+        bad += kbad
+        for k in sorted(keep):
+            if k not in entries:
+                bad.append(f"keep_jp.txt: {k}: unknown entry")
+            elif entries[k].get("group") == "data":
+                bad.append(f"keep_jp.txt: {k}: data entry, not displayed")
+            elif entries[k].get("en"):
+                bad.append(f"keep_jp.txt: {k}: already has English")
         bad += [f"{i}: no English (if meant, add `{i} <reason>` to script/keep_jp.txt)" for i, e in entries.items()
                 if needs_english(e) and i not in keep and e["id"] not in keep]
     print(f"{len(entries)} entries, {len(bad)} problems")

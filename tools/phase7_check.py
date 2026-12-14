@@ -40,6 +40,7 @@ from ndspy import rom
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
+import batches  # noqa: E402
 import check_rom  # noqa: E402
 import gfx  # noqa: E402
 import gfx_coverage as cov  # noqa: E402
@@ -155,8 +156,10 @@ def two_line_problem(old, a, pos, new, b, p1, p2):
     return None
 
 
-def check_scripts(orig, built, font, kept, bad, operands):
+def check_scripts(orig, built, font, kept, bad, operands, keep_jp=None):
     """operands: filled with {bank: {built literal offset: original key}} for the leftover scan."""
+    if keep_jp is None:
+        keep_jp, _ = batches.read_keep_jp(batches.KEEP_JP)
     old = archive_members(orig, "SPC.NFP")
     new = archive_members(built, "SPC.NFP")
     count = 0
@@ -194,6 +197,8 @@ def check_scripts(orig, built, font, kept, bad, operands):
                 if have != want:
                     bad.append(f"{key}: built {have!r}, English {want!r}")
             else:
+                if key is not None and key not in keep_jp:
+                    bad.append(f"{key}: displayed script row has no English and is not in script/keep_jp.txt")
                 if i >= len(got) or got[i] != raw:
                     bad.append(f"{name}:{pos:X}: untranslated operand changed")
                 if i < len(at):
@@ -217,7 +222,9 @@ def arm9_texts(arm):
     return residents, texts
 
 
-def check_arm9(orig, built, font, kept, bad):
+def check_arm9(orig, built, font, kept, bad, keep_jp=None):
+    if keep_jp is None:
+        keep_jp, _ = batches.read_keep_jp(batches.KEEP_JP)
     arm, new = bytes(orig.arm9), bytes(built.arm9)
     residents, texts = arm9_texts(arm)
     seen = set()
@@ -233,6 +240,8 @@ def check_arm9(orig, built, font, kept, bad):
             if decode(got, font) != want:
                 bad.append(f"ARM9:{pos:X} (field {field:X}): built {decode(got, font)!r}, English {want!r}")
         else:
+            if marker.resident_group(field, pos) is not None and f"ARM9:{pos:X}" not in keep_jp:
+                bad.append(f"ARM9:{pos:X}: displayed resident string has no English and is not in script/keep_jp.txt")
             kept |= windows(raw)
             if got != raw:
                 bad.append(f"ARM9:{pos:X} (field {field:X}): untranslated string changed")
