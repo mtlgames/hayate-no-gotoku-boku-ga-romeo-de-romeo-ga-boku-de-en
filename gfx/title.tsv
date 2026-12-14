@@ -1,0 +1,12 @@
+# title group: the series logo (wordmark + subtitle) in four composited copies.
+# These images are NOT typeset from this TSV: tools/gfx_title.py draws the logo ("Hayate the Combat Butler!" /
+# "I'm Romeo and Romeo Is Me") and writes the PNGs under gfx/out/title/ (deterministic; needs opencv-python):
+#     python -X utf8 tools/gfx_title.py
+# The rows below (text "-") only declare the rectangles the helper may change, so that
+#     python -X utf8 tools/gfx.py verify gfx/title.tsv --out gfx/out/title
+# can check them. Do not run `gfx.py render` on this file: it would overwrite the PNGs with cleared rectangles.
+group	stem	index	clear	paper	text	font	size	ink	outline	shadow	align	xscale
+NFP2D.KPC	TITLE_0		4,28,244,100;4,100,240,66	0;0	-	button	10	1			cm	1
+NFP2D.KPC	RTIT_BG004		4,28,244,100;4,100,240,66	1;1	-	button	10	1			cm	1
+NFP2D.KPC	RTIT_BG005		4,28,244,100;4,100,240,66	0;0	-	button	10	1			cm	1
+NFP3D.3DG	RTIT_3D001	0	4,0,244,96;4,64,240,64	transparent;transparent	-	button	10	1			cm	1
