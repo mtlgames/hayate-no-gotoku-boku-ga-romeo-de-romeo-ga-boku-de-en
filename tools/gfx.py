@@ -770,6 +770,15 @@ def clear_rect(arr, rect, paper, banks, img=None, loader=None):
         arr[sl] = banked(int(paper), banks, sl)
         return
     kind, _, n = paper.partition(":")
+    if kind == "rgb" and re.fullmatch(r"\d+,\d+,\d+", n):     # nearest colour, in each pixel's own bank
+        pal = np.array(img.rgb).astype(int)
+        dist = ((pal - [int(v) for v in n.split(",")]) ** 2).sum(1)
+        if banks is None:
+            arr[sl] = dist.argmin()
+        else:
+            cand = banks[sl].astype(int)[:, :, None] + np.arange(16)
+            arr[sl] = np.take_along_axis(cand, dist[cand].argmin(2)[:, :, None], 2)[:, :, 0]
+        return
     if kind == "src" and loader is not None and img.meta["kind"] == "kpc":
         other = loader(n)
         if other.arr.shape != arr.shape:

@@ -12,10 +12,3 @@ NFP3D.3DG	TG_TBG_B01	3	0,0,32,256	transparent	Butler Tiger's Den	header	21	0			c
 NFP3D.3DG	TG_TBG_B01	4	0,0,64,64	transparent	Episode\n8810	button	14	0			cm	0.95		0,0,64,62		intro episode number	flat
 NFP3D.3DG	TG_EBG_B02	0	18,11,96,32	right	Pathos Gained	button	17	#ffffff	#ff9c9c	#eee6d5	lm	0.78	1	18,11,96,24	0.4	results label
 NFP3D.3DG	TG_EBG_B02	0	18,68,96,32	right	Total Pathos	button	17	#ffffff	#ff9c9c	#eee6d5	lm	0.78	1	18,68,96,24	0.4	results label
-NFP3D.3DG	TG_TBG_C01	3	6,14,118,113	transparent	BUT	header		#ffffff	#000000		cm	1	1			title char 3
-NFP3D.3DG	TG_TBG_C01	4	2,6,124,114	transparent	LER	header		#ffffff	#000000		cm	1	1			title char 4
-NFP3D.3DG	TG_TBG_C01	5	7,1,50,62	transparent	TIG	header		#ffffff	#000000		cm	1	1			title char 5
-NFP3D.3DG	TG_TBG_C01	6	6,0,52,62	transparent	ER'S	header		#ffffff	#000000		cm	1	1			title char 6
-NFP3D.3DG	TG_TBG_C01	7	5,12,50,40	transparent	D	header		#ffffff	#000000		cm	1	1			title char 7
-NFP3D.3DG	TG_TBG_C01	8	3,54,122,140	transparent	E	header		#ffffff	#000000		cm	1	1			title char 8
-NFP3D.3DG	TG_TBG_C01	9	5,10,118,110	transparent	N	header		#ffffff	#000000		cm	1	1			title char 9

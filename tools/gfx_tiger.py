@@ -11,6 +11,7 @@ import sys
 from pathlib import Path
 
 import numpy as np
+from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gfx  # noqa: E402
@@ -309,6 +310,67 @@ def title_cells(cart, out):
     return n
 
 
+# The bamboo intro card (TG_TBG_C01) is seven textures on seven quads of the bottom screen, all at scale 1; these
+# are their screen rectangles (x, y, w, h), located by matching the original textures on the original card. The
+# Japanese reads in right-to-left columns, so the English is typeset as one picture and each letter goes to a quad
+# that holds it whole.
+CARD_QUADS = {3: (132, -22, 128, 128), 4: (139, 58, 128, 128), 5: (106, 45, 64, 64), 6: (96, 95, 64, 64),
+              7: (66, 25, 64, 64), 8: (-11, -61, 128, 256), 9: (-8, 73, 128, 128)}
+CARD_LINES = (("BUTLER", 62), ("TIGER'S", 106), ("DEN", 152))   # text, baseline row on screen
+CARD_SIZE, CARD_TRACK, CARD_EDGE = 46, 3, 2                     # font size, px between letters, white rim in px
+
+
+def card_letters(font):
+    """[(ink coverage 0-1, rim mask)] per letter, each a full 256x192 picture."""
+    ss = gfx.SS
+    out = []
+    for text, base in CARD_LINES:
+        adv = [font.getlength(c) / ss + CARD_TRACK for c in text]
+        x = (256 - (sum(adv) - CARD_TRACK)) / 2
+        for ch, step in zip(text, adv):
+            im = Image.new("L", (256 * ss, 192 * ss), 0)
+            ImageDraw.Draw(im).text((round(x * ss), base * ss), ch, font=font, fill=255, anchor="ls")
+            cov = np.array(im.resize((256, 192), Image.BOX)) / 255.0
+            rim = cov >= 0.5
+            for _ in range(CARD_EDGE):
+                grown = rim.copy()
+                grown[1:] |= rim[:-1]
+                grown[:-1] |= rim[1:]
+                grown[:, 1:] |= rim[:, :-1]
+                grown[:, :-1] |= rim[:, 1:]
+                rim = grown
+            out.append((cov, rim))
+            x += step
+    return out
+
+
+def card_quad(mask):
+    """The texture whose quad holds every pixel of the mask."""
+    ys, xs = np.nonzero(mask)
+    for idx, (x, y, w, h) in CARD_QUADS.items():
+        if x <= xs.min() and xs.max() < x + w and y <= ys.min() and ys.max() < y + h:
+            return idx
+    raise gfx.GfxError(f"no title-card quad holds the letter at x {xs.min()}-{xs.max()}, y {ys.min()}-{ys.max()}")
+
+
+def title_chars(cart, out):
+    letters = [(cov, rim, card_quad(rim)) for cov, rim in card_letters(gfx.load_font("header", CARD_SIZE * gfx.SS))]
+    for idx, (qx, qy, w, h) in CARD_QUADS.items():
+        img = load(cart, "NFP3D", "3DG", "TG_TBG_C01", idx)
+        pal = np.array([img.rgb[248 + i] for i in range(8)], int)      # A5I3: alpha << 3 | colour
+        screen = np.zeros((192 + 512, 256 + 512), np.uint8)
+        view = screen[256:448, 256:512]
+        for cov, rim, owner in letters:
+            if owner != idx:
+                continue
+            grey = np.where(cov >= 0.5, 255 * (1 - cov) * 0.5, 255 * (1 - cov))[:, :, None]
+            colour = ((pal[None, None] - grey[:, :, None]) ** 2).sum(3).argmin(2)
+            view[rim] = (31 << 3) | colour[rim]
+        img.arr = screen[256 + qy:256 + qy + h, 256 + qx:256 + qx + w].copy()
+        save(img, out, "NFP3D", "3DG", "TG_TBG_C01", idx)
+    return len(CARD_QUADS)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(ROOT / "gfx/out/tiger"))
@@ -320,6 +382,7 @@ def main():
     print(len(done), "images from the TSV")
     finale(cart, a.out)
     print(title_cells(cart, a.out), "title cells")
+    print(title_chars(cart, a.out), "title-card textures")
     stickers(cart, a.out)
 
 

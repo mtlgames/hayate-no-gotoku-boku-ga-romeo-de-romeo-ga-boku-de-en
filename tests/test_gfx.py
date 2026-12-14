@@ -133,6 +133,30 @@ def test_msel2_proof_rows_reimport(cart):
         assert np.array_equal(got.arr, np.array(Image.open(png)))
 
 
+def test_clear_rect_rgb_paper_stays_in_tile_bank():
+    pal = [(0, 0, 0)] * 32
+    pal[1], pal[17], pal[18] = (250, 250, 250), (200, 200, 200), (228, 236, 250)
+    img = type('I', (), {'rgb': pal})()
+    arr = np.zeros((8, 16), np.uint8)
+    banks = np.zeros((8, 16), np.uint8)
+    banks[:, 8:] = 16
+    gfx.clear_rect(arr, (0, 0, 16, 8), 'rgb:230,238,255', banks, img)
+    assert (arr[:, :8] == 1).all() and (arr[:, 8:] == 18).all()
+
+
+@needs_rom
+def test_bamboo_card_reads_as_english_across_its_quads(cart, tmp_path):
+    """The random intro card: seven textures on fixed quads must compose BUTLER / TIGER'S / DEN as committed."""
+    import gfx_tiger
+
+    gfx_tiger.title_chars(cart, tmp_path)          # raises if a letter fits no quad
+    names = sorted(p.name for p in tmp_path.iterdir())
+    assert len(names) == 7
+    for name in names:
+        committed = Image.open(gfx.ROOT / 'gfx/out/tiger' / name)
+        assert np.array_equal(np.array(Image.open(tmp_path / name)), np.array(committed)), name
+
+
 @needs_rom
 def test_kpc_rejects_wrong_bank(cart):
     d = cart.get('NFP2D.NFP', 'MSEL_B01.KPC')

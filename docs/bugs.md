@@ -26,3 +26,12 @@ Ruled, no change:
 - [x] MARI0010 "Nothing but \"Princess\" is the same" and "Wh-no": reworded.
 - [x] Clear-data prompt asks twice: so does the original.
 - [x] Tutorial heading and "Now you try!" reach the screen edge: inside the image, not clipped.
+
+## Found after the playtests, 2026-12-15
+
+- [x] The quiz's second intro card (bamboo, `TG_TBG_C01`) read "ED BUT / N ER'S LER": the English pieces sat on the
+  Japanese right-to-left quads, white on white. The game picks this card or the clock card at random, and every tour
+  had drawn the clock card. `tools/gfx_tiger.py` `title_chars` now lays out BUTLER / TIGER'S / DEN across the quads;
+  checked in game with `tools/force_card.py`.
+- [x] Speaker plate あくりょう read "Giant Ghost"; now "Evil Spirit" (glossary).
+- [x] Credits "Production Support" heading sat 16 px left of the lines under it.

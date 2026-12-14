@@ -88,7 +88,7 @@ NFP2D.YCE	STFR_CE010	0	10,32,246,15	transparent	KDE-J PSC Monitoring Center	capt
 NFP2D.YCE	STFR_CE010	0	83,48,173,15	transparent	Tadashi Kobayashi	caption	12	15			lm	0.9	
 NFP2D.YCE	STFR_CE010	0	83,64,173,15	transparent	Kayoko Shibasaki	caption	12	15			lm	0.9	
 NFP2D.YCE	STFR_CE010	0	83,80,173,15	transparent	Sho Yokoyama	caption	12	15			lm	0.9	
-NFP2D.YCE	STFR_CE011	0	0,0,128,15	transparent	Production Support	caption	12	15			cm	0.8
+NFP2D.YCE	STFR_CE011	0	32,0,96,15	transparent	Production Support	caption	12	15			cm	0.8
 NFP2D.YCE	STFR_CE011	0	0,31,160,15	transparent	Shogakukan	caption	12	15			cm	0.9	
 NFP2D.YCE	STFR_CE011	0	0,63,160,15	transparent	Shogakukan Production	caption	12	15			cm	0.9	
 NFP2D.YCE	STFR_CE012	0	0,0,208,15	transparent	81 Produce Co., Ltd.	caption	12	15			lm	0.9	
