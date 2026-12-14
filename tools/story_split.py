@@ -1,0 +1,81 @@
+"""Split story-pass chapter files into reviewer-sized parts at script boundaries.
+
+    python -X utf8 tools/story_split.py [--src work/qa/story/chapters] [--out work/qa/story/parts] [--max 1300]
+
+Each chapter file from `batches.py chapters` is a list of `>> ID | speaker | JP` + `   EN` pairs. A part holds whole
+scripts (the ID before ':') and at most --max entries unless one script alone is longer. Parts are named
+`<chapter>_pNN.txt`; a chapter that fits stays one part (`_p01`). The output folder is rewritten each run.
+Exits 1 if any entry with kana or kanji has an empty English line (a batch not merged yet).
+"""
+import argparse
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+KANA = re.compile('[ぁ-ヿ一-鿿]')  # rows without these (e.g. "………") stay native, no English
+
+
+def entries(text):
+    """Yield (script, block) for each entry; block keeps its lines."""
+    lines = text.splitlines()
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if line.startswith('>> '):
+            block = [line]
+            i += 1
+            while i < len(lines) and not lines[i].startswith('>> ') and not lines[i].startswith('## END'):
+                block.append(lines[i])
+                i += 1
+            script = line[3:].split(':', 1)[0].strip()
+            yield script, block
+        else:
+            i += 1
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--src', default='work/qa/story/chapters')
+    ap.add_argument('--out', default='work/qa/story/parts')
+    ap.add_argument('--max', type=int, default=1300)
+    a = ap.parse_args()
+    src, out = ROOT / a.src, ROOT / a.out
+    out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob('*.txt'):
+        old.unlink()
+    empty = 0
+    for chap in sorted(src.glob('*.txt')):
+        scripts = []
+        for script, block in entries(chap.read_text(encoding='utf-8')):
+            jp = block[0].rsplit('|', 1)[-1]
+            if (len(block) < 2 or not block[1].strip()) and KANA.search(jp):
+                empty += 1
+            if not scripts or scripts[-1][0] != script:
+                scripts.append((script, []))
+            scripts[-1][1].append(block)
+        parts, cur = [], []
+        for script, blocks in scripts:
+            if cur and sum(len(b) for _, b in cur) + len(blocks) > a.max:
+                parts.append(cur)
+                cur = []
+            cur.append((script, blocks))
+        if cur:
+            parts.append(cur)
+        for n, part in enumerate(parts, 1):
+            names = [s for s, _ in part]
+            count = sum(len(b) for _, b in part)
+            head = (f'## {chap.stem} part {n}/{len(parts)}: scripts {names[0]}..{names[-1]}, {count} entries\n'
+                    f'## Story order within the chapter; branches and choices may follow each other.\n')
+            body = '\n'.join('\n'.join(blk) for _, bl in part for blk in bl)
+            (out / f'{chap.stem}_p{n:02d}.txt').write_text(head + body + f'\n## END - {count} entries\n',
+                                                            encoding='utf-8')
+        print(f'{chap.stem}: {len(parts)} parts')
+    if empty:
+        print(f'{empty} entries without English', file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
