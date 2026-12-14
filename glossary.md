@@ -59,7 +59,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ワタル | Wataru | | | |
 | サキ | Saki | | Wataru's maid | |
 | クラウス | Klaus | | | Claus |
-| タマ | Tama | | tiger | |
+| タマ | Tama / ball | | tiger; "ball" only where タマ means a ball (AYUM0050 bowling, ADD0000) | |
 | シラヌイ | Shiranui | | kitten | |
 | 一樹 | Kazuki | | Ayumu's brother | |
 | 牧村 | Makimura | | Shiori Makimura | |
@@ -105,4 +105,14 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 御札 | talisman | | | |
 
 ## Decisions from earlier batches
-- (none yet)
+Binding as prose (not yet enforced by check):
+- 天の声 -> Voice of Heaven (the player's voice in Hayate's head; also the system/narrator voice label).
+- 先生 after a name -> -sensei (桂先生 = Katsura-sensei); bare 先生 addressing a teacher -> Sensei.
+- 牧村詩織 / 詩織 (the game's spelling) -> Shiori Makimura / Shiori, same as 志織.
+- 貴嶋サキ -> Saki Kijima; 橘ワタル -> Wataru Tachibana.
+- ご主人さま (Hermione to the player) -> Master. Hermione's personality types: Timid, Tsundere, Haughty, Cool, Energetic, Klutzy.
+- ハーマイオニーのごとく -> Hermione the Combat Maid (bonus scenario title, echoes "Hayate the Combat Butler").
+- Ace Attorney parody: 異議あり! Objection!, 異議なし! No objection!, ゆさぶる Press, 証拠品を見せる Present evidence. マ○ア -> M*ria.
+- Mahjong: Ron, Tsumo, tenpai, noten, yakuman, 四暗刻 Four Concealed Triplets, ハコ busted ("hako").
+- いいんちょさんレッド -> Class Rep Red. お嬢 (Tama about Nagi) -> the young miss.
+- タマ meaning a ball (bowling) is not Tama: the check flags it; keep the meaning and note it.
