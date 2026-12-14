@@ -1,6 +1,7 @@
 rom/
 build/
 work/
+script/*.json
 dist/
 release/
 .venv/
