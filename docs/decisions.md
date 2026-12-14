@@ -16,3 +16,5 @@ All rulings below came from the owner's standing answers for unattended harness 
 | D6 | 2026-12-14 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through every checkpoint without asking. |
 | D7 | 2026-12-14 | Existing saves or savestates | user's saves, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-14 | Review agent for independent reviews | this agent, codex, opencode | codex (set by the harness, wins over any other setting). |
+| D9 | 2026-12-14 | Story pass rounds (agent default, unattended) | re-review until clean; bounded rounds | Two rounds: every chapter part reviewed by codex, Critical/Important fixed, fixed parts reviewed again; findings of the second review are fixed and the part is marked `fixed` (qa_gate) without a third review, since codex reviews always surface new stylistic Importants. |
+| D10 | 2026-12-14 | Name plates too narrow for full terms (agent default) | abbreviate, shorter word | 天の声 plate reads "Voice" (36 px plate); dialogue keeps "Voice of Heaven". |
