@@ -10,3 +10,8 @@
 - `references/emulator-qa.md` — Concurrent DeSmuME QA runs can exit 4294967295 without final.png, including before the Lua log opens. Retry that process exit with a fresh boot and keep both the state and smoke checks.
 - `references/platform-nds.md` — Hayate adds spacing to NFTR advance. An advance of 11 gives a 12-pixel pitch in dialogue and 14 in GameOver. At 12 the last pair clips beside a portrait.
 - `references/pipeline.md` — A 105,616-byte SPC in Hayate silently falls back to intermission. A nonblank smoke frame alone passes this failure. Check the first ID on the largest bank.
+- references/translation.md §Story pass: a chapter of a visual novel runs to 400 KB; split it into ~1,300-entry parts at script boundaries (tools/story_split.py) so one reviewer can read it, and rewrite only changed parts so their mtimes keep earlier verdicts valid.
+- scripts/qa_gate.py: read_verdicts keeps a verdict file's first-seen mtime by content, so after a first `init` (which stamps every part "changed now") re-running `verdict` on an unchanged report does not make it current; write a new verdict file instead.
+- assets/batches.py merge: refuses to replace existing English without --overwrite; review and story fixes need it.
+- Claude Code Edit/Write strip a trailing space in a TSV cell; batches.py check demands the JP row's trailing space in the English, so translators needed a scratch script for those rows.
+- scripts/review_agent.py (codex): ~1 in 10 batch reports used "##"/"###" level headings, so a fixed "#### Critical" parser counted nothing; parse heading level loosely.
